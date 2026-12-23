@@ -4,7 +4,7 @@
 
 **A Japanese learning app with no lessons. Pick up an object and see what's in it.**
 
-A *hiroimono* is a lucky find, or anything you pick up off the ground. Here, a capsule machine holds today's word, a train ticket holds a story, and an old man on a park bench wants to know about your weekend. I made it to learn Japanese and use it on my own phone.
+A *hiroimono* is a lucky find, or anything you pick up off the ground. Here, a capsule machine holds today's word, a train ticket holds a story, and an old man on a park bench wants to know about your weekend. I made it to practice Japanese and use it on my own phone.
 
 > **Where it stands:** you can [try it online](https://hiroimono.netlify.app). It's made for a phone, and I use it from my iPhone's home screen. It isn't in the App Store yet, but that's the plan.
 
