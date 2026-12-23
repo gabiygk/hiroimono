@@ -1,0 +1,10 @@
+{
+  "name": "hiroimono",
+  "private": true,
+  "type": "module",
+  "description": "Only for netlify/functions. The app itself in prototype/ is plain files with no build.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@netlify/blobs": "^11.1.13"
+  }
+}

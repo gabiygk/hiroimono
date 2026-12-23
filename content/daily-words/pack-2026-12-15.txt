@@ -1,0 +1,3435 @@
+TYPE: daily word
+WORD: 予約 | よやく | yoyaku
+SHORT MEANING: reservation
+FULL MEANING: reservation
+PICTURE: a small calendar with a circled date
+SENTENCE: 明日の予約をしました。
+ENGLISH: i made a reservation for tomorrow
+WORDS:
+明日 | あした | ashita | tomorrow
+* の | の | no | links two nouns
+予約 | よやく | yoyaku | reservation
+* を | を | o | marks what you act on
+しました | しました | shimashita | did
+
+TYPE: daily word
+WORD: 受付 | うけつけ | uketsuke
+SHORT MEANING: reception
+FULL MEANING: reception
+PICTURE: a reception desk with a bell
+SENTENCE: 受付はどこですか。
+ENGLISH: where is reception?
+WORDS:
+受付 | うけつけ | uketsuke | reception
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 料金 | りょうきん | ryōkin
+SHORT MEANING: fee
+FULL MEANING: fee
+PICTURE: a price sign
+SENTENCE: 料金はいくらですか。
+ENGLISH: how much is the fee?
+WORDS:
+料金 | りょうきん | ryōkin | fee
+* は | は | wa | marks the topic
+いくら | いくら | ikura | how much
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 値段 | ねだん | nedan
+SHORT MEANING: price
+FULL MEANING: price
+PICTURE: a hanging price tag
+SENTENCE: 値段を聞きました。
+ENGLISH: i asked the price
+WORDS:
+値段 | ねだん | nedan | price
+* を | を | o | marks what you act on
+聞きました | ききました | kikimashita | asked
+
+TYPE: daily word
+WORD: 現金 | げんきん | genkin
+SHORT MEANING: cash
+FULL MEANING: cash
+PICTURE: a stack of yen bills
+SENTENCE: 現金で払いました。
+ENGLISH: i paid in cash
+WORDS:
+現金 | げんきん | genkin | cash
+* で | で | de | marks how you pay
+払いました | はらいました | haraimashita | paid
+
+TYPE: daily word
+WORD: お釣り | おつり | otsuri
+SHORT MEANING: change
+FULL MEANING: change
+PICTURE: coins in an open palm
+SENTENCE: お釣りをもらいました。
+ENGLISH: i got my change
+WORDS:
+お釣り | おつり | otsuri | change
+* を | を | o | marks what you act on
+もらいました | もらいました | moraimashita | received
+
+TYPE: daily word
+WORD: 支払い | しはらい | shiharai
+SHORT MEANING: payment
+FULL MEANING: payment
+PICTURE: a bank card beside a payment terminal
+SENTENCE: 支払いはカードでお願いします。
+ENGLISH: i'd like to pay by card
+WORDS:
+支払い | しはらい | shiharai | payment
+* は | は | wa | marks the topic
+カード | カード | kādo | card
+* で | で | de | marks how you pay
+お願いします | おねがいします | onegai shimasu | please (polite)
+
+TYPE: daily word
+WORD: 無料 | むりょう | muryō
+SHORT MEANING: free of charge
+FULL MEANING: free of charge
+PICTURE: a zero-yen sign
+SENTENCE: 入場は無料です。
+ENGLISH: admission is free
+WORDS:
+入場 | にゅうじょう | nyūjō | admission
+* は | は | wa | marks the topic
+無料 | むりょう | muryō | free of charge
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 有料 | ゆうりょう | yūryō
+SHORT MEANING: paid
+FULL MEANING: paid
+PICTURE: a coin beside a price sign
+SENTENCE: 袋は有料です。
+ENGLISH: bags cost extra
+WORDS:
+袋 | ふくろ | fukuro | bag
+* は | は | wa | marks the topic
+有料 | ゆうりょう | yūryō | paid
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 満席 | まんせき | manseki
+SHORT MEANING: fully booked
+FULL MEANING: fully booked
+PICTURE: a row of occupied chairs
+SENTENCE: 今日は満席です。
+ENGLISH: we're fully booked today
+WORDS:
+今日 | きょう | kyō | today
+* は | は | wa | marks the topic
+満席 | まんせき | manseki | fully booked
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 空席 | くうせき | kūseki
+SHORT MEANING: vacant seat
+FULL MEANING: vacant seat
+PICTURE: one empty chair
+SENTENCE: 空席はありますか。
+ENGLISH: are there any seats available?
+WORDS:
+空席 | くうせき | kūseki | vacant seat
+* は | は | wa | marks the topic
+あります | あります | arimasu | there are
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 忘れ物 | わすれもの | wasuremono
+SHORT MEANING: lost item
+FULL MEANING: lost item
+PICTURE: a forgotten umbrella on a bench
+SENTENCE: 忘れ物をしました。
+ENGLISH: i left something behind
+WORDS:
+忘れ物 | わすれもの | wasuremono | lost item
+* を | を | o | marks what you act on
+しました | しました | shimashita | did
+
+TYPE: daily word
+WORD: 落とし物 | おとしもの | otoshimono
+SHORT MEANING: dropped item
+FULL MEANING: dropped item
+PICTURE: a wallet on the pavement
+SENTENCE: 落とし物を見つけました。
+ENGLISH: i found a lost item
+WORDS:
+落とし物 | おとしもの | otoshimono | dropped item
+* を | を | o | marks what you act on
+見つけました | みつけました | mitsukemashita | found
+
+TYPE: daily word
+WORD: 住所 | じゅうしょ | jūsho
+SHORT MEANING: address
+FULL MEANING: address
+PICTURE: an envelope with an address block
+SENTENCE: 住所を書きました。
+ENGLISH: i wrote down the address
+WORDS:
+住所 | じゅうしょ | jūsho | address
+* を | を | o | marks what you act on
+書きました | かきました | kakimashita | wrote
+
+TYPE: daily word
+WORD: 近く | ちかく | chikaku
+SHORT MEANING: nearby
+FULL MEANING: nearby
+PICTURE: two nearby map pins
+SENTENCE: 駅の近くに住んでいます。
+ENGLISH: i live near the station
+WORDS:
+駅 | えき | eki | station
+* の | の | no | links two nouns
+近く | ちかく | chikaku | nearby
+* に | に | ni | marks where something is
+住んでいます | すんでいます | sundeimasu | live
+
+TYPE: daily word
+WORD: 右 | みぎ | migi
+SHORT MEANING: right
+FULL MEANING: right
+PICTURE: a right arrow
+SENTENCE: 右に曲がってください。
+ENGLISH: please turn right
+WORDS:
+右 | みぎ | migi | right
+* に | に | ni | marks the destination
+曲がって | まがって | magatte | turn
+* ください | ください | kudasai | please give or do
+
+TYPE: daily word
+WORD: 左 | ひだり | hidari
+SHORT MEANING: left
+FULL MEANING: left
+PICTURE: a left arrow
+SENTENCE: 左に曲がってください。
+ENGLISH: please turn left
+WORDS:
+左 | ひだり | hidari | left
+* に | に | ni | marks the destination
+曲がって | まがって | magatte | turn
+* ください | ください | kudasai | please give or do
+
+TYPE: daily word
+WORD: 隣 | となり | tonari
+SHORT MEANING: next door
+FULL MEANING: next door
+PICTURE: two adjacent houses
+SENTENCE: 銀行の隣です。
+ENGLISH: it's next to the bank
+WORDS:
+銀行 | ぎんこう | ginkō | bank
+* の | の | no | links two nouns
+隣 | となり | tonari | next door
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 一緒に | いっしょに | isshoni
+SHORT MEANING: together
+FULL MEANING: together
+PICTURE: two people walking side by side
+SENTENCE: 一緒に食べませんか。
+ENGLISH: would you like to eat together?
+WORDS:
+一緒に | いっしょに | isshoni | together
+食べませんか | たべませんか | tabemasenka | would you eat
+
+TYPE: daily word
+WORD: お土産 | おみやげ | omiyage
+SHORT MEANING: souvenir
+FULL MEANING: souvenir
+PICTURE: a wrapped souvenir box
+SENTENCE: お土産を買いました。
+ENGLISH: i bought a souvenir
+WORDS:
+お土産 | おみやげ | omiyage | souvenir
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: おかわり | おかわり | okawari
+SHORT MEANING: another serving
+FULL MEANING: another serving
+PICTURE: a second bowl of rice
+SENTENCE: おかわりをお願いします。
+ENGLISH: another serving, please
+WORDS:
+おかわり | おかわり | okawari | another serving
+* を | を | o | marks what you request
+お願いします | おねがいします | onegai shimasu | please (polite)
+
+TYPE: daily word
+WORD: 持ち帰り | もちかえり | mochikaeri
+SHORT MEANING: takeout
+FULL MEANING: takeout
+PICTURE: a closed takeout container
+SENTENCE: 持ち帰りでお願いします。
+ENGLISH: takeout, please
+WORDS:
+持ち帰り | もちかえり | mochikaeri | takeout
+* で | で | de | marks where it happens
+お願いします | おねがいします | onegai shimasu | please (polite)
+
+TYPE: daily word
+WORD: 注文 | ちゅうもん | chūmon
+SHORT MEANING: order
+FULL MEANING: order
+PICTURE: a menu beside an order pad
+SENTENCE: 注文してもいいですか。
+ENGLISH: may i order?
+WORDS:
+注文 | ちゅうもん | chūmon | order
+してもいいですか | してもいいですか | shitemoiidesuka | may i do
+
+TYPE: daily word
+WORD: 予定 | よてい | yotei
+SHORT MEANING: plan
+FULL MEANING: plan, schedule
+PICTURE: a planner with a marked date
+SENTENCE: 明日は予定があります。
+ENGLISH: i have plans tomorrow
+WORDS:
+明日 | あした | ashita | tomorrow
+* は | は | wa | marks the topic
+予定 | よてい | yotei | plan
+* が | が | ga | marks what is described
+あります | あります | arimasu | have
+
+TYPE: daily word
+WORD: 天気 | てんき | tenki
+SHORT MEANING: weather
+FULL MEANING: weather
+PICTURE: a sun behind a cloud
+SENTENCE: 天気がいいです。
+ENGLISH: the weather is nice
+WORDS:
+天気 | てんき | tenki | weather
+* が | が | ga | marks what is described
+いい | いい | ii | good
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 元気 | げんき | genki
+SHORT MEANING: well
+FULL MEANING: well, healthy
+PICTURE: a smiling person standing upright
+SENTENCE: 今日は元気です。
+ENGLISH: i feel well today
+WORDS:
+今日 | きょう | kyō | today
+* は | は | wa | marks the topic
+元気 | げんき | genki | well
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 大丈夫 | だいじょうぶ | daijōbu
+SHORT MEANING: okay
+FULL MEANING: okay, fine
+PICTURE: a person giving a reassuring nod
+SENTENCE: 袋は大丈夫です。
+ENGLISH: i don't need a bag
+WORDS:
+袋 | ふくろ | fukuro | bag
+* は | は | wa | marks the topic
+大丈夫 | だいじょうぶ | daijōbu | okay
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 便利 | べんり | benri
+SHORT MEANING: convenient
+FULL MEANING: convenient
+PICTURE: a handy folding umbrella
+SENTENCE: この駅は便利です。
+ENGLISH: this station is convenient
+WORDS:
+この | この | kono | this
+駅 | えき | eki | station
+* は | は | wa | marks the topic
+便利 | べんり | benri | convenient
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 静か | しずか | shizuka
+SHORT MEANING: quiet
+FULL MEANING: quiet
+PICTURE: an empty quiet library
+SENTENCE: 部屋は静かです。
+ENGLISH: the room is quiet
+WORDS:
+部屋 | へや | heya | room
+* は | は | wa | marks the topic
+静か | しずか | shizuka | quiet
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: きれい | きれい | kirei
+SHORT MEANING: beautiful
+FULL MEANING: beautiful, clean
+PICTURE: a clear blue sea
+SENTENCE: 海がきれいです。
+ENGLISH: the sea is beautiful
+WORDS:
+海 | うみ | umi | sea
+* が | が | ga | marks what is described
+きれい | きれい | kirei | beautiful
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 簡単 | かんたん | kantan
+SHORT MEANING: easy
+FULL MEANING: easy, simple
+PICTURE: a simple completed puzzle
+SENTENCE: この問題は簡単です。
+ENGLISH: this question is easy
+WORDS:
+この | この | kono | this
+問題 | もんだい | mondai | question
+* は | は | wa | marks the topic
+簡単 | かんたん | kantan | easy
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 好き | すき | suki
+SHORT MEANING: like
+FULL MEANING: like, favorite
+PICTURE: a heart above a book
+SENTENCE: 日本語が好きです。
+ENGLISH: i like Japanese
+WORDS:
+日本語 | にほんご | nihongo | Japanese language
+* が | が | ga | marks what is described
+好き | すき | suki | like
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 苦手 | にがて | nigate
+SHORT MEANING: not good at
+FULL MEANING: not good at
+PICTURE: a person puzzled by a kanji
+SENTENCE: 漢字が苦手です。
+ENGLISH: i'm not good at kanji
+WORDS:
+漢字 | かんじ | kanji | kanji
+* が | が | ga | marks what is described
+苦手 | にがて | nigate | not good at
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 心配 | しんぱい | shinpai
+SHORT MEANING: worry
+FULL MEANING: worry, worried
+PICTURE: a person looking at a rain cloud
+SENTENCE: 明日の天気が心配です。
+ENGLISH: i'm worried about tomorrow's weather
+WORDS:
+明日 | あした | ashita | tomorrow
+* の | の | no | links two nouns
+天気 | てんき | tenki | weather
+* が | が | ga | marks what is described
+心配 | しんぱい | shinpai | worry
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 楽しい | たのしい | tanoshii
+SHORT MEANING: fun
+FULL MEANING: fun
+PICTURE: two people enjoying a train trip
+SENTENCE: 旅行は楽しいです。
+ENGLISH: traveling is fun
+WORDS:
+旅行 | りょこう | ryokō | travel
+* は | は | wa | marks the topic
+楽しい | たのしい | tanoshii | fun
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 嬉しい | うれしい | ureshii
+SHORT MEANING: glad
+FULL MEANING: glad, happy
+PICTURE: a smiling person receiving a gift
+SENTENCE: 会えて嬉しいです。
+ENGLISH: i'm happy to meet you
+WORDS:
+会えて | あえて | aete | to meet
+嬉しい | うれしい | ureshii | glad
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 眠い | ねむい | nemui
+SHORT MEANING: sleepy
+FULL MEANING: sleepy
+PICTURE: a yawning person
+SENTENCE: 今日は眠いです。
+ENGLISH: i'm sleepy today
+WORDS:
+今日 | きょう | kyō | today
+* は | は | wa | marks the topic
+眠い | ねむい | nemui | sleepy
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 忙しい | いそがしい | isogashii
+SHORT MEANING: busy
+FULL MEANING: busy
+PICTURE: a person with a crowded planner
+SENTENCE: 今週は忙しいです。
+ENGLISH: i'm busy this week
+WORDS:
+今週 | こんしゅう | konshū | this week
+* は | は | wa | marks the topic
+忙しい | いそがしい | isogashii | busy
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 難しい | むずかしい | muzukashii
+SHORT MEANING: difficult
+FULL MEANING: difficult, hard
+PICTURE: a complicated puzzle
+SENTENCE: この漢字は難しいです。
+ENGLISH: this kanji is difficult
+WORDS:
+この | この | kono | this
+漢字 | かんじ | kanji | kanji
+* は | は | wa | marks the topic
+難しい | むずかしい | muzukashii | difficult
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 美味しい | おいしい | oishii
+SHORT MEANING: delicious
+FULL MEANING: delicious, tasty
+PICTURE: a steaming ramen bowl
+SENTENCE: このラーメンは美味しいです。
+ENGLISH: this ramen is delicious
+WORDS:
+この | この | kono | this
+ラーメン | ラーメン | rāmen | ramen
+* は | は | wa | marks the topic
+美味しい | おいしい | oishii | delicious
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 高い | たかい | takai
+SHORT MEANING: expensive
+FULL MEANING: expensive, high
+PICTURE: a coat with a high price tag
+SENTENCE: このコートは高いです。
+ENGLISH: this coat is expensive
+WORDS:
+この | この | kono | this
+コート | コート | kōto | coat
+* は | は | wa | marks the topic
+高い | たかい | takai | expensive
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 安い | やすい | yasui
+SHORT MEANING: cheap
+FULL MEANING: cheap
+PICTURE: a small sale price tag
+SENTENCE: この店は安いです。
+ENGLISH: this shop is inexpensive
+WORDS:
+この | この | kono | this
+店 | みせ | mise | shop
+* は | は | wa | marks the topic
+安い | やすい | yasui | cheap
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 寒い | さむい | samui
+SHORT MEANING: cold weather
+FULL MEANING: cold weather
+PICTURE: a person wrapped in a scarf
+SENTENCE: 外は寒いです。
+ENGLISH: it's cold outside
+WORDS:
+外 | そと | soto | outside
+* は | は | wa | marks the topic
+寒い | さむい | samui | cold weather
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: 冷たい | つめたい | tsumetai
+SHORT MEANING: cold to touch
+FULL MEANING: cold to touch
+PICTURE: a glass of ice water
+SENTENCE: 水が冷たいです。
+ENGLISH: the water is cold
+WORDS:
+水 | みず | mizu | water
+* が | が | ga | marks what is described
+冷たい | つめたい | tsumetai | cold to touch
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: もう | もう | mō
+SHORT MEANING: already
+FULL MEANING: already, now
+PICTURE: an empty finished plate
+SENTENCE: もう食べました。
+ENGLISH: i already ate
+WORDS:
+もう | もう | mō | already
+食べました | たべました | tabemashita | ate
+
+TYPE: daily word
+WORD: まだ | まだ | mada
+SHORT MEANING: still
+FULL MEANING: still, not yet
+PICTURE: a full untouched plate
+SENTENCE: まだ食べていません。
+ENGLISH: i haven't eaten yet
+WORDS:
+まだ | まだ | mada | still
+食べていません | たべていません | tabeteimasen | haven't eaten
+
+TYPE: daily word
+WORD: 少し | すこし | sukoshi
+SHORT MEANING: a little
+FULL MEANING: a little
+PICTURE: a tiny amount of rice
+SENTENCE: 日本語が少し話せます。
+ENGLISH: i can speak a little Japanese
+WORDS:
+日本語 | にほんご | nihongo | Japanese language
+* が | が | ga | marks what is described
+少し | すこし | sukoshi | a little
+話せます | はなせます | hanasemasu | can speak
+
+TYPE: daily word
+WORD: もっと | もっと | motto
+SHORT MEANING: more
+FULL MEANING: more
+PICTURE: a second scoop of rice
+SENTENCE: もっと勉強したいです。
+ENGLISH: i want to study more
+WORDS:
+もっと | もっと | motto | more
+勉強 | べんきょう | benkyō | study
+したいです | したいです | shitaidesu | want to do
+
+TYPE: daily word
+WORD: 多分 | たぶん | tabun
+SHORT MEANING: probably
+FULL MEANING: probably
+PICTURE: a thought bubble with a question mark
+SENTENCE: 多分明日行きます。
+ENGLISH: i'll probably go tomorrow
+WORDS:
+多分 | たぶん | tabun | probably
+明日 | あした | ashita | tomorrow
+行きます | いきます | ikimasu | will go
+
+TYPE: daily word
+WORD: いつも | いつも | itsumo
+SHORT MEANING: always
+FULL MEANING: always
+PICTURE: a calendar with repeated train icons
+SENTENCE: いつも電車で行きます。
+ENGLISH: i always go by train
+WORDS:
+いつも | いつも | itsumo | always
+電車 | でんしゃ | densha | train
+* で | で | de | marks the way you travel
+行きます | いきます | ikimasu | go
+
+TYPE: daily word
+WORD: 時々 | ときどき | tokidoki
+SHORT MEANING: sometimes
+FULL MEANING: sometimes
+PICTURE: a calendar with a few cafe icons
+SENTENCE: 時々カフェに行きます。
+ENGLISH: i sometimes go to a cafe
+WORDS:
+時々 | ときどき | tokidoki | sometimes
+カフェ | カフェ | kafe | cafe
+* に | に | ni | marks the destination
+行きます | いきます | ikimasu | go
+
+TYPE: daily word
+WORD: すぐ | すぐ | sugu
+SHORT MEANING: right away
+FULL MEANING: right away
+PICTURE: a clock with a short arrow
+SENTENCE: すぐ行きます。
+ENGLISH: i'll go right away
+WORDS:
+すぐ | すぐ | sugu | right away
+行きます | いきます | ikimasu | will go
+
+TYPE: daily word
+WORD: ゆっくり | ゆっくり | yukkuri
+SHORT MEANING: slowly
+FULL MEANING: slowly
+PICTURE: a slow-moving turtle
+SENTENCE: ゆっくり話してください。
+ENGLISH: please speak slowly
+WORDS:
+ゆっくり | ゆっくり | yukkuri | slowly
+話して | はなして | hanashite | speak
+* ください | ください | kudasai | please give or do
+
+TYPE: daily word
+WORD: ちゃんと | ちゃんと | chanto
+SHORT MEANING: properly
+FULL MEANING: properly
+PICTURE: a neatly checked list
+SENTENCE: ちゃんと聞きました。
+ENGLISH: i listened properly
+WORDS:
+ちゃんと | ちゃんと | chanto | properly
+聞きました | ききました | kikimashita | heard
+
+TYPE: daily word
+WORD: 実は | じつは | jitsuha
+SHORT MEANING: actually
+FULL MEANING: actually
+PICTURE: a person sharing a quiet aside
+SENTENCE: 実は、明日帰ります。
+ENGLISH: actually, i'm going home tomorrow
+WORDS:
+実は | じつは | jitsuha | actually
+明日 | あした | ashita | tomorrow
+帰ります | かえります | kaerimasu | will return
+
+TYPE: daily word
+WORD: でも | でも | demo
+SHORT MEANING: but
+FULL MEANING: but, however
+PICTURE: two arrows pointing opposite ways
+SENTENCE: でも、行きたいです。
+ENGLISH: but i want to go
+WORDS:
+でも | でも | demo | but
+行きたい | いきたい | ikitai | want to go
+* です | です | desu | polite ending
+
+TYPE: daily word
+WORD: すみません | すみません | sumimasen
+SHORT MEANING: excuse me
+FULL MEANING: excuse me, sorry
+PICTURE: a person raising a hand politely
+SENTENCE: すみません、駅はどこですか。
+ENGLISH: excuse me, where is the station?
+WORDS:
+すみません | すみません | sumimasen | excuse me
+駅 | えき | eki | station
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: どうぞ | どうぞ | dōzo
+SHORT MEANING: here you go
+FULL MEANING: here you go
+PICTURE: an open palm offering a seat
+SENTENCE: どうぞ、座ってください。
+ENGLISH: please have a seat
+WORDS:
+どうぞ | どうぞ | dōzo | here you go
+座って | すわって | suwatte | sit
+* ください | ください | kudasai | please give or do
+
+TYPE: daily word
+WORD: 傘 | かさ | kasa
+SHORT MEANING: umbrella
+FULL MEANING: umbrella
+PICTURE: one open umbrella; no raincoat
+SENTENCE: 傘を探しました。
+ENGLISH: i looked for my umbrella
+WORDS:
+傘 | かさ | kasa | umbrella
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 切符 | きっぷ | kippu
+SHORT MEANING: ticket
+FULL MEANING: ticket
+PICTURE: one paper rail ticket; no boarding pass
+SENTENCE: 切符を探しました。
+ENGLISH: i looked for my ticket
+WORDS:
+切符 | きっぷ | kippu | ticket
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 定期券 | ていきけん | teikiken
+SHORT MEANING: commuter pass
+FULL MEANING: commuter pass
+PICTURE: a commuter rail pass; no single-trip ticket
+SENTENCE: 定期券を探しました。
+ENGLISH: i looked for my commuter pass
+WORDS:
+定期券 | ていきけん | teikiken | commuter pass
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 財布 | さいふ | saifu
+SHORT MEANING: wallet
+FULL MEANING: wallet
+PICTURE: a single clear illustration of wallet
+SENTENCE: 財布を探しました。
+ENGLISH: i looked for my wallet
+WORDS:
+財布 | さいふ | saifu | wallet
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 小銭 | こぜに | kozeni
+SHORT MEANING: coins
+FULL MEANING: coins
+PICTURE: a single clear illustration of coins
+SENTENCE: 小銭を探しました。
+ENGLISH: i looked for my coins
+WORDS:
+小銭 | こぜに | kozeni | coins
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: お札 | おさつ | osatsu
+SHORT MEANING: banknote
+FULL MEANING: banknote
+PICTURE: a single clear illustration of banknote
+SENTENCE: お札を探しました。
+ENGLISH: i looked for my banknote
+WORDS:
+お札 | おさつ | osatsu | banknote
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 鍵 | かぎ | kagi
+SHORT MEANING: key
+FULL MEANING: key
+PICTURE: a single clear illustration of key
+SENTENCE: 鍵を探しました。
+ENGLISH: i looked for my key
+WORDS:
+鍵 | かぎ | kagi | key
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 地図 | ちず | chizu
+SHORT MEANING: map
+FULL MEANING: map
+PICTURE: a single clear illustration of map
+SENTENCE: 地図を探しました。
+ENGLISH: i looked for my map
+WORDS:
+地図 | ちず | chizu | map
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 荷物 | にもつ | nimotsu
+SHORT MEANING: luggage
+FULL MEANING: luggage
+PICTURE: a single clear illustration of luggage
+SENTENCE: 荷物を探しました。
+ENGLISH: i looked for my luggage
+WORDS:
+荷物 | にもつ | nimotsu | luggage
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: リュック | リュック | ryukku
+SHORT MEANING: backpack
+FULL MEANING: backpack
+PICTURE: a single clear illustration of backpack
+SENTENCE: リュックを探しました。
+ENGLISH: i looked for my backpack
+WORDS:
+リュック | リュック | ryukku | backpack
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: パスポート | パスポート | pasupōto
+SHORT MEANING: passport
+FULL MEANING: passport
+PICTURE: a single clear illustration of passport
+SENTENCE: パスポートを探しました。
+ENGLISH: i looked for my passport
+WORDS:
+パスポート | パスポート | pasupōto | passport
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 搭乗券 | とうじょうけん | tōjōken
+SHORT MEANING: boarding pass
+FULL MEANING: boarding pass
+PICTURE: one airline boarding pass with a plane icon; no passport
+SENTENCE: 搭乗券を探しました。
+ENGLISH: i looked for my boarding pass
+WORDS:
+搭乗券 | とうじょうけん | tōjōken | boarding pass
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 電車 | でんしゃ | densha
+SHORT MEANING: train
+FULL MEANING: train
+PICTURE: a regular commuter train with side doors; no pointed bullet-train nose
+SENTENCE: 電車に乗りました。
+ENGLISH: i rode the train
+WORDS:
+電車 | でんしゃ | densha | train
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: 新幹線 | しんかんせん | shinkansen
+SHORT MEANING: bullet train
+FULL MEANING: bullet train
+PICTURE: a white bullet train with a streamlined nose; no commuter train
+SENTENCE: 新幹線に乗りました。
+ENGLISH: i rode the bullet train
+WORDS:
+新幹線 | しんかんせん | shinkansen | bullet train
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: 地下鉄 | ちかてつ | chikatetsu
+SHORT MEANING: subway
+FULL MEANING: subway
+PICTURE: a subway train in an underground tunnel; no outdoor tracks
+SENTENCE: 地下鉄に乗りました。
+ENGLISH: i rode the subway
+WORDS:
+地下鉄 | ちかてつ | chikatetsu | subway
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: バス | バス | basu
+SHORT MEANING: bus
+FULL MEANING: bus
+PICTURE: a single clear illustration of bus
+SENTENCE: バスに乗りました。
+ENGLISH: i rode the bus
+WORDS:
+バス | バス | basu | bus
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: タクシー | タクシー | takushī
+SHORT MEANING: taxi
+FULL MEANING: taxi
+PICTURE: a single clear illustration of taxi
+SENTENCE: タクシーに乗りました。
+ENGLISH: i rode the taxi
+WORDS:
+タクシー | タクシー | takushī | taxi
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: 飛行機 | ひこうき | hikōki
+SHORT MEANING: airplane
+FULL MEANING: airplane
+PICTURE: a single clear illustration of airplane
+SENTENCE: 飛行機に乗りました。
+ENGLISH: i rode the airplane
+WORDS:
+飛行機 | ひこうき | hikōki | airplane
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: 自転車 | じてんしゃ | jitensha
+SHORT MEANING: bicycle
+FULL MEANING: bicycle
+PICTURE: a single clear illustration of bicycle
+SENTENCE: 自転車に乗りました。
+ENGLISH: i rode the bicycle
+WORDS:
+自転車 | じてんしゃ | jitensha | bicycle
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: 車 | くるま | kuruma
+SHORT MEANING: car
+FULL MEANING: car
+PICTURE: a single clear illustration of car
+SENTENCE: 車に乗りました。
+ENGLISH: i rode the car
+WORDS:
+車 | くるま | kuruma | car
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: 船 | ふね | fune
+SHORT MEANING: ship
+FULL MEANING: ship
+PICTURE: a single clear illustration of ship
+SENTENCE: 船に乗りました。
+ENGLISH: i rode the ship
+WORDS:
+船 | ふね | fune | ship
+* に | に | ni | marks what you ride
+乗りました | のりました | norimashita | rode
+
+TYPE: daily word
+WORD: 駅 | えき | eki
+SHORT MEANING: station
+FULL MEANING: station
+PICTURE: a single clear illustration of station
+SENTENCE: 駅に行きました。
+ENGLISH: i went to the station
+WORDS:
+駅 | えき | eki | station
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 空港 | くうこう | kūkō
+SHORT MEANING: airport
+FULL MEANING: airport
+PICTURE: a single clear illustration of airport
+SENTENCE: 空港に行きました。
+ENGLISH: i went to the airport
+WORDS:
+空港 | くうこう | kūkō | airport
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 改札 | かいさつ | kaisatsu
+SHORT MEANING: ticket gate
+FULL MEANING: ticket gate
+PICTURE: a single clear illustration of ticket gate
+SENTENCE: 改札はどこですか。
+ENGLISH: where is the ticket gate?
+WORDS:
+改札 | かいさつ | kaisatsu | ticket gate
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: ホーム | ホーム | hōmu
+SHORT MEANING: platform
+FULL MEANING: platform
+PICTURE: a single clear illustration of platform
+SENTENCE: ホームはどこですか。
+ENGLISH: where is the platform?
+WORDS:
+ホーム | ホーム | hōmu | platform
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 階段 | かいだん | kaidan
+SHORT MEANING: stairs
+FULL MEANING: stairs
+PICTURE: a single clear illustration of stairs
+SENTENCE: 階段はどこですか。
+ENGLISH: where is the stairs?
+WORDS:
+階段 | かいだん | kaidan | stairs
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 信号 | しんごう | shingō
+SHORT MEANING: traffic light
+FULL MEANING: traffic light
+PICTURE: a single clear illustration of traffic light
+SENTENCE: 信号はどこですか。
+ENGLISH: where is the traffic light?
+WORDS:
+信号 | しんごう | shingō | traffic light
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 横断歩道 | おうだんほどう | ōdanhodō
+SHORT MEANING: crosswalk
+FULL MEANING: crosswalk
+PICTURE: a single clear illustration of crosswalk
+SENTENCE: 横断歩道はどこですか。
+ENGLISH: where is the crosswalk?
+WORDS:
+横断歩道 | おうだんほどう | ōdanhodō | crosswalk
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 道路 | どうろ | dōro
+SHORT MEANING: road
+FULL MEANING: road
+PICTURE: a single clear illustration of road
+SENTENCE: 道路はどこですか。
+ENGLISH: where is the road?
+WORDS:
+道路 | どうろ | dōro | road
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 橋 | はし | hashi
+SHORT MEANING: bridge
+FULL MEANING: bridge
+PICTURE: a single clear illustration of bridge
+SENTENCE: 橋はどこですか。
+ENGLISH: where is the bridge?
+WORDS:
+橋 | はし | hashi | bridge
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 交番 | こうばん | kōban
+SHORT MEANING: police box
+FULL MEANING: police box
+PICTURE: a single clear illustration of police box
+SENTENCE: 交番に行きました。
+ENGLISH: i went to the police box
+WORDS:
+交番 | こうばん | kōban | police box
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 郵便局 | ゆうびんきょく | yūbinkyoku
+SHORT MEANING: post office
+FULL MEANING: post office
+PICTURE: a single clear illustration of post office
+SENTENCE: 郵便局に行きました。
+ENGLISH: i went to the post office
+WORDS:
+郵便局 | ゆうびんきょく | yūbinkyoku | post office
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 銀行 | ぎんこう | ginkō
+SHORT MEANING: bank
+FULL MEANING: bank
+PICTURE: a single clear illustration of bank
+SENTENCE: 銀行に行きました。
+ENGLISH: i went to the bank
+WORDS:
+銀行 | ぎんこう | ginkō | bank
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 病院 | びょういん | byōin
+SHORT MEANING: hospital
+FULL MEANING: hospital
+PICTURE: a single clear illustration of hospital
+SENTENCE: 病院に行きました。
+ENGLISH: i went to the hospital
+WORDS:
+病院 | びょういん | byōin | hospital
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 薬局 | やっきょく | yakkyoku
+SHORT MEANING: pharmacy
+FULL MEANING: pharmacy
+PICTURE: a single clear illustration of pharmacy
+SENTENCE: 薬局に行きました。
+ENGLISH: i went to the pharmacy
+WORDS:
+薬局 | やっきょく | yakkyoku | pharmacy
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: ホテル | ホテル | hoteru
+SHORT MEANING: hotel
+FULL MEANING: hotel
+PICTURE: a single clear illustration of hotel
+SENTENCE: ホテルに行きました。
+ENGLISH: i went to the hotel
+WORDS:
+ホテル | ホテル | hoteru | hotel
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 旅館 | りょかん | ryokan
+SHORT MEANING: Japanese inn
+FULL MEANING: Japanese inn
+PICTURE: a single clear illustration of Japanese inn
+SENTENCE: 旅館に行きました。
+ENGLISH: i went to the Japanese inn
+WORDS:
+旅館 | りょかん | ryokan | Japanese inn
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 入口 | いりぐち | iriguchi
+SHORT MEANING: entrance
+FULL MEANING: entrance
+PICTURE: a doorway with an inward arrow; no exit arrow
+SENTENCE: 入口はどこですか。
+ENGLISH: where is the entrance?
+WORDS:
+入口 | いりぐち | iriguchi | entrance
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 出口 | でぐち | deguchi
+SHORT MEANING: exit
+FULL MEANING: exit
+PICTURE: a doorway with an outward arrow; no entrance arrow
+SENTENCE: 出口はどこですか。
+ENGLISH: where is the exit?
+WORDS:
+出口 | でぐち | deguchi | exit
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 案内板 | あんないばん | annaiban
+SHORT MEANING: information sign
+FULL MEANING: information sign
+PICTURE: a single clear illustration of information sign
+SENTENCE: 案内板はどこですか。
+ENGLISH: where is the information sign?
+WORDS:
+案内板 | あんないばん | annaiban | information sign
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 時刻表 | じこくひょう | jikokuhyō
+SHORT MEANING: timetable
+FULL MEANING: timetable
+PICTURE: a single clear illustration of timetable
+SENTENCE: 時刻表はどこですか。
+ENGLISH: where is the timetable?
+WORDS:
+時刻表 | じこくひょう | jikokuhyō | timetable
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 券売機 | けんばいき | kenbaiki
+SHORT MEANING: ticket machine
+FULL MEANING: ticket machine
+PICTURE: a single clear illustration of ticket machine
+SENTENCE: 券売機はどこですか。
+ENGLISH: where is the ticket machine?
+WORDS:
+券売機 | けんばいき | kenbaiki | ticket machine
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: 自販機 | じはんき | jihanki
+SHORT MEANING: vending machine
+FULL MEANING: vending machine
+PICTURE: a single clear illustration of vending machine
+SENTENCE: 自販機はどこですか。
+ENGLISH: where is the vending machine?
+WORDS:
+自販機 | じはんき | jihanki | vending machine
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: ロッカー | ロッカー | rokkā
+SHORT MEANING: locker
+FULL MEANING: locker
+PICTURE: a single clear illustration of locker
+SENTENCE: ロッカーはどこですか。
+ENGLISH: where is the locker?
+WORDS:
+ロッカー | ロッカー | rokkā | locker
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: コンビニ | コンビニ | konbini
+SHORT MEANING: convenience store
+FULL MEANING: convenience store
+PICTURE: a single clear illustration of convenience store
+SENTENCE: コンビニに行きました。
+ENGLISH: i went to the convenience store
+WORDS:
+コンビニ | コンビニ | konbini | convenience store
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 本屋 | ほんや | hon'ya
+SHORT MEANING: bookshop
+FULL MEANING: bookshop
+PICTURE: a single clear illustration of bookshop
+SENTENCE: 本屋に行きました。
+ENGLISH: i went to the bookshop
+WORDS:
+本屋 | ほんや | hon'ya | bookshop
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 花屋 | はなや | hanaya
+SHORT MEANING: flower shop
+FULL MEANING: flower shop
+PICTURE: a single clear illustration of flower shop
+SENTENCE: 花屋に行きました。
+ENGLISH: i went to the flower shop
+WORDS:
+花屋 | はなや | hanaya | flower shop
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: パン屋 | パンや | pan'ya
+SHORT MEANING: bakery
+FULL MEANING: bakery
+PICTURE: a single clear illustration of bakery
+SENTENCE: パン屋に行きました。
+ENGLISH: i went to the bakery
+WORDS:
+パン屋 | パンや | pan'ya | bakery
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: カフェ | カフェ | kafe
+SHORT MEANING: cafe
+FULL MEANING: cafe
+PICTURE: a single clear illustration of cafe
+SENTENCE: カフェに行きました。
+ENGLISH: i went to the cafe
+WORDS:
+カフェ | カフェ | kafe | cafe
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 図書館 | としょかん | toshokan
+SHORT MEANING: library
+FULL MEANING: library
+PICTURE: a single clear illustration of library
+SENTENCE: 図書館に行きました。
+ENGLISH: i went to the library
+WORDS:
+図書館 | としょかん | toshokan | library
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 公園 | こうえん | kōen
+SHORT MEANING: park
+FULL MEANING: park
+PICTURE: a single clear illustration of park
+SENTENCE: 公園に行きました。
+ENGLISH: i went to the park
+WORDS:
+公園 | こうえん | kōen | park
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 神社 | じんじゃ | jinja
+SHORT MEANING: Shinto shrine
+FULL MEANING: Shinto shrine
+PICTURE: a single clear illustration of Shinto shrine
+SENTENCE: 神社に行きました。
+ENGLISH: i went to the Shinto shrine
+WORDS:
+神社 | じんじゃ | jinja | Shinto shrine
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 寺 | てら | tera
+SHORT MEANING: Buddhist temple
+FULL MEANING: Buddhist temple
+PICTURE: a single clear illustration of Buddhist temple
+SENTENCE: 寺に行きました。
+ENGLISH: i went to the Buddhist temple
+WORDS:
+寺 | てら | tera | Buddhist temple
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 温泉 | おんせん | onsen
+SHORT MEANING: hot spring
+FULL MEANING: hot spring
+PICTURE: a single clear illustration of hot spring
+SENTENCE: 温泉に行きました。
+ENGLISH: i went to the hot spring
+WORDS:
+温泉 | おんせん | onsen | hot spring
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 銭湯 | せんとう | sentō
+SHORT MEANING: public bath
+FULL MEANING: public bath
+PICTURE: a single clear illustration of public bath
+SENTENCE: 銭湯に行きました。
+ENGLISH: i went to the public bath
+WORDS:
+銭湯 | せんとう | sentō | public bath
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 学校 | がっこう | gakkō
+SHORT MEANING: school
+FULL MEANING: school
+PICTURE: a single clear illustration of school
+SENTENCE: 学校に行きました。
+ENGLISH: i went to the school
+WORDS:
+学校 | がっこう | gakkō | school
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 大学 | だいがく | daigaku
+SHORT MEANING: university
+FULL MEANING: university
+PICTURE: a single clear illustration of university
+SENTENCE: 大学に行きました。
+ENGLISH: i went to the university
+WORDS:
+大学 | だいがく | daigaku | university
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 美術館 | びじゅつかん | bijutsukan
+SHORT MEANING: art museum
+FULL MEANING: art museum
+PICTURE: a single clear illustration of art museum
+SENTENCE: 美術館に行きました。
+ENGLISH: i went to the art museum
+WORDS:
+美術館 | びじゅつかん | bijutsukan | art museum
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 映画館 | えいがかん | eigakan
+SHORT MEANING: cinema
+FULL MEANING: cinema
+PICTURE: a single clear illustration of cinema
+SENTENCE: 映画館に行きました。
+ENGLISH: i went to the cinema
+WORDS:
+映画館 | えいがかん | eigakan | cinema
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 水族館 | すいぞくかん | suizokukan
+SHORT MEANING: aquarium
+FULL MEANING: aquarium
+PICTURE: a single clear illustration of aquarium
+SENTENCE: 水族館に行きました。
+ENGLISH: i went to the aquarium
+WORDS:
+水族館 | すいぞくかん | suizokukan | aquarium
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 動物園 | どうぶつえん | dōbutsuen
+SHORT MEANING: zoo
+FULL MEANING: zoo
+PICTURE: a single clear illustration of zoo
+SENTENCE: 動物園に行きました。
+ENGLISH: i went to the zoo
+WORDS:
+動物園 | どうぶつえん | dōbutsuen | zoo
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: 市場 | いちば | ichiba
+SHORT MEANING: market
+FULL MEANING: market
+PICTURE: a single clear illustration of market
+SENTENCE: 市場に行きました。
+ENGLISH: i went to the market
+WORDS:
+市場 | いちば | ichiba | market
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: スーパー | スーパー | sūpā
+SHORT MEANING: supermarket
+FULL MEANING: supermarket
+PICTURE: a single clear illustration of supermarket
+SENTENCE: スーパーに行きました。
+ENGLISH: i went to the supermarket
+WORDS:
+スーパー | スーパー | sūpā | supermarket
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+TYPE: daily word
+WORD: レジ | レジ | reji
+SHORT MEANING: cash register
+FULL MEANING: cash register
+PICTURE: a single clear illustration of cash register
+SENTENCE: レジはどこですか。
+ENGLISH: where is the cash register?
+WORDS:
+レジ | レジ | reji | cash register
+* は | は | wa | marks the topic
+どこ | どこ | doko | where
+* です | です | desu | polite ending
+* か | か | ka | makes a question
+
+TYPE: daily word
+WORD: レシート | レシート | reshīto
+SHORT MEANING: receipt
+FULL MEANING: receipt
+PICTURE: a single clear illustration of receipt
+SENTENCE: レシートを探しました。
+ENGLISH: i looked for my receipt
+WORDS:
+レシート | レシート | reshīto | receipt
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 袋 | ふくろ | fukuro
+SHORT MEANING: bag
+FULL MEANING: bag
+PICTURE: a single clear illustration of bag
+SENTENCE: 袋を探しました。
+ENGLISH: i looked for my bag
+WORDS:
+袋 | ふくろ | fukuro | bag
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 箱 | はこ | hako
+SHORT MEANING: box
+FULL MEANING: box
+PICTURE: a single clear illustration of box
+SENTENCE: 箱を探しました。
+ENGLISH: i looked for my box
+WORDS:
+箱 | はこ | hako | box
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 手紙 | てがみ | tegami
+SHORT MEANING: letter
+FULL MEANING: letter
+PICTURE: a single clear illustration of letter
+SENTENCE: 手紙を探しました。
+ENGLISH: i looked for my letter
+WORDS:
+手紙 | てがみ | tegami | letter
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 切手 | きって | kitte
+SHORT MEANING: stamp
+FULL MEANING: stamp
+PICTURE: a single clear illustration of stamp
+SENTENCE: 切手を探しました。
+ENGLISH: i looked for my stamp
+WORDS:
+切手 | きって | kitte | stamp
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: 封筒 | ふうとう | fūtō
+SHORT MEANING: envelope
+FULL MEANING: envelope
+PICTURE: a single clear illustration of envelope
+SENTENCE: 封筒を探しました。
+ENGLISH: i looked for my envelope
+WORDS:
+封筒 | ふうとう | fūtō | envelope
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: はがき | はがき | hagaki
+SHORT MEANING: postcard
+FULL MEANING: postcard
+PICTURE: a single clear illustration of postcard
+SENTENCE: はがきを探しました。
+ENGLISH: i looked for my postcard
+WORDS:
+はがき | はがき | hagaki | postcard
+* を | を | o | marks what you act on
+探しました | さがしました | sagashimashita | looked for
+
+TYPE: daily word
+WORD: ご飯 | ごはん | gohan
+SHORT MEANING: cooked rice
+FULL MEANING: cooked rice
+PICTURE: a single clear illustration of cooked rice
+SENTENCE: ご飯を買いました。
+ENGLISH: i bought cooked rice
+WORDS:
+ご飯 | ごはん | gohan | cooked rice
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: おにぎり | おにぎり | onigiri
+SHORT MEANING: rice ball
+FULL MEANING: rice ball
+PICTURE: a triangular rice ball with a small strip of nori; no sushi
+SENTENCE: おにぎりを買いました。
+ENGLISH: i bought rice ball
+WORDS:
+おにぎり | おにぎり | onigiri | rice ball
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 寿司 | すし | sushi
+SHORT MEANING: sushi
+FULL MEANING: sushi
+PICTURE: one piece of nigiri with fish on rice; no rice ball
+SENTENCE: 寿司を買いました。
+ENGLISH: i bought sushi
+WORDS:
+寿司 | すし | sushi | sushi
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: ラーメン | ラーメン | rāmen
+SHORT MEANING: ramen
+FULL MEANING: ramen
+PICTURE: a single clear illustration of ramen
+SENTENCE: ラーメンを買いました。
+ENGLISH: i bought ramen
+WORDS:
+ラーメン | ラーメン | rāmen | ramen
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: うどん | うどん | udon
+SHORT MEANING: udon
+FULL MEANING: udon
+PICTURE: a single clear illustration of udon
+SENTENCE: うどんを買いました。
+ENGLISH: i bought udon
+WORDS:
+うどん | うどん | udon | udon
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: そば | そば | soba
+SHORT MEANING: soba
+FULL MEANING: soba
+PICTURE: a single clear illustration of soba
+SENTENCE: そばを買いました。
+ENGLISH: i bought soba
+WORDS:
+そば | そば | soba | soba
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 焼きそば | やきそば | yakisoba
+SHORT MEANING: fried noodles
+FULL MEANING: fried noodles
+PICTURE: a single clear illustration of fried noodles
+SENTENCE: 焼きそばを買いました。
+ENGLISH: i bought fried noodles
+WORDS:
+焼きそば | やきそば | yakisoba | fried noodles
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 天ぷら | てんぷら | tenpura
+SHORT MEANING: tempura
+FULL MEANING: tempura
+PICTURE: a battered fried shrimp; no plain fried chicken
+SENTENCE: 天ぷらを買いました。
+ENGLISH: i bought tempura
+WORDS:
+天ぷら | てんぷら | tenpura | tempura
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 唐揚げ | からあげ | karāge
+SHORT MEANING: fried chicken
+FULL MEANING: fried chicken
+PICTURE: a single clear illustration of fried chicken
+SENTENCE: 唐揚げを買いました。
+ENGLISH: i bought fried chicken
+WORDS:
+唐揚げ | からあげ | karāge | fried chicken
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 餃子 | ぎょうざ | gyōza
+SHORT MEANING: dumplings
+FULL MEANING: dumplings
+PICTURE: a single clear illustration of dumplings
+SENTENCE: 餃子を買いました。
+ENGLISH: i bought dumplings
+WORDS:
+餃子 | ぎょうざ | gyōza | dumplings
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: カレー | カレー | karē
+SHORT MEANING: curry
+FULL MEANING: curry
+PICTURE: a single clear illustration of curry
+SENTENCE: カレーを買いました。
+ENGLISH: i bought curry
+WORDS:
+カレー | カレー | karē | curry
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 味噌汁 | みそしる | misoshiru
+SHORT MEANING: miso soup
+FULL MEANING: miso soup
+PICTURE: a single clear illustration of miso soup
+SENTENCE: 味噌汁を買いました。
+ENGLISH: i bought miso soup
+WORDS:
+味噌汁 | みそしる | misoshiru | miso soup
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 弁当 | べんとう | bentō
+SHORT MEANING: bento
+FULL MEANING: bento
+PICTURE: a single clear illustration of bento
+SENTENCE: 弁当を買いました。
+ENGLISH: i bought bento
+WORDS:
+弁当 | べんとう | bentō | bento
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 卵 | たまご | tamago
+SHORT MEANING: egg
+FULL MEANING: egg
+PICTURE: a single clear illustration of egg
+SENTENCE: 卵を買いました。
+ENGLISH: i bought egg
+WORDS:
+卵 | たまご | tamago | egg
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 目玉焼き | めだまやき | medamayaki
+SHORT MEANING: fried egg
+FULL MEANING: fried egg
+PICTURE: a single clear illustration of fried egg
+SENTENCE: 目玉焼きを買いました。
+ENGLISH: i bought fried egg
+WORDS:
+目玉焼き | めだまやき | medamayaki | fried egg
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 卵焼き | たまごやき | tamagoyaki
+SHORT MEANING: rolled omelet
+FULL MEANING: rolled omelet
+PICTURE: a single clear illustration of rolled omelet
+SENTENCE: 卵焼きを買いました。
+ENGLISH: i bought rolled omelet
+WORDS:
+卵焼き | たまごやき | tamagoyaki | rolled omelet
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 豆腐 | とうふ | tōfu
+SHORT MEANING: tofu
+FULL MEANING: tofu
+PICTURE: a single clear illustration of tofu
+SENTENCE: 豆腐を買いました。
+ENGLISH: i bought tofu
+WORDS:
+豆腐 | とうふ | tōfu | tofu
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 納豆 | なっとう | nattō
+SHORT MEANING: natto
+FULL MEANING: natto
+PICTURE: a single clear illustration of natto
+SENTENCE: 納豆を買いました。
+ENGLISH: i bought natto
+WORDS:
+納豆 | なっとう | nattō | natto
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 海苔 | のり | nori
+SHORT MEANING: seaweed sheet
+FULL MEANING: seaweed sheet
+PICTURE: a flat dark sheet of dried seaweed; no glue
+SENTENCE: 海苔を買いました。
+ENGLISH: i bought seaweed sheet
+WORDS:
+海苔 | のり | nori | seaweed sheet
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 梅干し | うめぼし | umeboshi
+SHORT MEANING: pickled plum
+FULL MEANING: pickled plum
+PICTURE: a single clear illustration of pickled plum
+SENTENCE: 梅干しを買いました。
+ENGLISH: i bought pickled plum
+WORDS:
+梅干し | うめぼし | umeboshi | pickled plum
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 漬物 | つけもの | tsukemono
+SHORT MEANING: pickles
+FULL MEANING: pickles
+PICTURE: a single clear illustration of pickles
+SENTENCE: 漬物を買いました。
+ENGLISH: i bought pickles
+WORDS:
+漬物 | つけもの | tsukemono | pickles
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 牛肉 | ぎゅうにく | gyūniku
+SHORT MEANING: beef
+FULL MEANING: beef
+PICTURE: a cut of beef; no live cow
+SENTENCE: 牛肉を買いました。
+ENGLISH: i bought beef
+WORDS:
+牛肉 | ぎゅうにく | gyūniku | beef
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 豚肉 | ぶたにく | butaniku
+SHORT MEANING: pork
+FULL MEANING: pork
+PICTURE: a cut of pork; no live pig
+SENTENCE: 豚肉を買いました。
+ENGLISH: i bought pork
+WORDS:
+豚肉 | ぶたにく | butaniku | pork
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 鶏肉 | とりにく | toriniku
+SHORT MEANING: chicken meat
+FULL MEANING: chicken meat
+PICTURE: raw chicken meat on a tray; no live bird
+SENTENCE: 鶏肉を買いました。
+ENGLISH: i bought chicken meat
+WORDS:
+鶏肉 | とりにく | toriniku | chicken meat
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 鮭 | さけ | sake
+SHORT MEANING: salmon
+FULL MEANING: salmon
+PICTURE: a salmon fillet; no whole live fish
+SENTENCE: 鮭を買いました。
+ENGLISH: i bought salmon
+WORDS:
+鮭 | さけ | sake | salmon
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: まぐろ | まぐろ | maguro
+SHORT MEANING: tuna
+FULL MEANING: tuna
+PICTURE: a deep-red tuna fillet; no salmon
+SENTENCE: まぐろを買いました。
+ENGLISH: i bought tuna
+WORDS:
+まぐろ | まぐろ | maguro | tuna
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: えび | えび | ebi
+SHORT MEANING: shrimp
+FULL MEANING: shrimp
+PICTURE: a single clear illustration of shrimp
+SENTENCE: えびを買いました。
+ENGLISH: i bought shrimp
+WORDS:
+えび | えび | ebi | shrimp
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: いか | いか | ika
+SHORT MEANING: squid
+FULL MEANING: squid
+PICTURE: a single clear illustration of squid
+SENTENCE: いかを買いました。
+ENGLISH: i bought squid
+WORDS:
+いか | いか | ika | squid
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: たこ | たこ | tako
+SHORT MEANING: octopus
+FULL MEANING: octopus
+PICTURE: a single clear illustration of octopus
+SENTENCE: たこを買いました。
+ENGLISH: i bought octopus
+WORDS:
+たこ | たこ | tako | octopus
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: しらす | しらす | shirasu
+SHORT MEANING: whitebait
+FULL MEANING: whitebait
+PICTURE: a single clear illustration of whitebait
+SENTENCE: しらすを買いました。
+ENGLISH: i bought whitebait
+WORDS:
+しらす | しらす | shirasu | whitebait
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: パン | パン | pan
+SHORT MEANING: bread
+FULL MEANING: bread
+PICTURE: a single clear illustration of bread
+SENTENCE: パンを買いました。
+ENGLISH: i bought bread
+WORDS:
+パン | パン | pan | bread
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 食パン | しょくパン | shokupan
+SHORT MEANING: sliced bread
+FULL MEANING: sliced bread
+PICTURE: a single clear illustration of sliced bread
+SENTENCE: 食パンを買いました。
+ENGLISH: i bought sliced bread
+WORDS:
+食パン | しょくパン | shokupan | sliced bread
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: チーズ | チーズ | chīzu
+SHORT MEANING: cheese
+FULL MEANING: cheese
+PICTURE: a single clear illustration of cheese
+SENTENCE: チーズを買いました。
+ENGLISH: i bought cheese
+WORDS:
+チーズ | チーズ | chīzu | cheese
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: バター | バター | batā
+SHORT MEANING: butter
+FULL MEANING: butter
+PICTURE: a single clear illustration of butter
+SENTENCE: バターを使いました。
+ENGLISH: i used butter
+WORDS:
+バター | バター | batā | butter
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: ヨーグルト | ヨーグルト | yōguruto
+SHORT MEANING: yogurt
+FULL MEANING: yogurt
+PICTURE: a single clear illustration of yogurt
+SENTENCE: ヨーグルトを買いました。
+ENGLISH: i bought yogurt
+WORDS:
+ヨーグルト | ヨーグルト | yōguruto | yogurt
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 牛乳 | ぎゅうにゅう | gyūnyū
+SHORT MEANING: milk
+FULL MEANING: milk
+PICTURE: a single clear illustration of milk
+SENTENCE: 牛乳を飲みました。
+ENGLISH: i drank milk
+WORDS:
+牛乳 | ぎゅうにゅう | gyūnyū | milk
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: 水 | みず | mizu
+SHORT MEANING: water
+FULL MEANING: water
+PICTURE: a single clear illustration of water
+SENTENCE: 水を飲みました。
+ENGLISH: i drank water
+WORDS:
+水 | みず | mizu | water
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: お茶 | おちゃ | ocha
+SHORT MEANING: tea
+FULL MEANING: tea
+PICTURE: a single clear illustration of tea
+SENTENCE: お茶を飲みました。
+ENGLISH: i drank tea
+WORDS:
+お茶 | おちゃ | ocha | tea
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: 緑茶 | りょくちゃ | ryokucha
+SHORT MEANING: green tea
+FULL MEANING: green tea
+PICTURE: a single clear illustration of green tea
+SENTENCE: 緑茶を飲みました。
+ENGLISH: i drank green tea
+WORDS:
+緑茶 | りょくちゃ | ryokucha | green tea
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: 紅茶 | こうちゃ | kōcha
+SHORT MEANING: black tea
+FULL MEANING: black tea
+PICTURE: a single clear illustration of black tea
+SENTENCE: 紅茶を飲みました。
+ENGLISH: i drank black tea
+WORDS:
+紅茶 | こうちゃ | kōcha | black tea
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: コーヒー | コーヒー | kōhī
+SHORT MEANING: coffee
+FULL MEANING: coffee
+PICTURE: a single clear illustration of coffee
+SENTENCE: コーヒーを飲みました。
+ENGLISH: i drank coffee
+WORDS:
+コーヒー | コーヒー | kōhī | coffee
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: ジュース | ジュース | jūsu
+SHORT MEANING: juice
+FULL MEANING: juice
+PICTURE: a single clear illustration of juice
+SENTENCE: ジュースを飲みました。
+ENGLISH: i drank juice
+WORDS:
+ジュース | ジュース | jūsu | juice
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: 麦茶 | むぎちゃ | mugicha
+SHORT MEANING: barley tea
+FULL MEANING: barley tea
+PICTURE: a single clear illustration of barley tea
+SENTENCE: 麦茶を飲みました。
+ENGLISH: i drank barley tea
+WORDS:
+麦茶 | むぎちゃ | mugicha | barley tea
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: 抹茶 | まっちゃ | matcha
+SHORT MEANING: matcha
+FULL MEANING: matcha
+PICTURE: a single clear illustration of matcha
+SENTENCE: 抹茶を飲みました。
+ENGLISH: i drank matcha
+WORDS:
+抹茶 | まっちゃ | matcha | matcha
+* を | を | o | marks what you drink
+飲みました | のみました | nomimashita | drank
+
+TYPE: daily word
+WORD: ケーキ | ケーキ | kēki
+SHORT MEANING: cake
+FULL MEANING: cake
+PICTURE: a single clear illustration of cake
+SENTENCE: ケーキを買いました。
+ENGLISH: i bought cake
+WORDS:
+ケーキ | ケーキ | kēki | cake
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: プリン | プリン | purin
+SHORT MEANING: custard pudding
+FULL MEANING: custard pudding
+PICTURE: a single clear illustration of custard pudding
+SENTENCE: プリンを買いました。
+ENGLISH: i bought custard pudding
+WORDS:
+プリン | プリン | purin | custard pudding
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: アイス | アイス | aisu
+SHORT MEANING: ice cream
+FULL MEANING: ice cream
+PICTURE: a single clear illustration of ice cream
+SENTENCE: アイスを買いました。
+ENGLISH: i bought ice cream
+WORDS:
+アイス | アイス | aisu | ice cream
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 団子 | だんご | dango
+SHORT MEANING: dango
+FULL MEANING: dango
+PICTURE: a single clear illustration of dango
+SENTENCE: 団子を買いました。
+ENGLISH: i bought dango
+WORDS:
+団子 | だんご | dango | dango
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 大福 | だいふく | daifuku
+SHORT MEANING: daifuku
+FULL MEANING: daifuku
+PICTURE: a single clear illustration of daifuku
+SENTENCE: 大福を買いました。
+ENGLISH: i bought daifuku
+WORDS:
+大福 | だいふく | daifuku | daifuku
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: たい焼き | たいやき | taiyaki
+SHORT MEANING: taiyaki
+FULL MEANING: taiyaki
+PICTURE: a single clear illustration of taiyaki
+SENTENCE: たい焼きを買いました。
+ENGLISH: i bought taiyaki
+WORDS:
+たい焼き | たいやき | taiyaki | taiyaki
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: どら焼き | どらやき | dorayaki
+SHORT MEANING: dorayaki
+FULL MEANING: dorayaki
+PICTURE: a single clear illustration of dorayaki
+SENTENCE: どら焼きを買いました。
+ENGLISH: i bought dorayaki
+WORDS:
+どら焼き | どらやき | dorayaki | dorayaki
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 餅 | もち | mochi
+SHORT MEANING: mochi
+FULL MEANING: mochi
+PICTURE: a single clear illustration of mochi
+SENTENCE: 餅を買いました。
+ENGLISH: i bought mochi
+WORDS:
+餅 | もち | mochi | mochi
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: せんべい | せんべい | senbei
+SHORT MEANING: rice cracker
+FULL MEANING: rice cracker
+PICTURE: a single clear illustration of rice cracker
+SENTENCE: せんべいを買いました。
+ENGLISH: i bought rice cracker
+WORDS:
+せんべい | せんべい | senbei | rice cracker
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: クッキー | クッキー | kukkī
+SHORT MEANING: cookie
+FULL MEANING: cookie
+PICTURE: a single clear illustration of cookie
+SENTENCE: クッキーを買いました。
+ENGLISH: i bought cookie
+WORDS:
+クッキー | クッキー | kukkī | cookie
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: チョコ | チョコ | choko
+SHORT MEANING: chocolate
+FULL MEANING: chocolate
+PICTURE: a single clear illustration of chocolate
+SENTENCE: チョコを買いました。
+ENGLISH: i bought chocolate
+WORDS:
+チョコ | チョコ | choko | chocolate
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 飴 | あめ | ame
+SHORT MEANING: candy
+FULL MEANING: candy
+PICTURE: one wrapped hard candy; no rain
+SENTENCE: 飴を買いました。
+ENGLISH: i bought candy
+WORDS:
+飴 | あめ | ame | candy
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 砂糖 | さとう | satō
+SHORT MEANING: sugar
+FULL MEANING: sugar
+PICTURE: a single clear illustration of sugar
+SENTENCE: 砂糖を使いました。
+ENGLISH: i used sugar
+WORDS:
+砂糖 | さとう | satō | sugar
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 塩 | しお | shio
+SHORT MEANING: salt
+FULL MEANING: salt
+PICTURE: a single clear illustration of salt
+SENTENCE: 塩を使いました。
+ENGLISH: i used salt
+WORDS:
+塩 | しお | shio | salt
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 醤油 | しょうゆ | shōyu
+SHORT MEANING: soy sauce
+FULL MEANING: soy sauce
+PICTURE: a single clear illustration of soy sauce
+SENTENCE: 醤油を使いました。
+ENGLISH: i used soy sauce
+WORDS:
+醤油 | しょうゆ | shōyu | soy sauce
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 味噌 | みそ | miso
+SHORT MEANING: miso
+FULL MEANING: miso
+PICTURE: a single clear illustration of miso
+SENTENCE: 味噌を使いました。
+ENGLISH: i used miso
+WORDS:
+味噌 | みそ | miso | miso
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 酢 | す | su
+SHORT MEANING: vinegar
+FULL MEANING: vinegar
+PICTURE: a single clear illustration of vinegar
+SENTENCE: 酢を使いました。
+ENGLISH: i used vinegar
+WORDS:
+酢 | す | su | vinegar
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 胡椒 | こしょう | koshō
+SHORT MEANING: pepper
+FULL MEANING: pepper
+PICTURE: a single clear illustration of pepper
+SENTENCE: 胡椒を使いました。
+ENGLISH: i used pepper
+WORDS:
+胡椒 | こしょう | koshō | pepper
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: わさび | わさび | wasabi
+SHORT MEANING: wasabi
+FULL MEANING: wasabi
+PICTURE: a single clear illustration of wasabi
+SENTENCE: わさびを使いました。
+ENGLISH: i used wasabi
+WORDS:
+わさび | わさび | wasabi | wasabi
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 生姜 | しょうが | shōga
+SHORT MEANING: ginger
+FULL MEANING: ginger
+PICTURE: a single clear illustration of ginger
+SENTENCE: 生姜を使いました。
+ENGLISH: i used ginger
+WORDS:
+生姜 | しょうが | shōga | ginger
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: にんにく | にんにく | ninniku
+SHORT MEANING: garlic
+FULL MEANING: garlic
+PICTURE: a single clear illustration of garlic
+SENTENCE: にんにくを使いました。
+ENGLISH: i used garlic
+WORDS:
+にんにく | にんにく | ninniku | garlic
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 蜂蜜 | はちみつ | hachimitsu
+SHORT MEANING: honey
+FULL MEANING: honey
+PICTURE: a single clear illustration of honey
+SENTENCE: 蜂蜜を使いました。
+ENGLISH: i used honey
+WORDS:
+蜂蜜 | はちみつ | hachimitsu | honey
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: りんご | りんご | ringo
+SHORT MEANING: apple
+FULL MEANING: apple
+PICTURE: a single clear illustration of apple
+SENTENCE: りんごを買いました。
+ENGLISH: i bought apple
+WORDS:
+りんご | りんご | ringo | apple
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: みかん | みかん | mikan
+SHORT MEANING: mandarin orange
+FULL MEANING: mandarin orange
+PICTURE: a single clear illustration of mandarin orange
+SENTENCE: みかんを買いました。
+ENGLISH: i bought mandarin orange
+WORDS:
+みかん | みかん | mikan | mandarin orange
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: バナナ | バナナ | banana
+SHORT MEANING: banana
+FULL MEANING: banana
+PICTURE: a single clear illustration of banana
+SENTENCE: バナナを買いました。
+ENGLISH: i bought banana
+WORDS:
+バナナ | バナナ | banana | banana
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: いちご | いちご | ichigo
+SHORT MEANING: strawberry
+FULL MEANING: strawberry
+PICTURE: a single clear illustration of strawberry
+SENTENCE: いちごを買いました。
+ENGLISH: i bought strawberry
+WORDS:
+いちご | いちご | ichigo | strawberry
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: ぶどう | ぶどう | budō
+SHORT MEANING: grapes
+FULL MEANING: grapes
+PICTURE: a single clear illustration of grapes
+SENTENCE: ぶどうを買いました。
+ENGLISH: i bought grapes
+WORDS:
+ぶどう | ぶどう | budō | grapes
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 桃 | もも | momo
+SHORT MEANING: peach
+FULL MEANING: peach
+PICTURE: a single clear illustration of peach
+SENTENCE: 桃を買いました。
+ENGLISH: i bought peach
+WORDS:
+桃 | もも | momo | peach
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 梨 | なし | nashi
+SHORT MEANING: pear
+FULL MEANING: pear
+PICTURE: a single clear illustration of pear
+SENTENCE: 梨を買いました。
+ENGLISH: i bought pear
+WORDS:
+梨 | なし | nashi | pear
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 柿 | かき | kaki
+SHORT MEANING: persimmon
+FULL MEANING: persimmon
+PICTURE: one orange persimmon with green calyx; no tomato
+SENTENCE: 柿を買いました。
+ENGLISH: i bought persimmon
+WORDS:
+柿 | かき | kaki | persimmon
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: すいか | すいか | suika
+SHORT MEANING: watermelon
+FULL MEANING: watermelon
+PICTURE: a single clear illustration of watermelon
+SENTENCE: すいかを買いました。
+ENGLISH: i bought watermelon
+WORDS:
+すいか | すいか | suika | watermelon
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: メロン | メロン | meron
+SHORT MEANING: melon
+FULL MEANING: melon
+PICTURE: a single clear illustration of melon
+SENTENCE: メロンを買いました。
+ENGLISH: i bought melon
+WORDS:
+メロン | メロン | meron | melon
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: レモン | レモン | remon
+SHORT MEANING: lemon
+FULL MEANING: lemon
+PICTURE: a single clear illustration of lemon
+SENTENCE: レモンを買いました。
+ENGLISH: i bought lemon
+WORDS:
+レモン | レモン | remon | lemon
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: キウイ | キウイ | kiui
+SHORT MEANING: kiwi fruit
+FULL MEANING: kiwi fruit
+PICTURE: a single clear illustration of kiwi fruit
+SENTENCE: キウイを買いました。
+ENGLISH: i bought kiwi fruit
+WORDS:
+キウイ | キウイ | kiui | kiwi fruit
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: さくらんぼ | さくらんぼ | sakuranbo
+SHORT MEANING: cherries
+FULL MEANING: cherries
+PICTURE: a single clear illustration of cherries
+SENTENCE: さくらんぼを買いました。
+ENGLISH: i bought cherries
+WORDS:
+さくらんぼ | さくらんぼ | sakuranbo | cherries
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: トマト | トマト | tomato
+SHORT MEANING: tomato
+FULL MEANING: tomato
+PICTURE: a single clear illustration of tomato
+SENTENCE: トマトを買いました。
+ENGLISH: i bought tomato
+WORDS:
+トマト | トマト | tomato | tomato
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: きゅうり | きゅうり | kyūri
+SHORT MEANING: cucumber
+FULL MEANING: cucumber
+PICTURE: a single clear illustration of cucumber
+SENTENCE: きゅうりを買いました。
+ENGLISH: i bought cucumber
+WORDS:
+きゅうり | きゅうり | kyūri | cucumber
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 人参 | にんじん | ninjin
+SHORT MEANING: carrot
+FULL MEANING: carrot
+PICTURE: a single clear illustration of carrot
+SENTENCE: 人参を買いました。
+ENGLISH: i bought carrot
+WORDS:
+人参 | にんじん | ninjin | carrot
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 大根 | だいこん | daikon
+SHORT MEANING: daikon
+FULL MEANING: daikon
+PICTURE: a single clear illustration of daikon
+SENTENCE: 大根を買いました。
+ENGLISH: i bought daikon
+WORDS:
+大根 | だいこん | daikon | daikon
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 玉ねぎ | たまねぎ | tamanegi
+SHORT MEANING: onion
+FULL MEANING: onion
+PICTURE: a single clear illustration of onion
+SENTENCE: 玉ねぎを買いました。
+ENGLISH: i bought onion
+WORDS:
+玉ねぎ | たまねぎ | tamanegi | onion
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: じゃがいも | じゃがいも | jagaimo
+SHORT MEANING: potato
+FULL MEANING: potato
+PICTURE: a single clear illustration of potato
+SENTENCE: じゃがいもを買いました。
+ENGLISH: i bought potato
+WORDS:
+じゃがいも | じゃがいも | jagaimo | potato
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: さつまいも | さつまいも | satsumaimo
+SHORT MEANING: sweet potato
+FULL MEANING: sweet potato
+PICTURE: a single clear illustration of sweet potato
+SENTENCE: さつまいもを買いました。
+ENGLISH: i bought sweet potato
+WORDS:
+さつまいも | さつまいも | satsumaimo | sweet potato
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: かぼちゃ | かぼちゃ | kabocha
+SHORT MEANING: pumpkin
+FULL MEANING: pumpkin
+PICTURE: a single clear illustration of pumpkin
+SENTENCE: かぼちゃを買いました。
+ENGLISH: i bought pumpkin
+WORDS:
+かぼちゃ | かぼちゃ | kabocha | pumpkin
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 白菜 | はくさい | hakusai
+SHORT MEANING: napa cabbage
+FULL MEANING: napa cabbage
+PICTURE: a single clear illustration of napa cabbage
+SENTENCE: 白菜を買いました。
+ENGLISH: i bought napa cabbage
+WORDS:
+白菜 | はくさい | hakusai | napa cabbage
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: キャベツ | キャベツ | kyabetsu
+SHORT MEANING: cabbage
+FULL MEANING: cabbage
+PICTURE: a single clear illustration of cabbage
+SENTENCE: キャベツを買いました。
+ENGLISH: i bought cabbage
+WORDS:
+キャベツ | キャベツ | kyabetsu | cabbage
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: レタス | レタス | retasu
+SHORT MEANING: lettuce
+FULL MEANING: lettuce
+PICTURE: a single clear illustration of lettuce
+SENTENCE: レタスを買いました。
+ENGLISH: i bought lettuce
+WORDS:
+レタス | レタス | retasu | lettuce
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: ほうれん草 | ほうれんそう | hōrensō
+SHORT MEANING: spinach
+FULL MEANING: spinach
+PICTURE: a single clear illustration of spinach
+SENTENCE: ほうれん草を買いました。
+ENGLISH: i bought spinach
+WORDS:
+ほうれん草 | ほうれんそう | hōrensō | spinach
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 枝豆 | えだまめ | edamame
+SHORT MEANING: edamame
+FULL MEANING: edamame
+PICTURE: a single clear illustration of edamame
+SENTENCE: 枝豆を買いました。
+ENGLISH: i bought edamame
+WORDS:
+枝豆 | えだまめ | edamame | edamame
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: なす | なす | nasu
+SHORT MEANING: eggplant
+FULL MEANING: eggplant
+PICTURE: a single clear illustration of eggplant
+SENTENCE: なすを買いました。
+ENGLISH: i bought eggplant
+WORDS:
+なす | なす | nasu | eggplant
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: ピーマン | ピーマン | pīman
+SHORT MEANING: green pepper
+FULL MEANING: green pepper
+PICTURE: a single clear illustration of green pepper
+SENTENCE: ピーマンを買いました。
+ENGLISH: i bought green pepper
+WORDS:
+ピーマン | ピーマン | pīman | green pepper
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: しいたけ | しいたけ | shiitake
+SHORT MEANING: shiitake
+FULL MEANING: shiitake
+PICTURE: a single clear illustration of shiitake
+SENTENCE: しいたけを買いました。
+ENGLISH: i bought shiitake
+WORDS:
+しいたけ | しいたけ | shiitake | shiitake
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: しめじ | しめじ | shimeji
+SHORT MEANING: shimeji
+FULL MEANING: shimeji
+PICTURE: a single clear illustration of shimeji
+SENTENCE: しめじを買いました。
+ENGLISH: i bought shimeji
+WORDS:
+しめじ | しめじ | shimeji | shimeji
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: えのき | えのき | enoki
+SHORT MEANING: enoki
+FULL MEANING: enoki
+PICTURE: a single clear illustration of enoki
+SENTENCE: えのきを買いました。
+ENGLISH: i bought enoki
+WORDS:
+えのき | えのき | enoki | enoki
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: アボカド | アボカド | abokado
+SHORT MEANING: avocado
+FULL MEANING: avocado
+PICTURE: a single clear illustration of avocado
+SENTENCE: アボカドを買いました。
+ENGLISH: i bought avocado
+WORDS:
+アボカド | アボカド | abokado | avocado
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 栗 | くり | kuri
+SHORT MEANING: chestnut
+FULL MEANING: chestnut
+PICTURE: a single clear illustration of chestnut
+SENTENCE: 栗を買いました。
+ENGLISH: i bought chestnut
+WORDS:
+栗 | くり | kuri | chestnut
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: ピーナッツ | ピーナッツ | pīnattsu
+SHORT MEANING: peanuts
+FULL MEANING: peanuts
+PICTURE: a single clear illustration of peanuts
+SENTENCE: ピーナッツを買いました。
+ENGLISH: i bought peanuts
+WORDS:
+ピーナッツ | ピーナッツ | pīnattsu | peanuts
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: アーモンド | アーモンド | āmondo
+SHORT MEANING: almonds
+FULL MEANING: almonds
+PICTURE: a single clear illustration of almonds
+SENTENCE: アーモンドを買いました。
+ENGLISH: i bought almonds
+WORDS:
+アーモンド | アーモンド | āmondo | almonds
+* を | を | o | marks what you buy
+買いました | かいました | kaimashita | bought
+
+TYPE: daily word
+WORD: 家 | いえ | ie
+SHORT MEANING: house
+FULL MEANING: house
+PICTURE: a single clear illustration of house
+SENTENCE: 家を掃除しました。
+ENGLISH: i cleaned the house
+WORDS:
+家 | いえ | ie | house
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 玄関 | げんかん | genkan
+SHORT MEANING: entryway
+FULL MEANING: entryway
+PICTURE: a single clear illustration of entryway
+SENTENCE: 玄関を掃除しました。
+ENGLISH: i cleaned the entryway
+WORDS:
+玄関 | げんかん | genkan | entryway
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 部屋 | へや | heya
+SHORT MEANING: room
+FULL MEANING: room
+PICTURE: a single clear illustration of room
+SENTENCE: 部屋を掃除しました。
+ENGLISH: i cleaned the room
+WORDS:
+部屋 | へや | heya | room
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 台所 | だいどころ | daidokoro
+SHORT MEANING: kitchen
+FULL MEANING: kitchen
+PICTURE: a single clear illustration of kitchen
+SENTENCE: 台所を掃除しました。
+ENGLISH: i cleaned the kitchen
+WORDS:
+台所 | だいどころ | daidokoro | kitchen
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: お風呂 | おふろ | ofuro
+SHORT MEANING: bath
+FULL MEANING: bath
+PICTURE: a single clear illustration of bath
+SENTENCE: お風呂を掃除しました。
+ENGLISH: i cleaned the bath
+WORDS:
+お風呂 | おふろ | ofuro | bath
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: トイレ | トイレ | toire
+SHORT MEANING: toilet
+FULL MEANING: toilet
+PICTURE: a single clear illustration of toilet
+SENTENCE: トイレを掃除しました。
+ENGLISH: i cleaned the toilet
+WORDS:
+トイレ | トイレ | toire | toilet
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 窓 | まど | mado
+SHORT MEANING: window
+FULL MEANING: window
+PICTURE: a single clear illustration of window
+SENTENCE: 窓を掃除しました。
+ENGLISH: i cleaned the window
+WORDS:
+窓 | まど | mado | window
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: ドア | ドア | doa
+SHORT MEANING: door
+FULL MEANING: door
+PICTURE: a single clear illustration of door
+SENTENCE: ドアを掃除しました。
+ENGLISH: i cleaned the door
+WORDS:
+ドア | ドア | doa | door
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 壁 | かべ | kabe
+SHORT MEANING: wall
+FULL MEANING: wall
+PICTURE: a single clear illustration of wall
+SENTENCE: 壁を掃除しました。
+ENGLISH: i cleaned the wall
+WORDS:
+壁 | かべ | kabe | wall
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 床 | ゆか | yuka
+SHORT MEANING: floor
+FULL MEANING: floor
+PICTURE: a single clear illustration of floor
+SENTENCE: 床を掃除しました。
+ENGLISH: i cleaned the floor
+WORDS:
+床 | ゆか | yuka | floor
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 屋根 | やね | yane
+SHORT MEANING: roof
+FULL MEANING: roof
+PICTURE: a single clear illustration of roof
+SENTENCE: 屋根を掃除しました。
+ENGLISH: i cleaned the roof
+WORDS:
+屋根 | やね | yane | roof
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 庭 | にわ | niwa
+SHORT MEANING: garden
+FULL MEANING: garden
+PICTURE: a single clear illustration of garden
+SENTENCE: 庭を掃除しました。
+ENGLISH: i cleaned the garden
+WORDS:
+庭 | にわ | niwa | garden
+* を | を | o | marks what you act on
+掃除しました | そうじしました | sōjishimashita | cleaned
+
+TYPE: daily word
+WORD: 畳 | たたみ | tatami
+SHORT MEANING: tatami mat
+FULL MEANING: tatami mat
+PICTURE: a single clear illustration of tatami mat
+SENTENCE: 畳を使いました。
+ENGLISH: i used the tatami mat
+WORDS:
+畳 | たたみ | tatami | tatami mat
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 布団 | ふとん | futon
+SHORT MEANING: futon
+FULL MEANING: futon
+PICTURE: a single clear illustration of futon
+SENTENCE: 布団を使いました。
+ENGLISH: i used the futon
+WORDS:
+布団 | ふとん | futon | futon
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 枕 | まくら | makura
+SHORT MEANING: pillow
+FULL MEANING: pillow
+PICTURE: a single clear illustration of pillow
+SENTENCE: 枕を使いました。
+ENGLISH: i used the pillow
+WORDS:
+枕 | まくら | makura | pillow
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 毛布 | もうふ | mōfu
+SHORT MEANING: blanket
+FULL MEANING: blanket
+PICTURE: a single clear illustration of blanket
+SENTENCE: 毛布を使いました。
+ENGLISH: i used the blanket
+WORDS:
+毛布 | もうふ | mōfu | blanket
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: ベッド | ベッド | beddo
+SHORT MEANING: bed
+FULL MEANING: bed
+PICTURE: a single clear illustration of bed
+SENTENCE: ベッドを使いました。
+ENGLISH: i used the bed
+WORDS:
+ベッド | ベッド | beddo | bed
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 机 | つくえ | tsukue
+SHORT MEANING: desk
+FULL MEANING: desk
+PICTURE: a single clear illustration of desk
+SENTENCE: 机を使いました。
+ENGLISH: i used the desk
+WORDS:
+机 | つくえ | tsukue | desk
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 椅子 | いす | isu
+SHORT MEANING: chair
+FULL MEANING: chair
+PICTURE: a single clear illustration of chair
+SENTENCE: 椅子を使いました。
+ENGLISH: i used the chair
+WORDS:
+椅子 | いす | isu | chair
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: ソファ | ソファ | sofa
+SHORT MEANING: sofa
+FULL MEANING: sofa
+PICTURE: a single clear illustration of sofa
+SENTENCE: ソファを使いました。
+ENGLISH: i used the sofa
+WORDS:
+ソファ | ソファ | sofa | sofa
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 棚 | たな | tana
+SHORT MEANING: shelf
+FULL MEANING: shelf
+PICTURE: a single clear illustration of shelf
+SENTENCE: 棚を使いました。
+ENGLISH: i used the shelf
+WORDS:
+棚 | たな | tana | shelf
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 本棚 | ほんだな | hondana
+SHORT MEANING: bookshelf
+FULL MEANING: bookshelf
+PICTURE: a single clear illustration of bookshelf
+SENTENCE: 本棚を使いました。
+ENGLISH: i used the bookshelf
+WORDS:
+本棚 | ほんだな | hondana | bookshelf
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 時計 | とけい | tokei
+SHORT MEANING: clock
+FULL MEANING: clock
+PICTURE: a single clear illustration of clock
+SENTENCE: 時計を使いました。
+ENGLISH: i used the clock
+WORDS:
+時計 | とけい | tokei | clock
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 鏡 | かがみ | kagami
+SHORT MEANING: mirror
+FULL MEANING: mirror
+PICTURE: a single clear illustration of mirror
+SENTENCE: 鏡を使いました。
+ENGLISH: i used the mirror
+WORDS:
+鏡 | かがみ | kagami | mirror
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: カーテン | カーテン | kāten
+SHORT MEANING: curtain
+FULL MEANING: curtain
+PICTURE: a single clear illustration of curtain
+SENTENCE: カーテンを使いました。
+ENGLISH: i used the curtain
+WORDS:
+カーテン | カーテン | kāten | curtain
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 照明 | しょうめい | shōmei
+SHORT MEANING: light fixture
+FULL MEANING: light fixture
+PICTURE: a single clear illustration of light fixture
+SENTENCE: 照明を使いました。
+ENGLISH: i used the light fixture
+WORDS:
+照明 | しょうめい | shōmei | light fixture
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 電球 | でんきゅう | denkyū
+SHORT MEANING: light bulb
+FULL MEANING: light bulb
+PICTURE: a single clear illustration of light bulb
+SENTENCE: 電球を使いました。
+ENGLISH: i used the light bulb
+WORDS:
+電球 | でんきゅう | denkyū | light bulb
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 冷蔵庫 | れいぞうこ | reizōko
+SHORT MEANING: refrigerator
+FULL MEANING: refrigerator
+PICTURE: a single clear illustration of refrigerator
+SENTENCE: 冷蔵庫を使いました。
+ENGLISH: i used the refrigerator
+WORDS:
+冷蔵庫 | れいぞうこ | reizōko | refrigerator
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 冷凍庫 | れいとうこ | reitōko
+SHORT MEANING: freezer
+FULL MEANING: freezer
+PICTURE: a single clear illustration of freezer
+SENTENCE: 冷凍庫を使いました。
+ENGLISH: i used the freezer
+WORDS:
+冷凍庫 | れいとうこ | reitōko | freezer
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 洗濯機 | せんたくき | sentakuki
+SHORT MEANING: washing machine
+FULL MEANING: washing machine
+PICTURE: a single clear illustration of washing machine
+SENTENCE: 洗濯機を使いました。
+ENGLISH: i used the washing machine
+WORDS:
+洗濯機 | せんたくき | sentakuki | washing machine
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 掃除機 | そうじき | sōjiki
+SHORT MEANING: vacuum cleaner
+FULL MEANING: vacuum cleaner
+PICTURE: a single clear illustration of vacuum cleaner
+SENTENCE: 掃除機を使いました。
+ENGLISH: i used the vacuum cleaner
+WORDS:
+掃除機 | そうじき | sōjiki | vacuum cleaner
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 炊飯器 | すいはんき | suihanki
+SHORT MEANING: rice cooker
+FULL MEANING: rice cooker
+PICTURE: a single clear illustration of rice cooker
+SENTENCE: 炊飯器を使いました。
+ENGLISH: i used the rice cooker
+WORDS:
+炊飯器 | すいはんき | suihanki | rice cooker
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 電子レンジ | でんしレンジ | denshirenji
+SHORT MEANING: microwave
+FULL MEANING: microwave
+PICTURE: a single clear illustration of microwave
+SENTENCE: 電子レンジを使いました。
+ENGLISH: i used the microwave
+WORDS:
+電子レンジ | でんしレンジ | denshirenji | microwave
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: オーブン | オーブン | ōbun
+SHORT MEANING: oven
+FULL MEANING: oven
+PICTURE: a single clear illustration of oven
+SENTENCE: オーブンを使いました。
+ENGLISH: i used the oven
+WORDS:
+オーブン | オーブン | ōbun | oven
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: やかん | やかん | yakan
+SHORT MEANING: kettle
+FULL MEANING: kettle
+PICTURE: a single clear illustration of kettle
+SENTENCE: やかんを使いました。
+ENGLISH: i used the kettle
+WORDS:
+やかん | やかん | yakan | kettle
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 鍋 | なべ | nabe
+SHORT MEANING: pot
+FULL MEANING: pot
+PICTURE: a single clear illustration of pot
+SENTENCE: 鍋を使いました。
+ENGLISH: i used the pot
+WORDS:
+鍋 | なべ | nabe | pot
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: フライパン | フライパン | furaipan
+SHORT MEANING: frying pan
+FULL MEANING: frying pan
+PICTURE: a single clear illustration of frying pan
+SENTENCE: フライパンを使いました。
+ENGLISH: i used the frying pan
+WORDS:
+フライパン | フライパン | furaipan | frying pan
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 包丁 | ほうちょう | hōchō
+SHORT MEANING: kitchen knife
+FULL MEANING: kitchen knife
+PICTURE: a single clear illustration of kitchen knife
+SENTENCE: 包丁を使いました。
+ENGLISH: i used the kitchen knife
+WORDS:
+包丁 | ほうちょう | hōchō | kitchen knife
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: まな板 | まないた | manaita
+SHORT MEANING: cutting board
+FULL MEANING: cutting board
+PICTURE: a single clear illustration of cutting board
+SENTENCE: まな板を使いました。
+ENGLISH: i used the cutting board
+WORDS:
+まな板 | まないた | manaita | cutting board
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 皿 | さら | sara
+SHORT MEANING: plate
+FULL MEANING: plate
+PICTURE: a single clear illustration of plate
+SENTENCE: 皿を使いました。
+ENGLISH: i used the plate
+WORDS:
+皿 | さら | sara | plate
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 茶碗 | ちゃわん | chawan
+SHORT MEANING: rice bowl
+FULL MEANING: rice bowl
+PICTURE: a small bowl filled with white rice; no tea
+SENTENCE: 茶碗を使いました。
+ENGLISH: i used the rice bowl
+WORDS:
+茶碗 | ちゃわん | chawan | rice bowl
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 箸 | はし | hashi
+SHORT MEANING: chopsticks
+FULL MEANING: chopsticks
+PICTURE: a matching pair of wooden chopsticks; no spoon
+SENTENCE: 箸を使いました。
+ENGLISH: i used the chopsticks
+WORDS:
+箸 | はし | hashi | chopsticks
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: スプーン | スプーン | supūn
+SHORT MEANING: spoon
+FULL MEANING: spoon
+PICTURE: a single clear illustration of spoon
+SENTENCE: スプーンを使いました。
+ENGLISH: i used the spoon
+WORDS:
+スプーン | スプーン | supūn | spoon
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: フォーク | フォーク | fōku
+SHORT MEANING: fork
+FULL MEANING: fork
+PICTURE: a single clear illustration of fork
+SENTENCE: フォークを使いました。
+ENGLISH: i used the fork
+WORDS:
+フォーク | フォーク | fōku | fork
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: ナイフ | ナイフ | naifu
+SHORT MEANING: table knife
+FULL MEANING: table knife
+PICTURE: a single clear illustration of table knife
+SENTENCE: ナイフを使いました。
+ENGLISH: i used the table knife
+WORDS:
+ナイフ | ナイフ | naifu | table knife
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: コップ | コップ | koppu
+SHORT MEANING: glass
+FULL MEANING: glass
+PICTURE: a clear straight-sided drinking glass; no handle
+SENTENCE: コップを使いました。
+ENGLISH: i used the glass
+WORDS:
+コップ | コップ | koppu | glass
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 湯飲み | ゆのみ | yunomi
+SHORT MEANING: tea cup
+FULL MEANING: tea cup
+PICTURE: a handleless cylindrical tea cup; no rice
+SENTENCE: 湯飲みを使いました。
+ENGLISH: i used the tea cup
+WORDS:
+湯飲み | ゆのみ | yunomi | tea cup
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: マグカップ | マグカップ | magukappu
+SHORT MEANING: mug
+FULL MEANING: mug
+PICTURE: a ceramic mug with a handle; no saucer
+SENTENCE: マグカップを使いました。
+ENGLISH: i used the mug
+WORDS:
+マグカップ | マグカップ | magukappu | mug
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 急須 | きゅうす | kyūsu
+SHORT MEANING: teapot
+FULL MEANING: teapot
+PICTURE: a single clear illustration of teapot
+SENTENCE: 急須を使いました。
+ENGLISH: i used the teapot
+WORDS:
+急須 | きゅうす | kyūsu | teapot
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used
+
+TYPE: daily word
+WORD: 水筒 | すいとう | suitō
+SHORT MEANING: water bottle
+FULL MEANING: water bottle
+PICTURE: a single clear illustration of water bottle
+SENTENCE: 水筒を使いました。
+ENGLISH: i used the water bottle
+WORDS:
+水筒 | すいとう | suitō | water bottle
+* を | を | o | marks what you act on
+使いました | つかいました | tsukaimashita | used

@@ -1,0 +1,12 @@
+# Local Netlify folder
+.netlify
+
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*

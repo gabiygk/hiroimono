@@ -1,0 +1,125 @@
+TYPE: story
+TITLE: にわか雨 | sudden rain
+
+STOP 1: 駅前 | えきまえ | ekimae | in front of the station
+SCENE: Ren and Mika run through the rain by the station.
+
+LINE: Ren
+SENTENCE: あ、雨だ！
+ENGLISH: oh, it’s raining!
+WORDS:
+あ | あ | a | oh
+雨 | あめ | ame | rain
+* だ | だ | da | is (casual です)
+
+LINE: Mika
+SENTENCE: 傘、ある？
+ENGLISH: got an umbrella?
+WORDS:
+傘 | かさ | kasa | umbrella
+ある | ある | aru | have, there is (casual)
+
+LINE: Ren
+SENTENCE: ないよ。コンビニまで走ろう！
+ENGLISH: nope. let’s run to the convenience store!
+WORDS:
+ない | ない | nai | don’t have, there isn’t (casual)
+* よ | よ | yo | adds “i’m telling you”
+コンビニ | コンビニ | konbini | convenience store
+* まで | まで | made | as far as
+走ろう | はしろう | hashirō | let’s run
+
+LINE: Mika
+SENTENCE: うん、行こう！
+ENGLISH: yeah, let’s go!
+WORDS:
+うん | うん | un | yeah
+行こう | いこう | ikō | let’s go
+
+STOP 2: コンビニ | コンビニ | konbini | convenience store
+SCENE: a konbini at night, Ren and Mika outside, the clerk at the till.
+
+LINE: clerk
+SENTENCE: いらっしゃいませ。
+ENGLISH: welcome!
+WORDS:
+いらっしゃいませ | いらっしゃいませ | irasshaimase | welcome (shops say it, you don’t answer)
+
+LINE: Mika
+SENTENCE: 傘、七百円だって。高いね。
+ENGLISH: the umbrella’s 700 yen, it says. pricey, huh.
+WORDS:
+傘 | かさ | kasa | umbrella
+七百円 | ななひゃくえん | nanahyaku en | 700 yen
+* だって | だって | datte | it says, apparently
+高い | たかい | takai | expensive
+* ね | ね | ne | “right?”
+
+LINE: Ren
+SENTENCE: 一本買って、二人で使おう。
+ENGLISH: let’s buy one and share it.
+WORDS:
+一本 | いっぽん | ippon | one (long thing)
+買って | かって | katte | buy, and then
+二人 | ふたり | futari | two people
+* で | で | de | as, between
+使おう | つかおう | tsukaō | let’s use
+
+LINE: clerk
+SENTENCE: 袋はご利用ですか。
+ENGLISH: would you like a bag?
+WORDS:
+袋 | ふくろ | fukuro | bag
+* は | は | wa | marks the topic
+ご利用ですか | ごりようですか | go-riyō desu ka | will you use it? (shop-polite)
+
+YOUR TURN: the clerk is looking at you. say something.
+
+REPLY: works | いえ、大丈夫です。 | ie, daijōbu desu.
+HAPPENS: “no, i’m fine.” the clerk nods. this is what most people say.
+
+REPLY: works | はい、お願いします。 | hai, onegai shimasu.
+HAPPENS: “yes, please.” you get a bag. it costs a few yen.
+
+REPLY: wrong | はい、元気です。 | hai, genki desu.
+HAPPENS: “yes, i’m well.” the clerk smiles politely and waits. try another one.
+
+STOP 3: 店の外 | みせのそと | mise no soto | outside the shop
+SCENE: Ren and Mika outside the shop, under a rainbow.
+
+LINE: Ren
+SENTENCE: あれ？雨、もうやんでる。
+ENGLISH: huh? the rain’s already stopped.
+WORDS:
+あれ | あれ | are | huh
+雨 | あめ | ame | rain
+もう | もう | mō | already
+やんでる | やんでる | yanderu | has stopped (casual)
+
+LINE: Mika
+SENTENCE: 見て、虹だ！
+ENGLISH: look, a rainbow!
+WORDS:
+見て | みて | mite | look!
+虹 | にじ | niji | rainbow
+* だ | だ | da | is (casual です)
+
+LINE: Ren
+SENTENCE: じゃあ、傘は明日使おう。
+ENGLISH: then let’s use the umbrella tomorrow.
+WORDS:
+じゃあ | じゃあ | jā | well then
+傘 | かさ | kasa | umbrella
+* は | は | wa | marks the topic
+明日 | あした | ashita | tomorrow
+使おう | つかおう | tsukaō | let’s use
+
+LINE: Mika
+SENTENCE: 明日は晴れだよ。
+ENGLISH: tomorrow’s going to be sunny.
+WORDS:
+明日 | あした | ashita | tomorrow
+* は | は | wa | marks the topic
+晴れ | はれ | hare | sunny weather
+* だ | だ | da | is (casual です)
+* よ | よ | yo | adds “i’m telling you”

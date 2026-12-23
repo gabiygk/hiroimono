@@ -1,0 +1,1367 @@
+TYPE: grammar drink
+SET: 1
+SENTENCE: 私___学生、兄は先生。
+ROMAJI: watashi ___ gakusei, ani wa sensei.
+ENGLISH: as for me, i’m a student; my brother is a teacher.
+ANSWER: は
+WHY: use は to contrast two topics.
+
+TYPE: grammar drink
+SET: 1
+SENTENCE: 何___見えますか。
+ROMAJI: nani ___ miemasu ka.
+ENGLISH: what can you see?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 1
+SENTENCE: 水___ください。
+ROMAJI: mizu ___ kudasai.
+ENGLISH: water, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 1
+SENTENCE: 駅___行きます。
+ROMAJI: eki ___ ikimasu.
+ENGLISH: i’m going to the station.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 1
+SENTENCE: 家___料理します。
+ROMAJI: ie ___ ryōri shimasu.
+ENGLISH: i cook at home.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 1
+SENTENCE: 友達___話しました。
+ROMAJI: tomodachi ___ hanashimashita.
+ENGLISH: i talked with a friend.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 2
+SENTENCE: 今日___休みです。
+ROMAJI: kyō ___ yasumi desu.
+ENGLISH: as for today, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 2
+SENTENCE: 何___来ましたか。
+ROMAJI: nani ___ kimashita ka.
+ENGLISH: what came?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 2
+SENTENCE: お茶___ください。
+ROMAJI: ocha ___ kudasai.
+ENGLISH: tea, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 2
+SENTENCE: 学校___行きます。
+ROMAJI: gakkō ___ ikimasu.
+ENGLISH: i’m going to the school.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 2
+SENTENCE: 公園___散歩します。
+ROMAJI: kōen ___ sanpo shimasu.
+ENGLISH: i take a walk in the park.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 2
+SENTENCE: 家族___旅行します。
+ROMAJI: kazoku ___ ryokō shimasu.
+ENGLISH: i’ll travel with my family.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 3
+SENTENCE: 明日___休みです。
+ROMAJI: ashita ___ yasumi desu.
+ENGLISH: as for tomorrow, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 3
+SENTENCE: 何___ありますか。
+ROMAJI: nani ___ arimasu ka.
+ENGLISH: what is there?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 3
+SENTENCE: コーヒー___ください。
+ROMAJI: kōhī ___ kudasai.
+ENGLISH: coffee, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 3
+SENTENCE: 公園___行きます。
+ROMAJI: kōen ___ ikimasu.
+ENGLISH: i’m going to the park.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 3
+SENTENCE: カフェ___待ちます。
+ROMAJI: kafe ___ machimasu.
+ENGLISH: i’ll wait at the cafe.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 3
+SENTENCE: 先生___話します。
+ROMAJI: sensei ___ hanashimasu.
+ENGLISH: i’ll talk with the teacher.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 4
+SENTENCE: 昨日___休みです。
+ROMAJI: kinō ___ yasumi desu.
+ENGLISH: as for yesterday, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 4
+SENTENCE: 何___好きですか。
+ROMAJI: nani ___ suki desu ka.
+ENGLISH: what do you like?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 4
+SENTENCE: パン___ください。
+ROMAJI: pan ___ kudasai.
+ENGLISH: bread, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 4
+SENTENCE: ホテル___行きます。
+ROMAJI: hoteru ___ ikimasu.
+ENGLISH: i’m going to the hotel.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 4
+SENTENCE: 学校___勉強します。
+ROMAJI: gakkō ___ benkyō shimasu.
+ENGLISH: i study at school.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 4
+SENTENCE: 友達___食べました。
+ROMAJI: tomodachi ___ tabemashita.
+ENGLISH: i ate with a friend.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 5
+SENTENCE: 今週___休みです。
+ROMAJI: konshū ___ yasumi desu.
+ENGLISH: as for this week, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 5
+SENTENCE: 何___欲しいですか。
+ROMAJI: nani ___ hoshii desu ka.
+ENGLISH: what do you want?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 5
+SENTENCE: 寿司___ください。
+ROMAJI: sushi ___ kudasai.
+ENGLISH: sushi, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 5
+SENTENCE: 銀行___行きます。
+ROMAJI: ginkō ___ ikimasu.
+ENGLISH: i’m going to the bank.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 5
+SENTENCE: 駅___会います。
+ROMAJI: eki ___ aimasu.
+ENGLISH: we’ll meet at the station.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 5
+SENTENCE: 家族___帰ります。
+ROMAJI: kazoku ___ kaerimasu.
+ENGLISH: i’ll go home with my family.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 6
+SENTENCE: 先週___休みです。
+ROMAJI: senshū ___ yasumi desu.
+ENGLISH: as for last week, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 6
+SENTENCE: どれ___いいですか。
+ROMAJI: dore ___ ii desu ka.
+ENGLISH: which one is good?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 6
+SENTENCE: 弁当___ください。
+ROMAJI: bentō ___ kudasai.
+ENGLISH: bento, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 6
+SENTENCE: 薬局___行きます。
+ROMAJI: yakkyoku ___ ikimasu.
+ENGLISH: i’m going to the pharmacy.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 6
+SENTENCE: ホテル___休みます。
+ROMAJI: hoteru ___ yasumimasu.
+ENGLISH: i rest at the hotel.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 6
+SENTENCE: 先生___歩きます。
+ROMAJI: sensei ___ arukimasu.
+ENGLISH: i’ll walk with the teacher.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 7
+SENTENCE: 今月___休みです。
+ROMAJI: kongetsu ___ yasumi desu.
+ENGLISH: as for this month, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 7
+SENTENCE: 誰___来ましたか。
+ROMAJI: dare ___ kimashita ka.
+ENGLISH: who came?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 7
+SENTENCE: 本___ください。
+ROMAJI: hon ___ kudasai.
+ENGLISH: book, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 7
+SENTENCE: 病院___行きます。
+ROMAJI: byōin ___ ikimasu.
+ENGLISH: i’m going to the hospital.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 7
+SENTENCE: 図書館___読みます。
+ROMAJI: toshokan ___ yomimasu.
+ENGLISH: i read at the library.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 7
+SENTENCE: 友達___行きます。
+ROMAJI: tomodachi ___ ikimasu.
+ENGLISH: i’ll go with a friend.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 8
+SENTENCE: 先月___休みです。
+ROMAJI: sengetsu ___ yasumi desu.
+ENGLISH: as for last month, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 8
+SENTENCE: 誰___いますか。
+ROMAJI: dare ___ imasu ka.
+ENGLISH: who is there?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 8
+SENTENCE: 傘___ください。
+ROMAJI: kasa ___ kudasai.
+ENGLISH: umbrella, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 8
+SENTENCE: 図書館___行きます。
+ROMAJI: toshokan ___ ikimasu.
+ENGLISH: i’m going to the library.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 8
+SENTENCE: 大学___働きます。
+ROMAJI: daigaku ___ hatarakimasu.
+ENGLISH: i work at the university.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 8
+SENTENCE: 家族___食べます。
+ROMAJI: kazoku ___ tabemasu.
+ENGLISH: i’ll eat with my family.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 9
+SENTENCE: 朝___休みです。
+ROMAJI: asa ___ yasumi desu.
+ENGLISH: as for morning, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 9
+SENTENCE: どこ___近いですか。
+ROMAJI: doko ___ chikai desu ka.
+ENGLISH: which place is near?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 9
+SENTENCE: 切符___ください。
+ROMAJI: kippu ___ kudasai.
+ENGLISH: ticket, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 9
+SENTENCE: 神社___行きます。
+ROMAJI: jinja ___ ikimasu.
+ENGLISH: i’m going to the Shinto shrine.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 9
+SENTENCE: 店___買います。
+ROMAJI: mise ___ kaimasu.
+ENGLISH: i buy it at the shop.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 9
+SENTENCE: 先生___勉強します。
+ROMAJI: sensei ___ benkyō shimasu.
+ENGLISH: i study with the teacher.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 10
+SENTENCE: 夜___休みです。
+ROMAJI: yoru ___ yasumi desu.
+ENGLISH: as for night, it is a day off.
+ANSWER: は
+WHY: は introduces the time being discussed.
+
+TYPE: grammar drink
+SET: 10
+SENTENCE: 誰___来ますか。
+ROMAJI: dare ___ kimasu ka.
+ENGLISH: who will come?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 10
+SENTENCE: 服___ください。
+ROMAJI: fuku ___ kudasai.
+ENGLISH: clothes, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 10
+SENTENCE: 空港___行きます。
+ROMAJI: kūkō ___ ikimasu.
+ENGLISH: i’m going to the airport.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 10
+SENTENCE: 市場___買いました。
+ROMAJI: ichiba ___ kaimashita.
+ENGLISH: i bought it at the market.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 10
+SENTENCE: 友達___帰りました。
+ROMAJI: tomodachi ___ kaerimashita.
+ENGLISH: i went home with a friend.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 11
+SENTENCE: 日本語___好きです。
+ROMAJI: nihongo ___ suki desu.
+ENGLISH: as for Japanese, i like it.
+ANSWER: は
+WHY: は marks a topic; here the English emphasizes it.
+
+TYPE: grammar drink
+SET: 11
+SENTENCE: 何___聞こえますか。
+ROMAJI: nani ___ kikoemasu ka.
+ENGLISH: what can you hear?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 11
+SENTENCE: 靴___ください。
+ROMAJI: kutsu ___ kudasai.
+ENGLISH: shoes, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 11
+SENTENCE: カフェ___行きます。
+ROMAJI: kafe ___ ikimasu.
+ENGLISH: i’m going to the cafe.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 11
+SENTENCE: 部屋___寝ます。
+ROMAJI: heya ___ nemasu.
+ENGLISH: i sleep in my room.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 11
+SENTENCE: 家族___住んでいます。
+ROMAJI: kazoku ___ sunde imasu.
+ENGLISH: i live with my family.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 12
+SENTENCE: 漢字___好きです。
+ROMAJI: kanji ___ suki desu.
+ENGLISH: as for kanji, i like it.
+ANSWER: は
+WHY: は marks a topic; here the English emphasizes it.
+
+TYPE: grammar drink
+SET: 12
+SENTENCE: どれ___安いですか。
+ROMAJI: dore ___ yasui desu ka.
+ENGLISH: which one is inexpensive?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 12
+SENTENCE: 地図___ください。
+ROMAJI: chizu ___ kudasai.
+ENGLISH: map, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 12
+SENTENCE: 大学___行きます。
+ROMAJI: daigaku ___ ikimasu.
+ENGLISH: i’m going to the university.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 12
+SENTENCE: 食堂___食べます。
+ROMAJI: shokudō ___ tabemasu.
+ENGLISH: i eat in the dining hall.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 12
+SENTENCE: 先生___行きました。
+ROMAJI: sensei ___ ikimashita.
+ENGLISH: i went with the teacher.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 13
+SENTENCE: 英語___好きです。
+ROMAJI: eigo ___ suki desu.
+ENGLISH: as for English language, i like it.
+ANSWER: は
+WHY: は marks a topic; here the English emphasizes it.
+
+TYPE: grammar drink
+SET: 13
+SENTENCE: 何___必要ですか。
+ROMAJI: nani ___ hitsuyō desu ka.
+ENGLISH: what is needed?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 13
+SENTENCE: 鍵___ください。
+ROMAJI: kagi ___ kudasai.
+ENGLISH: key, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 13
+SENTENCE: 市場___行きます。
+ROMAJI: ichiba ___ ikimasu.
+ENGLISH: i’m going to the market.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 13
+SENTENCE: 庭___遊びます。
+ROMAJI: niwa ___ asobimasu.
+ENGLISH: i play in the garden.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 13
+SENTENCE: 友達___散歩します。
+ROMAJI: tomodachi ___ sanpo shimasu.
+ENGLISH: i take a walk with a friend.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 14
+SENTENCE: 旅行___好きです。
+ROMAJI: ryokō ___ suki desu.
+ENGLISH: as for travel, trip, i like it.
+ANSWER: は
+WHY: は marks a topic; here the English emphasizes it.
+
+TYPE: grammar drink
+SET: 14
+SENTENCE: 誰___作りましたか。
+ROMAJI: dare ___ tsukurimashita ka.
+ENGLISH: who made it?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 14
+SENTENCE: 写真___ください。
+ROMAJI: shashin ___ kudasai.
+ENGLISH: photograph, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 14
+SENTENCE: 本屋___行きます。
+ROMAJI: hon'ya ___ ikimasu.
+ENGLISH: i’m going to the bookshop.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 14
+SENTENCE: 会社___働きます。
+ROMAJI: kaisha ___ hatarakimasu.
+ENGLISH: i work at the office.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 14
+SENTENCE: 家族___買いました。
+ROMAJI: kazoku ___ kaimashita.
+ENGLISH: i bought it with my family.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 15
+SENTENCE: 仕事___好きです。
+ROMAJI: shigoto ___ suki desu.
+ENGLISH: as for work, job, i like it.
+ANSWER: は
+WHY: は marks a topic; here the English emphasizes it.
+
+TYPE: grammar drink
+SET: 15
+SENTENCE: 何___ありますか。
+ROMAJI: nani ___ arimasu ka.
+ENGLISH: what is there?
+ANSWER: が
+WHY: が identifies the thing or person described.
+
+TYPE: grammar drink
+SET: 15
+SENTENCE: 手紙___ください。
+ROMAJI: tegami ___ kudasai.
+ENGLISH: letter, please.
+ANSWER: を
+WHY: を marks the thing requested with ください.
+
+TYPE: grammar drink
+SET: 15
+SENTENCE: 花屋___行きます。
+ROMAJI: hanaya ___ ikimasu.
+ENGLISH: i’m going to the flower shop.
+ANSWER: に
+WHY: に marks the destination of movement.
+
+TYPE: grammar drink
+SET: 15
+SENTENCE: 台所___洗います。
+ROMAJI: daidokoro ___ araimasu.
+ENGLISH: i wash it in the kitchen.
+ANSWER: で
+WHY: で marks where an activity takes place.
+
+TYPE: grammar drink
+SET: 15
+SENTENCE: 先生___帰りました。
+ROMAJI: sensei ___ kaerimashita.
+ENGLISH: i went home with the teacher.
+ANSWER: と
+WHY: と marks the person you do something with.
+
+TYPE: grammar drink
+SET: 16
+NEW LABELS: ます, ました, ません, たい, て, た
+SENTENCE: 食べ___。
+ROMAJI: tabe ___.
+ENGLISH: i ate.
+ANSWER: ました
+WHY: polite past ends in ました.
+
+TYPE: grammar drink
+SET: 16
+NEW LABELS: ます, ました, ません, たい, て, た
+SENTENCE: 行き___。
+ROMAJI: iki ___.
+ENGLISH: i will go (polite).
+ANSWER: ます
+WHY: ます makes a polite nonpast verb.
+
+TYPE: grammar drink
+SET: 16
+NEW LABELS: ます, ました, ません, たい, て, た
+SENTENCE: 飲み___。
+ROMAJI: nomi ___.
+ENGLISH: i do not drink (polite).
+ANSWER: ません
+WHY: ません is polite nonpast negative.
+
+TYPE: grammar drink
+SET: 16
+NEW LABELS: ます, ました, ません, たい, て, た
+SENTENCE: 見___です。
+ROMAJI: mi ___ desu.
+ENGLISH: i want to see it.
+ANSWER: たい
+WHY: たい expresses what you want to do.
+
+TYPE: grammar drink
+SET: 16
+NEW LABELS: ます, ました, ません, たい, て, た
+SENTENCE: 待っ___ください。
+ROMAJI: mat ___ kudasai.
+ENGLISH: please wait.
+ANSWER: て
+WHY: て before ください makes a request.
+
+TYPE: grammar drink
+SET: 16
+NEW LABELS: ます, ました, ません, たい, て, た
+SENTENCE: 買っ___。
+ROMAJI: kat ___.
+ENGLISH: i bought it (casual).
+ANSWER: た
+WHY: 買った is the casual past of 買う.
+
+TYPE: grammar drink
+SET: 17
+NEW LABELS: ない, かった, た, て, ます, たい
+SENTENCE: 食べ___。
+ROMAJI: tabe ___.
+ENGLISH: i won’t eat (casual).
+ANSWER: ない
+WHY: ない makes a casual negative verb.
+
+TYPE: grammar drink
+SET: 17
+NEW LABELS: ない, かった, た, て, ます, たい
+SENTENCE: 見な___。
+ROMAJI: mina ___.
+ENGLISH: i did not see it (casual).
+ANSWER: かった
+WHY: なかった is casual past negative.
+
+TYPE: grammar drink
+SET: 17
+NEW LABELS: ない, かった, た, て, ます, たい
+SENTENCE: 寝___。
+ROMAJI: ne ___.
+ENGLISH: i slept (casual).
+ANSWER: た
+WHY: ichidan verbs add た for casual past.
+
+TYPE: grammar drink
+SET: 17
+NEW LABELS: ない, かった, た, て, ます, たい
+SENTENCE: 起き___ください。
+ROMAJI: oki ___ kudasai.
+ENGLISH: please wake up.
+ANSWER: て
+WHY: て plus ください makes a request.
+
+TYPE: grammar drink
+SET: 17
+NEW LABELS: ない, かった, た, て, ます, たい
+SENTENCE: 教え___。
+ROMAJI: oshie ___.
+ENGLISH: i teach (polite).
+ANSWER: ます
+WHY: ます is polite nonpast.
+
+TYPE: grammar drink
+SET: 17
+NEW LABELS: ない, かった, た, て, ます, たい
+SENTENCE: 忘れ___。
+ROMAJI: wasure ___.
+ENGLISH: i want to forget it.
+ANSWER: たい
+WHY: たい expresses the speaker's desire.
+
+TYPE: grammar drink
+SET: 18
+NEW LABELS: です, でした, ない, かった, くない, だった
+SENTENCE: 学生___。
+ROMAJI: gakusei ___.
+ENGLISH: i’m a student (polite).
+ANSWER: です
+WHY: nouns take です for polite nonpast.
+
+TYPE: grammar drink
+SET: 18
+NEW LABELS: です, でした, ない, かった, くない, だった
+SENTENCE: 先生___。
+ROMAJI: sensei ___.
+ENGLISH: i was a teacher (polite).
+ANSWER: でした
+WHY: でした is polite past for nouns.
+
+TYPE: grammar drink
+SET: 18
+NEW LABELS: です, でした, ない, かった, くない, だった
+SENTENCE: 時間が___。
+ROMAJI: jikan ga ___.
+ENGLISH: i don’t have time (casual).
+ANSWER: ない
+WHY: ない is the negative of ある.
+
+TYPE: grammar drink
+SET: 18
+NEW LABELS: です, でした, ない, かった, くない, だった
+SENTENCE: 寒___です。
+ROMAJI: samu ___ desu.
+ENGLISH: it was cold (polite).
+ANSWER: かった
+WHY: replace final い with かった for past.
+
+TYPE: grammar drink
+SET: 18
+NEW LABELS: です, でした, ない, かった, くない, だった
+SENTENCE: 高___です。
+ROMAJI: taka ___ desu.
+ENGLISH: it isn’t expensive.
+ANSWER: くない
+WHY: replace final い with くない for negative.
+
+TYPE: grammar drink
+SET: 18
+NEW LABELS: です, でした, ない, かった, くない, だった
+SENTENCE: 静か___。
+ROMAJI: shizuka ___.
+ENGLISH: it was quiet (casual).
+ANSWER: だった
+WHY: な-adjectives take だった in casual past.
+
+TYPE: grammar drink
+SET: 19
+NEW LABELS: て, で, た, だ, ます, ない
+SENTENCE: 書い___ください。
+ROMAJI: kai ___ kudasai.
+ENGLISH: please write it.
+ANSWER: て
+WHY: 書く becomes 書いて in the て-form.
+
+TYPE: grammar drink
+SET: 19
+NEW LABELS: て, で, た, だ, ます, ない
+SENTENCE: 飲ん___ください。
+ROMAJI: non ___ kudasai.
+ENGLISH: please drink it.
+ANSWER: で
+WHY: verbs ending in む become んで in て-form.
+
+TYPE: grammar drink
+SET: 19
+NEW LABELS: て, で, た, だ, ます, ない
+SENTENCE: 行っ___。
+ROMAJI: it ___.
+ENGLISH: i went (casual).
+ANSWER: た
+WHY: 行く has the special past form 行った.
+
+TYPE: grammar drink
+SET: 19
+NEW LABELS: て, で, た, だ, ます, ない
+SENTENCE: 読ん___。
+ROMAJI: yon ___.
+ENGLISH: i read it (casual past).
+ANSWER: だ
+WHY: 読む changes to 読んだ in casual past.
+
+TYPE: grammar drink
+SET: 19
+NEW LABELS: て, で, た, だ, ます, ない
+SENTENCE: 話し___。
+ROMAJI: hanashi ___.
+ENGLISH: i speak (polite).
+ANSWER: ます
+WHY: attach ます to the polite stem.
+
+TYPE: grammar drink
+SET: 19
+NEW LABELS: て, で, た, だ, ます, ない
+SENTENCE: 買わ___。
+ROMAJI: kawa ___.
+ENGLISH: i won’t buy it (casual).
+ANSWER: ない
+WHY: 買う becomes 買わない in the negative.
+
+TYPE: grammar drink
+SET: 20
+NEW LABELS: たい, くない, かった, て, よう, ます
+SENTENCE: 行き___です。
+ROMAJI: iki ___ desu.
+ENGLISH: i want to go.
+ANSWER: たい
+WHY: add たい to the verb stem.
+
+TYPE: grammar drink
+SET: 20
+NEW LABELS: たい, くない, かった, て, よう, ます
+SENTENCE: 食べた___です。
+ROMAJI: tabeta ___ desu.
+ENGLISH: i don’t want to eat.
+ANSWER: くない
+WHY: たい becomes たくない in the negative.
+
+TYPE: grammar drink
+SET: 20
+NEW LABELS: たい, くない, かった, て, よう, ます
+SENTENCE: 会いた___です。
+ROMAJI: aita ___ desu.
+ENGLISH: i wanted to meet.
+ANSWER: かった
+WHY: たい becomes たかった in the past.
+
+TYPE: grammar drink
+SET: 20
+NEW LABELS: たい, くない, かった, て, よう, ます
+SENTENCE: 見___ください。
+ROMAJI: mi ___ kudasai.
+ENGLISH: please look.
+ANSWER: て
+WHY: て plus ください is a polite request.
+
+TYPE: grammar drink
+SET: 20
+NEW LABELS: たい, くない, かった, て, よう, ます
+SENTENCE: 食べ___。
+ROMAJI: tabe ___.
+ENGLISH: let’s eat (casual).
+ANSWER: よう
+WHY: ichidan verbs add よう for a casual suggestion.
+
+TYPE: grammar drink
+SET: 20
+NEW LABELS: たい, くない, かった, て, よう, ます
+SENTENCE: 飲み___。
+ROMAJI: nomi ___.
+ENGLISH: i drink (polite).
+ANSWER: ます
+WHY: ます is the polite nonpast ending.
+
+TYPE: grammar drink
+SET: 21
+NEW LABELS: まだ, もう, すぐ, もっと, 少し, いつも
+SENTENCE: ___食べていません。
+ROMAJI: ___ tabete imasen.
+ENGLISH: i haven't eaten yet.
+ANSWER: まだ
+WHY: まだ with a negative means not yet.
+
+TYPE: grammar drink
+SET: 21
+NEW LABELS: まだ, もう, すぐ, もっと, 少し, いつも
+SENTENCE: ___食べました。
+ROMAJI: ___ tabemashita.
+ENGLISH: i already ate.
+ANSWER: もう
+WHY: もう means already in this context.
+
+TYPE: grammar drink
+SET: 21
+NEW LABELS: まだ, もう, すぐ, もっと, 少し, いつも
+SENTENCE: ___行きます。
+ROMAJI: ___ ikimasu.
+ENGLISH: i’ll go right away.
+ANSWER: すぐ
+WHY: すぐ means immediately.
+
+TYPE: grammar drink
+SET: 21
+NEW LABELS: まだ, もう, すぐ, もっと, 少し, いつも
+SENTENCE: ___食べたいです。
+ROMAJI: ___ tabetai desu.
+ENGLISH: i want to eat more.
+ANSWER: もっと
+WHY: もっと means more.
+
+TYPE: grammar drink
+SET: 21
+NEW LABELS: まだ, もう, すぐ, もっと, 少し, いつも
+SENTENCE: ___話せます。
+ROMAJI: ___ hanasemasu.
+ENGLISH: i can speak a little.
+ANSWER: 少し
+WHY: 少し indicates a small amount.
+
+TYPE: grammar drink
+SET: 21
+NEW LABELS: まだ, もう, すぐ, もっと, 少し, いつも
+SENTENCE: ___電車で行きます。
+ROMAJI: ___ densha de ikimasu.
+ENGLISH: i always go by train.
+ANSWER: いつも
+WHY: いつも means always.
+
+TYPE: grammar drink
+SET: 22
+NEW LABELS: から, まで, より, だけ, でも, ので
+SENTENCE: 駅___歩きます。
+ROMAJI: eki ___ arukimasu.
+ENGLISH: i walk from the station.
+ANSWER: から
+WHY: から marks a starting point.
+
+TYPE: grammar drink
+SET: 22
+NEW LABELS: から, まで, より, だけ, でも, ので
+SENTENCE: 駅___歩きます。
+ROMAJI: eki ___ arukimasu.
+ENGLISH: i walk as far as the station.
+ANSWER: まで
+WHY: まで marks an endpoint.
+
+TYPE: grammar drink
+SET: 22
+NEW LABELS: から, まで, より, だけ, でも, ので
+SENTENCE: 犬___猫が好き。
+ROMAJI: inu ___ neko ga suki.
+ENGLISH: i like cats more than dogs.
+ANSWER: より
+WHY: より introduces the comparison baseline.
+
+TYPE: grammar drink
+SET: 22
+NEW LABELS: から, まで, より, だけ, でも, ので
+SENTENCE: 水___飲みます。
+ROMAJI: mizu ___ nomimasu.
+ENGLISH: i drink only water.
+ANSWER: だけ
+WHY: だけ restricts something to only that.
+
+TYPE: grammar drink
+SET: 22
+NEW LABELS: から, まで, より, だけ, でも, ので
+SENTENCE: 雨___行きます。
+ROMAJI: ame ___ ikimasu.
+ENGLISH: i’ll go even if it rains.
+ANSWER: でも
+WHY: でも can mean even in that situation.
+
+TYPE: grammar drink
+SET: 22
+NEW LABELS: から, まで, より, だけ, でも, ので
+SENTENCE: 寒い___帰ります。
+ROMAJI: samui ___ kaerimasu.
+ENGLISH: since it is cold, i’ll go home.
+ANSWER: ので
+WHY: ので gives a reason in a softer way.
+
+TYPE: grammar drink
+SET: 23
+NEW LABELS: これ, それ, あれ, ここ, そこ, どこ
+SENTENCE: ___をください。
+ROMAJI: ___ o kudasai.
+ENGLISH: this one near me, please.
+ANSWER: これ
+WHY: これ refers to a thing near the speaker.
+
+TYPE: grammar drink
+SET: 23
+NEW LABELS: これ, それ, あれ, ここ, そこ, どこ
+SENTENCE: ___をください。
+ROMAJI: ___ o kudasai.
+ENGLISH: that one near you, please.
+ANSWER: それ
+WHY: それ refers to a thing near the listener.
+
+TYPE: grammar drink
+SET: 23
+NEW LABELS: これ, それ, あれ, ここ, そこ, どこ
+SENTENCE: ___をください。
+ROMAJI: ___ o kudasai.
+ENGLISH: that one over there, please.
+ANSWER: あれ
+WHY: あれ points to a thing far from both people.
+
+TYPE: grammar drink
+SET: 23
+NEW LABELS: これ, それ, あれ, ここ, そこ, どこ
+SENTENCE: ___に座ります。
+ROMAJI: ___ ni suwarimasu.
+ENGLISH: i’ll sit here by me.
+ANSWER: ここ
+WHY: ここ means here near the speaker.
+
+TYPE: grammar drink
+SET: 23
+NEW LABELS: これ, それ, あれ, ここ, そこ, どこ
+SENTENCE: ___に座って。
+ROMAJI: ___ ni suwatte.
+ENGLISH: sit there near you (casual).
+ANSWER: そこ
+WHY: そこ means there near the listener.
+
+TYPE: grammar drink
+SET: 23
+NEW LABELS: これ, それ, あれ, ここ, そこ, どこ
+SENTENCE: 駅は___ですか。
+ROMAJI: eki wa ___ desu ka.
+ENGLISH: where is the station?
+ANSWER: どこ
+WHY: どこ asks about a place.
+
+TYPE: grammar drink
+SET: 24
+NEW LABELS: の, も, か, へ, や, だけ
+SENTENCE: 私___傘です。
+ROMAJI: watashi ___ kasa desu.
+ENGLISH: it’s my umbrella.
+ANSWER: の
+WHY: の links an owner to a thing.
+
+TYPE: grammar drink
+SET: 24
+NEW LABELS: の, も, か, へ, や, だけ
+SENTENCE: 私___行きます。
+ROMAJI: watashi ___ ikimasu.
+ENGLISH: i’ll go too.
+ANSWER: も
+WHY: も adds the speaker to a group.
+
+TYPE: grammar drink
+SET: 24
+NEW LABELS: の, も, か, へ, や, だけ
+SENTENCE: 水です___。
+ROMAJI: mizu desu ___.
+ENGLISH: is it water?
+ANSWER: か
+WHY: か makes a polite question.
+
+TYPE: grammar drink
+SET: 24
+NEW LABELS: の, も, か, へ, や, だけ
+SENTENCE: 東京___向かいます。
+ROMAJI: tōkyō ___ mukaimasu.
+ENGLISH: i’m heading toward Tokyo.
+ANSWER: へ
+WHY: へ indicates a direction.
+
+TYPE: grammar drink
+SET: 24
+NEW LABELS: の, も, か, へ, や, だけ
+SENTENCE: 本___雑誌を買う。
+ROMAJI: hon ___ zasshi o kau.
+ENGLISH: i buy books, magazines and such.
+ANSWER: や
+WHY: や lists examples, not an exhaustive list.
+
+TYPE: grammar drink
+SET: 24
+NEW LABELS: の, も, か, へ, や, だけ
+SENTENCE: 一つ___ください。
+ROMAJI: hitotsu ___ kudasai.
+ENGLISH: just one, please.
+ANSWER: だけ
+WHY: だけ means only.
+
+TYPE: grammar drink
+SET: 25
+NEW LABELS: 誰, 何, どこ, いつ, どう, いくら
+SENTENCE: ___に会いましたか。
+ROMAJI: ___ ni aimashita ka.
+ENGLISH: who did you meet?
+ANSWER: 誰
+WHY: 誰 asks about a person.
+
+TYPE: grammar drink
+SET: 25
+NEW LABELS: 誰, 何, どこ, いつ, どう, いくら
+SENTENCE: ___を買いましたか。
+ROMAJI: ___ o kaimashita ka.
+ENGLISH: what did you buy?
+ANSWER: 何
+WHY: 何 asks what something is.
+
+TYPE: grammar drink
+SET: 25
+NEW LABELS: 誰, 何, どこ, いつ, どう, いくら
+SENTENCE: ___に行きますか。
+ROMAJI: ___ ni ikimasu ka.
+ENGLISH: where are you going?
+ANSWER: どこ
+WHY: どこ asks about a place.
+
+TYPE: grammar drink
+SET: 25
+NEW LABELS: 誰, 何, どこ, いつ, どう, いくら
+SENTENCE: ___来ますか。
+ROMAJI: ___ kimasu ka.
+ENGLISH: when will you come?
+ANSWER: いつ
+WHY: いつ asks about time.
+
+TYPE: grammar drink
+SET: 25
+NEW LABELS: 誰, 何, どこ, いつ, どう, いくら
+SENTENCE: ___でしたか。
+ROMAJI: ___ deshita ka.
+ENGLISH: how was it?
+ANSWER: どう
+WHY: どう asks how something is or was.
+
+TYPE: grammar drink
+SET: 25
+NEW LABELS: 誰, 何, どこ, いつ, どう, いくら
+SENTENCE: これは___ですか。
+ROMAJI: kore wa ___ desu ka.
+ENGLISH: how much is this?
+ANSWER: いくら
+WHY: いくら asks the price.
+
+TYPE: grammar drink
+SET: 26
+NEW LABELS: ません, ました, ます, たい, しょう, ないで
+SENTENCE: 食べ___。
+ROMAJI: tabe ___.
+ENGLISH: i won’t eat (polite).
+ANSWER: ません
+WHY: ません makes the polite negative.
+
+TYPE: grammar drink
+SET: 26
+NEW LABELS: ません, ました, ます, たい, しょう, ないで
+SENTENCE: 買い___。
+ROMAJI: kai ___.
+ENGLISH: i bought it (polite).
+ANSWER: ました
+WHY: ました makes the polite past.
+
+TYPE: grammar drink
+SET: 26
+NEW LABELS: ません, ました, ます, たい, しょう, ないで
+SENTENCE: 帰り___。
+ROMAJI: kaeri ___.
+ENGLISH: i’m going home (polite).
+ANSWER: ます
+WHY: ます indicates polite nonpast.
+
+TYPE: grammar drink
+SET: 26
+NEW LABELS: ません, ました, ます, たい, しょう, ないで
+SENTENCE: 読み___です。
+ROMAJI: yomi ___ desu.
+ENGLISH: i want to read it.
+ANSWER: たい
+WHY: たい attaches to the polite stem.
+
+TYPE: grammar drink
+SET: 26
+NEW LABELS: ません, ました, ます, たい, しょう, ないで
+SENTENCE: 行きま___。
+ROMAJI: ikima ___.
+ENGLISH: let’s go (polite).
+ANSWER: しょう
+WHY: ましょう makes a polite suggestion.
+
+TYPE: grammar drink
+SET: 26
+NEW LABELS: ません, ました, ます, たい, しょう, ないで
+SENTENCE: 入ら___ください。
+ROMAJI: haira ___ kudasai.
+ENGLISH: please don’t enter.
+ANSWER: ないで
+WHY: ないでください asks someone not to do something.
+
+TYPE: grammar drink
+SET: 27
+NEW LABELS: いる, ある, いた, あった, ない, いない
+SENTENCE: 猫が___。
+ROMAJI: neko ga ___.
+ENGLISH: there’s a cat (casual).
+ANSWER: いる
+WHY: いる is used for people and animals.
+
+TYPE: grammar drink
+SET: 27
+NEW LABELS: いる, ある, いた, あった, ない, いない
+SENTENCE: 傘が___。
+ROMAJI: kasa ga ___.
+ENGLISH: there’s an umbrella (casual).
+ANSWER: ある
+WHY: ある is used for nonliving things.
+
+TYPE: grammar drink
+SET: 27
+NEW LABELS: いる, ある, いた, あった, ない, いない
+SENTENCE: 犬が___。
+ROMAJI: inu ga ___.
+ENGLISH: there was a dog (casual).
+ANSWER: いた
+WHY: いた is the past of いる.
+
+TYPE: grammar drink
+SET: 27
+NEW LABELS: いる, ある, いた, あった, ない, いない
+SENTENCE: 本が___。
+ROMAJI: hon ga ___.
+ENGLISH: there was a book (casual).
+ANSWER: あった
+WHY: あった is the past of ある.
+
+TYPE: grammar drink
+SET: 27
+NEW LABELS: いる, ある, いた, あった, ない, いない
+SENTENCE: 時間が___。
+ROMAJI: jikan ga ___.
+ENGLISH: there’s no time (casual).
+ANSWER: ない
+WHY: ない is the negative of ある.
+
+TYPE: grammar drink
+SET: 27
+NEW LABELS: いる, ある, いた, あった, ない, いない
+SENTENCE: 誰も___。
+ROMAJI: dare mo ___.
+ENGLISH: no one is here (casual).
+ANSWER: いない
+WHY: いない is the negative of いる.

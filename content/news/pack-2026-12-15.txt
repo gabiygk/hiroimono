@@ -1,0 +1,367 @@
+TYPE: news
+DATE: 2026-12-14
+BIG CHARACTER: 嵐
+HEADLINE: 今年の漢字は嵐
+HEADLINE ENGLISH: this year’s kanji is storm
+SOURCE: Jiji Press / Nippon.com | https://www.nippon.com/en/articles/-/58892
+
+SENTENCE: 今年の漢字は嵐です。
+ENGLISH: this year’s kanji is storm
+WORDS:
+今年 | ことし | kotoshi | this year
+* の | の | no | links two nouns
+漢字 | かんじ | kanji | kanji
+* は | は | wa | marks the topic
+嵐 | あらし | arashi | storm
+* です | です | desu | polite ending
+
+SENTENCE: 発表は京都でありました。
+ENGLISH: the announcement took place in Kyoto
+WORDS:
+発表 | はっぴょう | happyō | announcement
+* は | は | wa | marks the topic
+京都 | きょうと | kyōto | Kyoto
+* で | で | de | marks where it happens
+ありました | ありました | arimashita | took place
+
+SENTENCE: 多くの人が嵐に投票しました。
+ENGLISH: many people voted for storm
+WORDS:
+多く | おおく | ōku | many
+* の | の | no | links two nouns
+人 | ひと | hito | people
+* が | が | ga | marks what is described
+嵐 | あらし | arashi | storm
+* に | に | ni | marks the target or time
+投票しました | とうひょうしました | tōhyōshimashita | voted
+
+SENTENCE: お寺で大きな字を書きました。
+ENGLISH: a large character was written at a temple
+WORDS:
+お寺 | おてら | otera | temple
+* で | で | de | marks where it happens
+大きな | おおきな | ōkina | large
+字 | じ | ji | character
+* を | を | o | marks what you act on
+書きました | かきました | kakimashita | wrote
+
+TRUE OR FALSE: 発表は東京でした。 | happyō wa tōkyō deshita.
+ANSWER: false
+WHY: it was in Kyoto.
+
+TYPE: news
+DATE: 2026-12-11
+BIG CHARACTER: 鉄
+HEADLINE: 年末の新幹線
+HEADLINE ENGLISH: bullet trains at year-end
+SOURCE: Nippon TV NEWS 24 JAPAN | https://www.ntv.co.jp/englishnews/articles/2021nhj4y0vvvqpnzyd0.html
+
+SENTENCE: 年末の新幹線の予約が多いです。
+ENGLISH: there are many bookings for year-end bullet trains
+WORDS:
+年末 | ねんまつ | nenmatsu | year-end
+* の | の | no | links two nouns
+新幹線 | しんかんせん | shinkansen | bullet train
+* の | の | no | links two nouns
+予約 | よやく | yoyaku | reservation
+* が | が | ga | marks what is described
+多い | おおい | ōi | many
+* です | です | desu | polite ending
+
+SENTENCE: 東京からの電車は 29日と 30日が混みそうです。
+ENGLISH: trains from Tokyo are expected to be busy on the 29th and 30th
+WORDS:
+東京 | とうきょう | tōkyō | Tokyo
+* から | から | kara | from
+* の | の | no | links two nouns
+電車 | でんしゃ | densha | train
+は 29日 | にじゅうくにち | nijūkunichi | 29th
+と 30日 | さんじゅうにち | sanjūnichi | 30th
+* が | が | ga | marks what is described
+混みそうです | こみそうです | komisōdesu | likely to be crowded
+
+SENTENCE: 1月3日は東京に帰る人が多そうです。
+ENGLISH: many people are expected to return to Tokyo on January 3
+WORDS:
+1月3日 | いちがつみっか | ichigatsumikka | January 3
+* は | は | wa | marks the topic
+東京 | とうきょう | tōkyō | Tokyo
+* に | に | ni | marks the destination
+帰る | かえる | kaeru | return
+人 | ひと | hito | people
+* が | が | ga | marks what is described
+多そうです | おおそうです | ōsōdesu | likely to be many
+
+SENTENCE: JRは早めの予約をすすめています。
+ENGLISH: JR recommends booking early
+WORDS:
+JR | ジェイアール | jeiāru | JR
+* は | は | wa | marks the topic
+早め | はやめ | hayame | early
+* の | の | no | links two nouns
+予約 | よやく | yoyaku | reservation
+* を | を | o | marks what you act on
+すすめています | すすめています | susumeteimasu | is recommending
+
+TRUE OR FALSE: JRは早めの予約をすすめています。 | jeiāru wa hayame no yoyaku o susumeteimasu.
+ANSWER: true
+WHY: JR asks travelers to book early.
+
+TYPE: news
+DATE: 2026-12-15
+BIG CHARACTER: 雪
+HEADLINE: スキー場と雨
+HEADLINE ENGLISH: rain at ski resorts
+SOURCE: Euronews | https://www.euronews.com/2026/12/15/warm-weather-and-rain-force-ski-resorts-in-japan-and-south-korea-to-shut-slopes-and-delay-
+
+SENTENCE: 長野で雨が降りました。
+ENGLISH: it rained in Nagano
+WORDS:
+長野 | ながの | nagano | Nagano
+* で | で | de | marks where it happens
+雨 | あめ | ame | rain
+* が | が | ga | marks what is described
+降りました | ふりました | furimashita | fell
+
+SENTENCE: 雪がとけました。
+ENGLISH: snow melted
+WORDS:
+雪 | ゆき | yuki | snow
+* が | が | ga | marks what is described
+とけました | とけました | tokemashita | melted
+
+SENTENCE: 富士見のスキー場は 19日に開く予定です。
+ENGLISH: the Fujimi ski resort plans to open on the 19th
+WORDS:
+富士見 | ふじみ | fujimi | Fujimi
+* の | の | no | links two nouns
+スキー場 | スキーじょう | sukījō | ski resort
+は 19日 | じゅうくにち | jūkunichi | 19th
+* に | に | ni | marks the time
+開く | ひらく | hiraku | open
+予定 | よてい | yotei | plan
+* です | です | desu | polite ending
+
+SENTENCE: 大分のスキー場も開く日が変わりました。
+ENGLISH: a ski resort in Oita also changed its opening date
+WORDS:
+大分 | おおいた | ōita | Oita
+* の | の | no | links two nouns
+スキー場 | スキーじょう | sukījō | ski resort
+* も | も | mo | also
+開く | ひらく | hiraku | open
+日 | ひ | hi | day
+* が | が | ga | marks what is described
+変わりました | かわりました | kawarimashita | changed
+
+TRUE OR FALSE: 富士見は 12日に開きました。 | fujimi jūninichi ni hirakimashita.
+ANSWER: false
+WHY: the new planned date is the 19th.
+
+TYPE: news
+DATE: 2026-12-13
+BIG CHARACTER: 空
+HEADLINE: 札幌への新しい便
+HEADLINE ENGLISH: a new flight to Sapporo
+SOURCE: Travel Off Path | https://www.traveloffpath.com/americans-can-now-fly-nonstop-from-san-francisco-to-japans-winter-wonderland-with-world-class-skiing-iconic-ramen/
+
+SENTENCE: 12月11日に新しい便が始まりました。
+ENGLISH: a new flight service began on December 11
+WORDS:
+12月11日 | じゅうにがつじゅういちにち | jūnigatsujūichinichi | December 11
+* に | に | ni | marks the time
+新しい | あたらしい | atarashii | new
+便 | びん | bin | flight
+* が | が | ga | marks what is described
+始まりました | はじまりました | hajimarimashita | began
+
+SENTENCE: サンフランシスコから札幌へ飛びます。
+ENGLISH: it flies from San Francisco to Sapporo
+WORDS:
+サンフランシスコ | サンフランシスコ | sanfuranshisuko | San Francisco
+* から | から | kara | from
+札幌 | さっぽろ | sapporo | Sapporo
+* へ | へ | e | toward
+飛びます | とびます | tobimasu | flies
+
+SENTENCE: 乗り換えはありません。
+ENGLISH: there is no transfer
+WORDS:
+乗り換え | のりかえ | norikae | transfer
+* は | は | wa | marks the topic
+ありません | ありません | arimasen | there isn't
+
+SENTENCE: 週に 3回飛ぶ予定です。
+ENGLISH: it is scheduled to fly three times a week
+WORDS:
+週 | しゅう | shū | week
+に 3回 | さんかい | sankai | three times
+飛ぶ | とぶ | tobu | fly
+予定 | よてい | yotei | plan
+* です | です | desu | polite ending
+
+TRUE OR FALSE: 乗り換えがあります。 | norikae ga arimasu.
+ANSWER: false
+WHY: it is a nonstop flight.
+
+TYPE: news
+DATE: 2026-12-10
+BIG CHARACTER: 名
+HEADLINE: 人気の赤ちゃんの名前
+HEADLINE ENGLISH: popular baby names
+SOURCE: Nippon.com | https://www.nippon.com/en/articles/-/58412
+
+SENTENCE: 今年の赤ちゃんの名前の調査がありました。
+ENGLISH: there was a survey of this year’s baby names
+WORDS:
+今年 | ことし | kotoshi | this year
+* の | の | no | links two nouns
+赤ちゃん | あかちゃん | akachan | babies
+* の | の | no | links two nouns
+名前 | なまえ | namae | name
+* の | の | no | links two nouns
+調査 | ちょうさ | chōsa | survey
+* が | が | ga | marks what is described
+ありました | ありました | arimashita | was held
+
+SENTENCE: 女の子は陽葵が一番でした。
+ENGLISH: Himari was number one for girls
+WORDS:
+女の子 | おんなのこ | onnanoko | girls
+* は | は | wa | marks the topic
+陽葵 | ひまり | himari | Himari
+* が | が | ga | marks what is described
+一番 | いちばん | ichiban | number one
+* でした | でした | deshita | polite past ending
+
+SENTENCE: 男の子は朔が一番でした。
+ENGLISH: Saku was number one for boys
+WORDS:
+男の子 | おとこのこ | otokonoko | boys
+* は | は | wa | marks the topic
+朔 | さく | saku | Saku
+* が | が | ga | marks what is described
+一番 | いちばん | ichiban | number one
+* でした | でした | deshita | polite past ending
+
+SENTENCE: 去年は翠が女の子の一番でした。
+ENGLISH: last year Sui was number one for girls
+WORDS:
+去年 | きょねん | kyonen | last year
+* は | は | wa | marks the topic
+翠 | すい | sui | Sui
+* が | が | ga | marks what is described
+女の子 | おんなのこ | onnanoko | girls
+* の | の | no | links two nouns
+一番 | いちばん | ichiban | number one
+* でした | でした | deshita | polite past ending
+
+TRUE OR FALSE: 男の子の一番は朔です。 | otokonoko no ichiban wa saku desu.
+ANSWER: true
+WHY: Saku topped the boys’ ranking.
+
+TYPE: news
+DATE: 2026-12-09
+BIG CHARACTER: 祝
+HEADLINE: 雅子さまの誕生日
+HEADLINE ENGLISH: Empress Masako’s birthday
+SOURCE: Nippon TV NEWS 24 JAPAN | https://www.ntv.co.jp/englishnews/articles/20218fnn1h1k12os9ybh.html
+
+SENTENCE: 12月9日は雅子さまの誕生日です。
+ENGLISH: December 9 is Empress Masako’s birthday
+WORDS:
+12月9日 | じゅうにがつここのか | jūnigatsukokonoka | December 9
+* は | は | wa | marks the topic
+雅子さま | まさこさま | masakosama | Empress Masako
+* の | の | no | links two nouns
+誕生日 | たんじょうび | tanjōbi | birthday
+* です | です | desu | polite ending
+
+SENTENCE: 63歳になりました。
+ENGLISH: she turned 63
+WORDS:
+63歳 | ろくじゅうさんさい | rokujūsansai | 63 years old
+* に | に | ni | marks the target or time
+なりました | なりました | narimashita | turned
+
+SENTENCE: 今年はオランダとベルギーに行きました。
+ENGLISH: this year she went to the Netherlands and Belgium
+WORDS:
+今年 | ことし | kotoshi | this year
+* は | は | wa | marks the topic
+オランダ | オランダ | oranda | Netherlands
+* と | と | to | with
+ベルギー | ベルギー | berugī | Belgium
+* に | に | ni | marks the destination
+行きました | いきました | ikimashita | went
+
+SENTENCE: 若い人にも外国を知ってほしいと話しました。
+ENGLISH: she expressed hope that young people would learn about other countries
+WORDS:
+若い | わかい | wakai | young
+人 | ひと | hito | people
+* に | に | ni | marks the target or time
+* も | も | mo | also
+外国 | がいこく | gaikoku | foreign countries
+* を | を | o | marks what you act on
+知ってほしい | しってほしい | shittehoshii | want to know
+* と | と | to | with
+話しました | はなしました | hanashimashita | spoke
+
+TRUE OR FALSE: 雅子さまは 63歳になりました。 | masakosama rokujūsansai ni narimashita.
+ANSWER: true
+WHY: she turned 63 on December 9.
+
+TYPE: news
+DATE: 2026-12-14
+BIG CHARACTER: 星
+HEADLINE: 宇宙から来た石
+HEADLINE ENGLISH: material from space
+SOURCE: JAXA / Institute of Space and Astronautical Science | https://www.isas.jaxa.jp/topics/004709.html
+
+SENTENCE: ベンヌは小惑星です。
+ENGLISH: Bennu is an asteroid
+WORDS:
+ベンヌ | ベンヌ | bennu | Bennu
+* は | は | wa | marks the topic
+小惑星 | しょうわくせい | shōwakusei | asteroid
+* です | です | desu | polite ending
+
+SENTENCE: 2023年にベンヌの試料が地球に来ました。
+ENGLISH: a sample from Bennu reached Earth in 2023
+WORDS:
+2023年 | にせんにじゅうさんねん | nisennijūsannen | 2023
+* に | に | ni | marks the destination
+ベンヌ | ベンヌ | bennu | Bennu
+* の | の | no | links two nouns
+試料 | しりょう | shiryō | sample
+* が | が | ga | marks what is described
+地球 | ちきゅう | chikyū | Earth
+* に | に | ni | marks the destination
+来ました | きました | kimashita | came
+
+SENTENCE: 日本の研究者たちが試料を調べました。
+ENGLISH: researchers including scientists from Japan examined the sample
+WORDS:
+日本 | にほん | nihon | Japan
+* の | の | no | links two nouns
+研究者 | けんきゅうしゃ | kenkyūsha | researchers
+たち | たち | tachi | group
+* が | が | ga | marks what is described
+試料 | しりょう | shiryō | sample
+* を | を | o | marks what you act on
+調べました | しらべました | shirabemashita | examined
+
+SENTENCE: リン酸塩の新しい発見がありました。
+ENGLISH: they made a new discovery about phosphate salts
+WORDS:
+リン酸塩 | りんさんえん | rinsan'en | phosphate salts
+* の | の | no | links two nouns
+新しい | あたらしい | atarashii | new
+発見 | はっけん | hakken | discovery
+* が | が | ga | marks what is described
+ありました | ありました | arimashita | was made
+
+TRUE OR FALSE: 試料は 2023年に地球に来ました。 | shiryō nisennijūsannen ni chikyū ni kimashita.
+ANSWER: true
+WHY: the sample arrived in 2023.

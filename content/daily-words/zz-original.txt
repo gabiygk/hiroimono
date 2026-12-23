@@ -1,0 +1,90 @@
+TYPE: daily word
+WORD: 猫舌 | ねこじた | nekojita
+SHORT MEANING: cat tongue
+FULL MEANING: someone who can’t handle hot food
+PICTURE: a black cat with a red collar
+SENTENCE: 私は猫舌なので、ラーメンをゆっくり食べます。
+ENGLISH: i have a cat tongue, so i eat ramen slowly.
+WORDS:
+私 | わたし | watashi | i, me
+* は | は | wa | marks the topic
+猫舌 | ねこじた | nekojita | cat tongue
+* なので | なので | na node | because (it’s so)
+ラーメン | ラーメン | rāmen | ramen
+* を | を | o | marks the thing you eat
+ゆっくり | ゆっくり | yukkuri | slowly
+食べます | たべます | tabemasu | eat
+
+TYPE: daily word
+WORD: 雨宿り | あまやどり | amayadori
+SHORT MEANING: waiting out rain
+FULL MEANING: waiting out the rain under someone’s roof
+PICTURE: an open red umbrella in the rain
+SENTENCE: コンビニで雨宿りをしました。
+ENGLISH: i waited out the rain at a convenience store.
+WORDS:
+コンビニ | コンビニ | konbini | convenience store
+* で | で | de | at, where it happens
+雨宿り | あまやどり | amayadori | waiting out the rain
+* を | を | o | marks the thing you do
+しました | しました | shimashita | did
+
+TYPE: daily word
+WORD: 木漏れ日 | こもれび | komorebi
+SHORT MEANING: light through leaves
+FULL MEANING: sunlight coming through leaves
+PICTURE: a pine tree and a red sun
+SENTENCE: 木漏れ日の中で本を読みました。
+ENGLISH: i read a book in the light under the trees.
+WORDS:
+木漏れ日 | こもれび | komorebi | light through leaves
+* の | の | no | links two nouns, like “of”
+中 | なか | naka | inside, middle
+* で | で | de | in, where it happens
+本 | ほん | hon | book
+* を | を | o | marks the thing you read
+読みました | よみました | yomimashita | read (past)
+
+TYPE: daily word
+WORD: 月見 | つきみ | tsukimi
+SHORT MEANING: moon-viewing
+FULL MEANING: getting together to look at the moon
+PICTURE: a full moon over a small hill
+SENTENCE: 今夜、友達と月見をします。
+ENGLISH: tonight i’m moon-viewing with a friend.
+WORDS:
+今夜 | こんや | kon’ya | tonight
+友達 | ともだち | tomodachi | friend
+* と | と | to | with
+月見 | つきみ | tsukimi | moon-viewing
+* を | を | o | marks the thing you do
+します | します | shimasu | do, will do
+
+TYPE: daily word
+WORD: 金魚すくい | きんぎょすくい | kingyo sukui
+SHORT MEANING: goldfish scooping
+FULL MEANING: goldfish scooping, the festival game
+PICTURE: one goldfish
+SENTENCE: 夏祭りで金魚すくいをしました。
+ENGLISH: i played goldfish scooping at a summer festival.
+WORDS:
+夏祭り | なつまつり | natsumatsuri | summer festival
+* で | で | de | at, where it happens
+金魚すくい | きんぎょすくい | kingyo sukui | goldfish scooping
+* を | を | o | marks the thing you do
+しました | しました | shimashita | did
+
+TYPE: daily word
+WORD: 山びこ | やまびこ | yamabiko
+SHORT MEANING: mountain echo
+FULL MEANING: a mountain echo
+PICTURE: a snowy mountain and the sun
+SENTENCE: 「ヤッホー！」と叫ぶと、山びこが返ってきました。
+ENGLISH: i yelled “yoo-hoo!” and the echo came back.
+WORDS:
+ヤッホー | ヤッホー | yahhō | yoo-hoo
+* と | と | to | marks what was said
+叫ぶと | さけぶと | sakebu to | when (i) yell
+山びこ | やまびこ | yamabiko | mountain echo
+* が | が | ga | marks what does it
+返ってきました | かえってきました | kaette kimashita | came back

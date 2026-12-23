@@ -1,0 +1,25 @@
+{"harness": "1.1", 
+ "name": "Today's Japanese",
+ "prompt": "the widgets dont create actual widgets on my phone screen: make the app's daily Japanese word a real Home Screen widget, in the bright look of the app",
+ "look": {
+  "level": 4,
+  "style": "Open capsule",
+  "idea": "One Japanese word to learn today",
+  "hero": "The word, large, with reading and meaning",
+  "verdict": "none",
+  "archetype": "headline",
+  "palette": "flat capsule-machine pink, near-black ink, white and blue capsule; deep pink in dark mode",
+  "type": "rounded, word bold"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

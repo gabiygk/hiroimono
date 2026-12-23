@@ -1,0 +1,768 @@
+TYPE: lookup words
+私 | わたし | watashi | i, me
+今日 | きょう | kyō | today
+昨日 | きのう | kinō | yesterday
+明日 | あした | ashita | tomorrow
+今朝 | けさ | kesa | this morning
+今夜 | こんや | kon'ya | tonight
+昨夜 | さくや | sakuya | last night
+今週 | こんしゅう | konshū | this week
+先週 | せんしゅう | senshū | last week
+今月 | こんげつ | kongetsu | this month
+先月 | せんげつ | sengetsu | last month
+最近 | さいきん | saikin | recently
+毎日 | まいにち | mainichi | every day
+朝 | あさ | asa | morning
+昼 | ひる | hiru | noon
+夜 | よる | yoru | night
+午後 | ごご | gogo | afternoon
+午前 | ごぜん | gozen | morning, a.m.
+夕方 | ゆうがた | yūgata | early evening
+週末 | しゅうまつ | shūmatsu | weekend
+来週 | らいしゅう | raishū | next week
+来月 | らいげつ | raigetsu | next month
+来年 | らいねん | rainen | next year
+今年 | ことし | kotoshi | this year
+去年 | きょねん | kyonen | last year
+今 | いま | ima | now
+後で | あとで | atode | later
+さっき | さっき | sakki | just now
+時間 | じかん | jikan | time
+予定 | よてい | yotei | plan, schedule
+予約 | よやく | yoyaku | reservation
+受付 | うけつけ | uketsuke | reception
+料金 | りょうきん | ryōkin | fee
+値段 | ねだん | nedan | price
+現金 | げんきん | genkin | cash
+お釣り | おつり | otsuri | change
+支払い | しはらい | shiharai | payment
+無料 | むりょう | muryō | free of charge
+有料 | ゆうりょう | yūryō | paid
+満席 | まんせき | manseki | fully booked
+空席 | くうせき | kūseki | vacant seat
+忘れ物 | わすれもの | wasuremono | lost item
+落とし物 | おとしもの | otoshimono | dropped item
+道 | みち | michi | way, road
+住所 | じゅうしょ | jūsho | address
+近く | ちかく | chikaku | nearby
+右 | みぎ | migi | right
+左 | ひだり | hidari | left
+前 | まえ | mae | front, before
+後ろ | うしろ | ushiro | behind
+隣 | となり | tonari | next door
+中 | なか | naka | inside
+外 | そと | soto | outside
+上 | うえ | ue | above, on
+下 | した | shita | below, under
+一緒に | いっしょに | isshoni | together
+一人 | ひとり | hitori | one person
+二人 | ふたり | futari | two people
+友達 | ともだち | tomodachi | friend, friends
+家族 | かぞく | kazoku | family
+店員 | てんいん | ten'in | store clerk
+駅員 | えきいん | ekiin | station staff
+先生 | せんせい | sensei | teacher
+学生 | がくせい | gakusei | student
+仕事 | しごと | shigoto | work, job
+授業 | じゅぎょう | jugyō | class, lesson
+勉強 | べんきょう | benkyō | study
+旅行 | りょこう | ryokō | travel, trip
+散歩 | さんぽ | sanpo | walk, stroll
+買い物 | かいもの | kaimono | shopping
+料理 | りょうり | ryōri | cooking, dish
+朝ご飯 | あさごはん | asagohan | breakfast
+昼ご飯 | ひるごはん | hirugohan | lunch
+晩ご飯 | ばんごはん | bangohan | dinner
+お土産 | おみやげ | omiyage | souvenir
+おかわり | おかわり | okawari | another serving
+持ち帰り | もちかえり | mochikaeri | takeout
+注文 | ちゅうもん | chūmon | order
+席 | せき | seki | seat
+入口 | いりぐち | iriguchi | entrance
+出口 | でぐち | deguchi | exit
+信号 | しんごう | shingō | traffic light
+日本 | にほん | nihon | Japan
+日本語 | にほんご | nihongo | Japanese language
+英語 | えいご | eigo | English language
+言葉 | ことば | kotoba | word
+意味 | いみ | imi | meaning
+漢字 | かんじ | kanji | kanji
+ひらがな | ひらがな | hiragana | hiragana
+カタカナ | カタカナ | katakana | katakana
+天気 | てんき | tenki | weather
+晴れ | はれ | hare | sunny weather
+曇り | くもり | kumori | cloudy weather
+雨 | あめ | ame | rain
+雪 | ゆき | yuki | snow
+春 | はる | haru | spring
+夏 | なつ | natsu | summer
+秋 | あき | aki | autumn, fall
+冬 | ふゆ | fuyu | winter
+元気 | げんき | genki | well, healthy
+大丈夫 | だいじょうぶ | daijōbu | okay, fine
+便利 | べんり | benri | convenient
+静か | しずか | shizuka | quiet
+きれい | きれい | kirei | beautiful, clean
+簡単 | かんたん | kantan | easy, simple
+好き | すき | suki | like, favorite
+苦手 | にがて | nigate | not good at
+心配 | しんぱい | shinpai | worry, worried
+幸せ | しあわせ | shiawase | happy, happiness
+楽しい | たのしい | tanoshii | fun
+嬉しい | うれしい | ureshii | glad, happy
+悲しい | かなしい | kanashii | sad
+寂しい | さびしい | sabishii | lonely
+眠い | ねむい | nemui | sleepy
+忙しい | いそがしい | isogashii | busy
+難しい | むずかしい | muzukashii | difficult, hard
+面白い | おもしろい | omoshiroi | interesting, funny
+美味しい | おいしい | oishii | delicious, tasty
+可愛い | かわいい | kawaii | cute
+高い | たかい | takai | expensive, high
+安い | やすい | yasui | cheap
+暑い | あつい | atsui | hot weather
+熱い | あつい | atsui | hot to touch
+寒い | さむい | samui | cold weather
+冷たい | つめたい | tsumetai | cold to touch
+暖かい | あたたかい | atatakai | warm
+早い | はやい | hayai | early
+速い | はやい | hayai | fast
+遅い | おそい | osoi | late, slow
+近い | ちかい | chikai | near
+遠い | とおい | tōi | far
+新しい | あたらしい | atarashii | new
+古い | ふるい | furui | old
+大きい | おおきい | ōkii | big, large
+小さい | ちいさい | chiisai | small
+長い | ながい | nagai | long
+短い | みじかい | mijikai | short
+広い | ひろい | hiroi | spacious
+狭い | せまい | semai | narrow, cramped
+多い | おおい | ōi | many
+少ない | すくない | sukunai | few
+甘い | あまい | amai | sweet
+辛い | からい | karai | spicy
+痛い | いたい | itai | painful
+疲れました | つかれました | tsukaremashita | got tired, tired
+お腹が空いた | おなかがすいた | onakagasuita | hungry
+喉が渇いた | のどがかわいた | nodogakawaita | thirsty
+もう | もう | mō | already, now
+まだ | まだ | mada | still, not yet
+少し | すこし | sukoshi | a little
+ちょっと | ちょっと | chotto | a little, briefly
+たくさん | たくさん | takusan | a lot, many
+もっと | もっと | motto | more
+とても | とても | totemo | very
+本当に | ほんとうに | hontōni | really
+多分 | たぶん | tabun | probably
+もちろん | もちろん | mochiron | of course
+いつも | いつも | itsumo | always
+よく | よく | yoku | often, well
+時々 | ときどき | tokidoki | sometimes
+たまに | たまに | tamani | occasionally
+全然 | ぜんぜん | zenzen | not at all
+あまり | あまり | amari | not much
+すぐ | すぐ | sugu | right away
+ゆっくり | ゆっくり | yukkuri | slowly
+ちゃんと | ちゃんと | chanto | properly
+やっぱり | やっぱり | yappari | after all
+実は | じつは | jitsuha | actually
+例えば | たとえば | tatoeba | for example
+だから | だから | dakara | so, therefore
+でも | でも | demo | but, however
+そして | そして | soshite | and then
+それから | それから | sorekara | after that
+けど | けど | kedo | but, although (casual)
+から | から | kara | from, because
+ので | ので | node | because, since
+まで | まで | made | up to
+だけ | だけ | dake | only
+何 | なに | nani | what
+誰 | だれ | dare | who
+どこ | どこ | doko | where
+いつ | いつ | itsu | when
+どう | どう | dō | how
+どれ | どれ | dore | which
+いくら | いくら | ikura | how much
+何時 | なんじ | nanji | what time
+何回 | なんかい | nankai | how many times
+何人 | なんにん | nannin | how many people
+すみません | すみません | sumimasen | excuse me, sorry
+ありがとう | ありがとう | arigatō | thank you (casual)
+お願いします | おねがいします | onegaishimasu | please (polite)
+どうぞ | どうぞ | dōzo | here you go
+はい | はい | hai | yes
+いいえ | いいえ | iie | no
+結構です | けっこうです | kekkōdesu | no thank you
+大丈夫です | だいじょうぶです | daijōbudesu | i'm fine, no thanks
+分かりました | わかりました | wakarimashita | understood, understand
+分かりません | わかりません | wakarimasen | don't understand
+知りません | しりません | shirimasen | don't know
+知っています | しっています | shitteimasu | know
+行きました | いきました | ikimashita | went, go
+来ました | きました | kimashita | came, come
+帰りました | かえりました | kaerimashita | went back, return
+食べました | たべました | tabemashita | ate, eat
+飲みました | のみました | nomimashita | drank, drink
+買いました | かいました | kaimashita | bought, buy
+見ました | みました | mimashita | saw, watched, see, watch
+聞きました | ききました | kikimashita | heard, asked, listen, ask
+話しました | はなしました | hanashimashita | spoke, talk
+読みました | よみました | yomimashita | read
+書きました | かきました | kakimashita | wrote, write
+使いました | つかいました | tsukaimashita | used, use
+作りました | つくりました | tsukurimashita | made, make
+会いました | あいました | aimashita | met, meet
+待ちました | まちました | machimashita | waited, wait
+寝ました | ねました | nemashita | slept, sleep
+起きました | おきました | okimashita | woke up, wake up
+忘れました | わすれました | wasuremashita | forgot, forget
+覚えました | おぼえました | oboemashita | memorized, remember
+教えました | おしえました | oshiemashita | taught, teach
+習いました | ならいました | naraimashita | learned, learn
+働きました | はたらきました | hatarakimashita | worked, work
+休みました | やすみました | yasumimashita | rested, rest
+歩きました | あるきました | arukimashita | walked, walk
+走りました | はしりました | hashirimashita | ran, run
+入りました | はいりました | hairimashita | entered, enter
+出ました | でました | demashita | left, exit
+開けました | あけました | akemashita | opened, open
+閉めました | しめました | shimemashita | closed, close
+始めました | はじめました | hajimemashita | started, start
+終わりました | おわりました | owarimashita | finished, finish
+持ちました | もちました | mochimashita | held, hold
+撮りました | とりました | torimashita | took a photo, photograph
+着ました | きました | kimashita | wore, wear
+選びました | えらびました | erabimashita | chose, choose
+住んでいます | すんでいます | sundeimasu | live, reside
+泣きました | なきました | nakimashita | cried, cry
+笑いました | わらいました | waraimashita | laughed, laugh
+決めました | きめました | kimemashita | decided, decide
+乗りました | のりました | norimashita | rode, ride
+降りました | おりました | orimashita | got off, get off
+乗り換えました | のりかえました | norikaemashita | transferred, change trains
+払いました | はらいました | haraimashita | paid, pay
+予約しました | よやくしました | yoyakushimashita | booked, reserve
+注文しました | ちゅうもんしました | chūmonshimashita | ordered, order
+勉強しました | べんきょうしました | benkyōshimashita | studied, study
+旅行しました | りょこうしました | ryokōshimashita | traveled, travel
+散歩しました | さんぽしました | sanposhimashita | walked, stroll
+洗いました | あらいました | araimashita | washed, wash
+掃除しました | そうじしました | sōjishimashita | cleaned, clean
+洗濯しました | せんたくしました | sentakushimashita | did laundry, wash clothes
+探しました | さがしました | sagashimashita | looked for, search
+見つけました | みつけました | mitsukemashita | found, find
+なくしました | なくしました | nakushimashita | lost, lose
+借りました | かりました | karimashita | borrowed, rent
+返しました | かえしました | kaeshimashita | returned, give back
+送りました | おくりました | okurimashita | sent, send
+届きました | とどきました | todokimashita | arrived, delivered
+着きました | つきました | tsukimashita | arrived, arrive
+止まりました | とまりました | tomarimashita | stopped, stop
+泊まりました | とまりました | tomarimashita | stayed overnight, stay
+手伝いました | てつだいました | tetsudaimashita | helped, help
+練習しました | れんしゅうしました | renshūshimashita | practiced, practice
+電話しました | でんわしました | denwashimashita | called, call
+連絡しました | れんらくしました | renrakushimashita | contacted, contact
+しました | しました | shimashita | did, do
+できました | できました | dekimashita | could, managed
+思いました | おもいました | omoimashita | thought, think
+考えました | かんがえました | kangaemashita | thought, considered
+欲しい | ほしい | hoshii | want (a thing)
+行きたい | いきたい | ikitai | want to go
+食べたい | たべたい | tabetai | want to eat
+傘 | かさ | kasa | umbrella
+切符 | きっぷ | kippu | ticket
+定期券 | ていきけん | teikiken | commuter pass
+財布 | さいふ | saifu | wallet
+小銭 | こぜに | kozeni | coins
+お札 | おさつ | osatsu | banknote
+鍵 | かぎ | kagi | key
+地図 | ちず | chizu | map
+荷物 | にもつ | nimotsu | luggage
+スーツケース | スーツケース | sūtsukēsu | suitcase
+リュック | リュック | ryukku | backpack
+パスポート | パスポート | pasupōto | passport
+搭乗券 | とうじょうけん | tōjōken | boarding pass
+電車 | でんしゃ | densha | train
+新幹線 | しんかんせん | shinkansen | bullet train
+地下鉄 | ちかてつ | chikatetsu | subway
+バス | バス | basu | bus
+タクシー | タクシー | takushī | taxi
+飛行機 | ひこうき | hikōki | airplane
+自転車 | じてんしゃ | jitensha | bicycle
+車 | くるま | kuruma | car
+船 | ふね | fune | ship
+駅 | えき | eki | station
+空港 | くうこう | kūkō | airport
+改札 | かいさつ | kaisatsu | ticket gate
+ホーム | ホーム | hōmu | platform
+階段 | かいだん | kaidan | stairs
+エレベーター | エレベーター | erebētā | elevator
+エスカレーター | エスカレーター | esukarētā | escalator
+横断歩道 | おうだんほどう | ōdanhodō | crosswalk
+道路 | どうろ | dōro | road
+橋 | はし | hashi | bridge
+交番 | こうばん | kōban | police box
+郵便局 | ゆうびんきょく | yūbinkyoku | post office
+銀行 | ぎんこう | ginkō | bank
+病院 | びょういん | byōin | hospital
+薬局 | やっきょく | yakkyoku | pharmacy
+ホテル | ホテル | hoteru | hotel
+旅館 | りょかん | ryokan | Japanese inn
+案内板 | あんないばん | annaiban | information sign
+時刻表 | じこくひょう | jikokuhyō | timetable
+券売機 | けんばいき | kenbaiki | ticket machine
+自販機 | じはんき | jihanki | vending machine
+ロッカー | ロッカー | rokkā | locker
+コンビニ | コンビニ | konbini | convenience store
+本屋 | ほんや | hon'ya | bookshop
+花屋 | はなや | hanaya | flower shop
+パン屋 | パンや | pan'ya | bakery
+カフェ | カフェ | kafe | cafe
+図書館 | としょかん | toshokan | library
+公園 | こうえん | kōen | park
+神社 | じんじゃ | jinja | Shinto shrine
+寺 | てら | tera | Buddhist temple
+温泉 | おんせん | onsen | hot spring
+銭湯 | せんとう | sentō | public bath
+学校 | がっこう | gakkō | school
+大学 | だいがく | daigaku | university
+美術館 | びじゅつかん | bijutsukan | art museum
+映画館 | えいがかん | eigakan | cinema
+水族館 | すいぞくかん | suizokukan | aquarium
+動物園 | どうぶつえん | dōbutsuen | zoo
+市場 | いちば | ichiba | market
+スーパー | スーパー | sūpā | supermarket
+レジ | レジ | reji | cash register
+レシート | レシート | reshīto | receipt
+袋 | ふくろ | fukuro | bag
+箱 | はこ | hako | box
+手紙 | てがみ | tegami | letter
+切手 | きって | kitte | stamp
+封筒 | ふうとう | fūtō | envelope
+はがき | はがき | hagaki | postcard
+ご飯 | ごはん | gohan | cooked rice
+おにぎり | おにぎり | onigiri | rice ball
+寿司 | すし | sushi | sushi
+ラーメン | ラーメン | rāmen | ramen
+うどん | うどん | udon | udon
+そば | そば | soba | soba
+焼きそば | やきそば | yakisoba | fried noodles
+天ぷら | てんぷら | tenpura | tempura
+唐揚げ | からあげ | karāge | fried chicken
+餃子 | ぎょうざ | gyōza | dumplings
+カレー | カレー | karē | curry
+味噌汁 | みそしる | misoshiru | miso soup
+弁当 | べんとう | bentō | bento
+卵 | たまご | tamago | egg
+目玉焼き | めだまやき | medamayaki | fried egg
+卵焼き | たまごやき | tamagoyaki | rolled omelet
+豆腐 | とうふ | tōfu | tofu
+納豆 | なっとう | nattō | natto
+海苔 | のり | nori | seaweed sheet
+梅干し | うめぼし | umeboshi | pickled plum
+漬物 | つけもの | tsukemono | pickles
+牛肉 | ぎゅうにく | gyūniku | beef
+豚肉 | ぶたにく | butaniku | pork
+鶏肉 | とりにく | toriniku | chicken meat
+鮭 | さけ | sake | salmon
+まぐろ | まぐろ | maguro | tuna
+えび | えび | ebi | shrimp
+いか | いか | ika | squid
+たこ | たこ | tako | octopus
+しらす | しらす | shirasu | whitebait
+パン | パン | pan | bread
+食パン | しょくパン | shokupan | sliced bread
+サンドイッチ | サンドイッチ | sandoitchi | sandwich
+チーズ | チーズ | chīzu | cheese
+バター | バター | batā | butter
+ヨーグルト | ヨーグルト | yōguruto | yogurt
+牛乳 | ぎゅうにゅう | gyūnyū | milk
+水 | みず | mizu | water
+お茶 | おちゃ | ocha | tea
+緑茶 | りょくちゃ | ryokucha | green tea
+紅茶 | こうちゃ | kōcha | black tea
+コーヒー | コーヒー | kōhī | coffee
+ジュース | ジュース | jūsu | juice
+麦茶 | むぎちゃ | mugicha | barley tea
+抹茶 | まっちゃ | matcha | matcha
+ケーキ | ケーキ | kēki | cake
+プリン | プリン | purin | custard pudding
+アイス | アイス | aisu | ice cream
+団子 | だんご | dango | dango
+大福 | だいふく | daifuku | daifuku
+たい焼き | たいやき | taiyaki | taiyaki
+どら焼き | どらやき | dorayaki | dorayaki
+餅 | もち | mochi | mochi
+せんべい | せんべい | senbei | rice cracker
+クッキー | クッキー | kukkī | cookie
+チョコ | チョコ | choko | chocolate
+飴 | あめ | ame | candy
+砂糖 | さとう | satō | sugar
+塩 | しお | shio | salt
+醤油 | しょうゆ | shōyu | soy sauce
+味噌 | みそ | miso | miso
+酢 | す | su | vinegar
+胡椒 | こしょう | koshō | pepper
+わさび | わさび | wasabi | wasabi
+生姜 | しょうが | shōga | ginger
+にんにく | にんにく | ninniku | garlic
+蜂蜜 | はちみつ | hachimitsu | honey
+りんご | りんご | ringo | apple
+みかん | みかん | mikan | mandarin orange
+バナナ | バナナ | banana | banana
+いちご | いちご | ichigo | strawberry
+ぶどう | ぶどう | budō | grapes
+桃 | もも | momo | peach
+梨 | なし | nashi | pear
+柿 | かき | kaki | persimmon
+すいか | すいか | suika | watermelon
+メロン | メロン | meron | melon
+レモン | レモン | remon | lemon
+キウイ | キウイ | kiui | kiwi fruit
+パイナップル | パイナップル | painappuru | pineapple
+さくらんぼ | さくらんぼ | sakuranbo | cherries
+トマト | トマト | tomato | tomato
+きゅうり | きゅうり | kyūri | cucumber
+人参 | にんじん | ninjin | carrot
+大根 | だいこん | daikon | daikon
+玉ねぎ | たまねぎ | tamanegi | onion
+じゃがいも | じゃがいも | jagaimo | potato
+さつまいも | さつまいも | satsumaimo | sweet potato
+かぼちゃ | かぼちゃ | kabocha | pumpkin
+白菜 | はくさい | hakusai | napa cabbage
+キャベツ | キャベツ | kyabetsu | cabbage
+レタス | レタス | retasu | lettuce
+ほうれん草 | ほうれんそう | hōrensō | spinach
+枝豆 | えだまめ | edamame | edamame
+なす | なす | nasu | eggplant
+ピーマン | ピーマン | pīman | green pepper
+とうもろこし | とうもろこし | tōmorokoshi | corn
+しいたけ | しいたけ | shiitake | shiitake
+しめじ | しめじ | shimeji | shimeji
+えのき | えのき | enoki | enoki
+ブロッコリー | ブロッコリー | burokkorī | broccoli
+アボカド | アボカド | abokado | avocado
+栗 | くり | kuri | chestnut
+ピーナッツ | ピーナッツ | pīnattsu | peanuts
+アーモンド | アーモンド | āmondo | almonds
+家 | いえ | ie | house
+玄関 | げんかん | genkan | entryway
+部屋 | へや | heya | room
+台所 | だいどころ | daidokoro | kitchen
+お風呂 | おふろ | ofuro | bath
+トイレ | トイレ | toire | toilet
+窓 | まど | mado | window
+ドア | ドア | doa | door
+壁 | かべ | kabe | wall
+床 | ゆか | yuka | floor
+屋根 | やね | yane | roof
+庭 | にわ | niwa | garden
+畳 | たたみ | tatami | tatami mat
+布団 | ふとん | futon | futon
+枕 | まくら | makura | pillow
+毛布 | もうふ | mōfu | blanket
+ベッド | ベッド | beddo | bed
+机 | つくえ | tsukue | desk
+椅子 | いす | isu | chair
+ソファ | ソファ | sofa | sofa
+棚 | たな | tana | shelf
+本棚 | ほんだな | hondana | bookshelf
+時計 | とけい | tokei | clock
+鏡 | かがみ | kagami | mirror
+カーテン | カーテン | kāten | curtain
+照明 | しょうめい | shōmei | light fixture
+電球 | でんきゅう | denkyū | light bulb
+冷蔵庫 | れいぞうこ | reizōko | refrigerator
+冷凍庫 | れいとうこ | reitōko | freezer
+洗濯機 | せんたくき | sentakuki | washing machine
+掃除機 | そうじき | sōjiki | vacuum cleaner
+炊飯器 | すいはんき | suihanki | rice cooker
+電子レンジ | でんしレンジ | denshirenji | microwave
+オーブン | オーブン | ōbun | oven
+やかん | やかん | yakan | kettle
+鍋 | なべ | nabe | pot
+フライパン | フライパン | furaipan | frying pan
+包丁 | ほうちょう | hōchō | kitchen knife
+まな板 | まないた | manaita | cutting board
+皿 | さら | sara | plate
+茶碗 | ちゃわん | chawan | rice bowl
+箸 | はし | hashi | chopsticks
+スプーン | スプーン | supūn | spoon
+フォーク | フォーク | fōku | fork
+ナイフ | ナイフ | naifu | table knife
+コップ | コップ | koppu | glass
+湯飲み | ゆのみ | yunomi | tea cup
+マグカップ | マグカップ | magukappu | mug
+急須 | きゅうす | kyūsu | teapot
+水筒 | すいとう | suitō | water bottle
+弁当箱 | べんとうばこ | bentōbako | lunch box
+栓抜き | せんぬき | sennuki | bottle opener
+ざる | ざる | zaru | colander
+おたま | おたま | otama | ladle
+ボウル | ボウル | bōru | mixing bowl
+ふきん | ふきん | fukin | dishcloth
+スポンジ | スポンジ | suponji | sponge
+洗剤 | せんざい | senzai | detergent
+石鹸 | せっけん | sekken | soap
+歯ブラシ | はブラシ | haburashi | toothbrush
+歯磨き粉 | はみがきこ | hamigakiko | toothpaste
+タオル | タオル | taoru | towel
+バスタオル | バスタオル | basutaoru | bath towel
+シャンプー | シャンプー | shanpū | shampoo
+ドライヤー | ドライヤー | doraiyā | hair dryer
+くし | くし | kushi | comb
+ティッシュ | ティッシュ | tisshu | tissues
+ごみ箱 | ごみばこ | gomibako | trash can
+ほうき | ほうき | hōki | broom
+ちりとり | ちりとり | chiritori | dustpan
+バケツ | バケツ | baketsu | bucket
+ハンガー | ハンガー | hangā | hanger
+洗濯ばさみ | せんたくばさみ | sentakubasami | clothespin
+アイロン | アイロン | airon | iron
+扇風機 | せんぷうき | senpūki | fan
+エアコン | エアコン | eakon | air conditioner
+リモコン | リモコン | rimokon | remote control
+テレビ | テレビ | terebi | television
+ラジオ | ラジオ | rajio | radio
+スマホ | スマホ | sumaho | smartphone
+充電器 | じゅうでんき | jūdenki | charger
+電池 | でんち | denchi | battery
+懐中電灯 | かいちゅうでんとう | kaichūdentō | flashlight
+コンセント | コンセント | konsento | power outlet
+延長コード | えんちょうコード | enchōkōdo | extension cord
+服 | ふく | fuku | clothes
+シャツ | シャツ | shatsu | shirt
+Ｔシャツ | ティーシャツ | tīshatsu | T-shirt
+ブラウス | ブラウス | burausu | blouse
+セーター | セーター | sētā | sweater
+パーカー | パーカー | pākā | hoodie
+コート | コート | kōto | coat
+ジャケット | ジャケット | jaketto | jacket
+スカート | スカート | sukāto | skirt
+ズボン | ズボン | zubon | trousers
+ジーンズ | ジーンズ | jīnzu | jeans
+ワンピース | ワンピース | wanpīsu | dress
+スーツ | スーツ | sūtsu | suit
+ネクタイ | ネクタイ | nekutai | tie
+靴 | くつ | kutsu | shoes
+靴下 | くつした | kutsushita | socks
+スニーカー | スニーカー | sunīkā | sneakers
+サンダル | サンダル | sandaru | sandals
+長靴 | ながぐつ | nagagutsu | rain boots
+帽子 | ぼうし | bōshi | hat
+手袋 | てぶくろ | tebukuro | gloves
+マフラー | マフラー | mafurā | scarf
+ベルト | ベルト | beruto | belt
+眼鏡 | めがね | megane | glasses
+サングラス | サングラス | sangurasu | sunglasses
+指輪 | ゆびわ | yubiwa | ring
+ピアス | ピアス | piasu | earrings
+ネックレス | ネックレス | nekkuresu | necklace
+腕時計 | うでどけい | udedokei | wristwatch
+着物 | きもの | kimono | kimono
+浴衣 | ゆかた | yukata | yukata
+下駄 | げた | geta | geta
+足袋 | たび | tabi | tabi socks
+雨具 | あまぐ | amagu | rain gear
+エプロン | エプロン | epuron | apron
+パジャマ | パジャマ | pajama | pajamas
+マスク | マスク | masuku | face mask
+ハンカチ | ハンカチ | hankachi | handkerchief
+バッグ | バッグ | baggu | handbag
+化粧品 | けしょうひん | keshōhin | cosmetics
+口紅 | くちべに | kuchibeni | lipstick
+日焼け止め | ひやけどめ | hiyakedome | sunscreen
+犬 | いぬ | inu | dog
+猫 | ねこ | neko | cat
+うさぎ | うさぎ | usagi | rabbit
+鳥 | とり | tori | bird
+すずめ | すずめ | suzume | sparrow
+からす | からす | karasu | crow
+鳩 | はと | hato | pigeon
+鶴 | つる | tsuru | crane
+白鳥 | はくちょう | hakuchō | swan
+ふくろう | ふくろう | fukurō | owl
+ペンギン | ペンギン | pengin | penguin
+馬 | うま | uma | horse
+牛 | うし | ushi | cow
+豚 | ぶた | buta | pig
+羊 | ひつじ | hitsuji | sheep
+山羊 | やぎ | yagi | goat
+鹿 | しか | shika | deer
+猿 | さる | saru | monkey
+熊 | くま | kuma | bear
+狐 | きつね | kitsune | fox
+狸 | たぬき | tanuki | raccoon dog
+虎 | とら | tora | tiger
+ライオン | ライオン | raion | lion
+象 | ぞう | zō | elephant
+きりん | きりん | kirin | giraffe
+パンダ | パンダ | panda | panda
+コアラ | コアラ | koara | koala
+カンガルー | カンガルー | kangarū | kangaroo
+ねずみ | ねずみ | nezumi | mouse
+りす | りす | risu | squirrel
+ハムスター | ハムスター | hamusutā | hamster
+ハリネズミ | ハリネズミ | harinezumi | hedgehog
+亀 | かめ | kame | turtle
+蛙 | かえる | kaeru | frog
+蛇 | へび | hebi | snake
+とかげ | とかげ | tokage | lizard
+魚 | さかな | sakana | fish
+金魚 | きんぎょ | kingyo | goldfish
+鯉 | こい | koi | carp
+鯨 | くじら | kujira | whale
+イルカ | イルカ | iruka | dolphin
+鮫 | さめ | same | shark
+くらげ | くらげ | kurage | jellyfish
+蟹 | かに | kani | crab
+貝 | かい | kai | shellfish
+ヒトデ | ヒトデ | hitode | starfish
+蝶 | ちょう | chō | butterfly
+蜂 | はち | hachi | bee
+蟻 | あり | ari | ant
+蚊 | か | ka | mosquito
+蝉 | せみ | semi | cicada
+とんぼ | とんぼ | tonbo | dragonfly
+てんとう虫 | てんとうむし | tentōmushi | ladybug
+蜘蛛 | くも | kumo | spider
+かたつむり | かたつむり | katatsumuri | snail
+桜 | さくら | sakura | cherry blossom
+梅 | うめ | ume | plum blossom
+椿 | つばき | tsubaki | camellia
+菊 | きく | kiku | chrysanthemum
+紫陽花 | あじさい | ajisai | hydrangea
+ひまわり | ひまわり | himawari | sunflower
+チューリップ | チューリップ | chūrippu | tulip
+薔薇 | ばら | bara | rose
+たんぽぽ | たんぽぽ | tanpopo | dandelion
+竹 | たけ | take | bamboo
+松 | まつ | matsu | pine tree
+もみじ | もみじ | momiji | maple leaf
+木 | き | ki | tree
+葉 | は | ha | leaf
+枝 | えだ | eda | branch
+花 | はな | hana | flower
+草 | くさ | kusa | grass
+種 | たね | tane | seed
+石 | いし | ishi | stone
+砂 | すな | suna | sand
+山 | やま | yama | mountain
+川 | かわ | kawa | river
+海 | うみ | umi | sea
+湖 | みずうみ | mizūmi | lake
+池 | いけ | ike | pond
+滝 | たき | taki | waterfall
+島 | しま | shima | island
+森 | もり | mori | forest
+空 | そら | sora | sky
+雲 | くも | kumo | cloud
+氷 | こおり | kōri | ice
+虹 | にじ | niji | rainbow
+雷 | かみなり | kaminari | lightning
+霧 | きり | kiri | fog
+月 | つき | tsuki | moon
+太陽 | たいよう | taiyō | sun
+星 | ほし | hoshi | star
+夕日 | ゆうひ | yūhi | setting sun
+波 | なみ | nami | wave
+火 | ひ | hi | fire
+本 | ほん | hon | book
+漫画 | まんが | manga | manga
+雑誌 | ざっし | zasshi | magazine
+新聞 | しんぶん | shinbun | newspaper
+辞書 | じしょ | jisho | dictionary
+教科書 | きょうかしょ | kyōkasho | textbook
+ノート | ノート | nōto | notebook
+鉛筆 | えんぴつ | enpitsu | pencil
+ペン | ペン | pen | pen
+消しゴム | けしゴム | keshigomu | eraser
+定規 | じょうぎ | jōgi | ruler
+はさみ | はさみ | hasami | scissors
+のり | のり | nori | glue
+紙 | かみ | kami | paper
+折り紙 | おりがみ | origami | origami paper
+画用紙 | がようし | gayōshi | drawing paper
+筆 | ふで | fude | brush
+絵の具 | えのぐ | enogu | paint
+クレヨン | クレヨン | kureyon | crayons
+筆箱 | ふでばこ | fudebako | pencil case
+クリップ | クリップ | kurippu | paper clip
+ホチキス | ホチキス | hochikisu | stapler
+テープ | テープ | tēpu | tape
+ファイル | ファイル | fairu | folder
+カレンダー | カレンダー | karendā | calendar
+手帳 | てちょう | techō | planner
+黒板 | こくばん | kokuban | blackboard
+チョーク | チョーク | chōku | chalk
+電卓 | でんたく | dentaku | calculator
+パソコン | パソコン | pasokon | computer
+キーボード | キーボード | kībōdo | keyboard
+マウス | マウス | mausu | computer mouse
+プリンター | プリンター | purintā | printer
+カメラ | カメラ | kamera | camera
+写真 | しゃしん | shashin | photograph
+イヤホン | イヤホン | iyahon | earphones
+ヘッドホン | ヘッドホン | heddohon | headphones
+マイク | マイク | maiku | microphone
+スピーカー | スピーカー | supīkā | speaker
+楽譜 | がくふ | gakufu | sheet music
+ピアノ | ピアノ | piano | piano
+ギター | ギター | gitā | guitar
+バイオリン | バイオリン | baiorin | violin
+太鼓 | たいこ | taiko | drum
+笛 | ふえ | fue | flute
+ボール | ボール | bōru | ball
+ラケット | ラケット | raketto | racket
+バット | バット | batto | baseball bat
+グローブ | グローブ | gurōbu | baseball glove
+スキー板 | スキーいた | sukīita | skis
+そり | そり | sori | sled
+縄跳び | なわとび | nawatobi | jump rope
+人形 | にんぎょう | ningyō | doll
+ぬいぐるみ | ぬいぐるみ | nuigurumi | stuffed toy
+積み木 | つみき | tsumiki | building blocks
+けん玉 | けんだま | kendama | kendama
+こま | こま | koma | spinning top
+凧 | たこ | tako | kite
+風船 | ふうせん | fūsen | balloon
+花火 | はなび | hanabi | fireworks
+提灯 | ちょうちん | chōchin | paper lantern
+扇子 | せんす | sensu | folding fan
+うちわ | うちわ | uchiwa | hand fan
+風鈴 | ふうりん | fūrin | wind chime
+招き猫 | まねきねこ | manekineko | beckoning cat
+だるま | だるま | daruma | daruma
+お守り | おまもり | omamori | amulet
+絵馬 | えま | ema | prayer plaque
+鳥居 | とりい | torii | torii gate
+おみくじ | おみくじ | omikuji | fortune slip
+こけし | こけし | kokeshi | kokeshi doll
+のれん | のれん | noren | shop curtain
+暖炉 | だんろ | danro | fireplace
+ろうそく | ろうそく | rōsoku | candle
+花瓶 | かびん | kabin | vase
+植木鉢 | うえきばち | uekibachi | flowerpot
+じょうろ | じょうろ | jōro | watering can
+双眼鏡 | そうがんきょう | sōgankyō | binoculars
+望遠鏡 | ぼうえんきょう | bōenkyō | telescope
+顕微鏡 | けんびきょう | kenbikyō | microscope
+体温計 | たいおんけい | taionkei | thermometer
+絆創膏 | ばんそうこう | bansōkō | adhesive bandage
+薬 | くすり | kusuri | medicine
+注射器 | ちゅうしゃき | chūshaki | syringe
+車椅子 | くるまいす | kurumaisu | wheelchair
+杖 | つえ | tsue | walking stick
+体重計 | たいじゅうけい | taijūkei | bathroom scale
+メニュー | メニュー | menyū | menu
+おしぼり | おしぼり | oshibori | hand towel
+ストロー | ストロー | sutorō | straw
+トレー | トレー | torē | tray
+つまようじ | つまようじ | tsumayōji | toothpick
+缶 | かん | kan | can
+瓶 | びん | bin | bottle
+ペットボトル | ペットボトル | pettobotoru | plastic bottle
+紙袋 | かみぶくろ | kamibukuro | paper bag
+段ボール | だんボール | danbōru | cardboard box

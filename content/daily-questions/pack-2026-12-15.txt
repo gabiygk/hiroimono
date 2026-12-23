@@ -1,0 +1,7499 @@
+TYPE: daily question
+QUESTION: 今日、何を食べましたか。
+ROMAJI: kyō, nani o tabemashita ka.
+ENGLISH: what did you eat today?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラーメンを食べました。
+EXAMPLE ENGLISH: i ate ramen
+
+TYPE: daily question
+QUESTION: 今日、何を飲みましたか。
+ROMAJI: kyō, nani o nomimashita ka.
+ENGLISH: what did you drink today?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: お茶を飲みました。
+EXAMPLE ENGLISH: i drank tea
+
+TYPE: daily question
+QUESTION: 今日、どこに行きましたか。
+ROMAJI: kyō, doko ni ikimashita ka.
+ENGLISH: where did you go today?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェに行きました。
+EXAMPLE ENGLISH: i went to the cafe
+
+TYPE: daily question
+QUESTION: 今日、何を買いましたか。
+ROMAJI: kyō, nani o kaimashita ka.
+ENGLISH: what did you buy today?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 本を買いました。
+EXAMPLE ENGLISH: i bought a book
+
+TYPE: daily question
+QUESTION: 今日、何を見ましたか。
+ROMAJI: kyō, nani o mimashita ka.
+ENGLISH: what did you see today?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 猫を見ました。
+EXAMPLE ENGLISH: i saw a cat
+
+TYPE: daily question
+QUESTION: 今日、何を読みましたか。
+ROMAJI: kyō, nani o yomimashita ka.
+ENGLISH: what did you read today?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 新聞を読みました。
+EXAMPLE ENGLISH: i read a newspaper
+
+TYPE: daily question
+QUESTION: 今日、何を書きましたか。
+ROMAJI: kyō, nani o kakimashita ka.
+ENGLISH: what did you write today?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 手紙を書きました。
+EXAMPLE ENGLISH: i wrote a letter
+
+TYPE: daily question
+QUESTION: 今日、何を作りましたか。
+ROMAJI: kyō, nani o tsukurimashita ka.
+ENGLISH: what did you make today?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: カレーを作りました。
+EXAMPLE ENGLISH: i made curry
+
+TYPE: daily question
+QUESTION: 今日、誰に会いましたか。
+ROMAJI: kyō, dare ni aimashita ka.
+ENGLISH: who did you meet today?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家族に会いました。
+EXAMPLE ENGLISH: i met my family
+
+TYPE: daily question
+QUESTION: 今日、誰と話しましたか。
+ROMAJI: kyō, dare to hanashimashita ka.
+ENGLISH: who did you talk to today?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 友達と話しました。
+EXAMPLE ENGLISH: i talked with a friend
+
+TYPE: daily question
+QUESTION: 今日、何を聞きましたか。
+ROMAJI: kyō, nani o kikimashita ka.
+ENGLISH: what did you listen to today?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラジオを聞きました。
+EXAMPLE ENGLISH: i listened to radio
+
+TYPE: daily question
+QUESTION: 今日、何を使いましたか。
+ROMAJI: kyō, nani o tsukaimashita ka.
+ENGLISH: what did you use today?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: カメラを使いました。
+EXAMPLE ENGLISH: i used my camera
+
+TYPE: daily question
+QUESTION: 今日、何を探しましたか。
+ROMAJI: kyō, nani o sagashimashita ka.
+ENGLISH: what did you look for today?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 財布を探しました。
+EXAMPLE ENGLISH: i looked for my wallet
+
+TYPE: daily question
+QUESTION: 今日、何を見つけましたか。
+ROMAJI: kyō, nani o mitsukemashita ka.
+ENGLISH: what did you find today?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 本を見つけました。
+EXAMPLE ENGLISH: i found my book
+
+TYPE: daily question
+QUESTION: 今日、何を借りましたか。
+ROMAJI: kyō, nani o karimashita ka.
+ENGLISH: what did you borrow today?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 自転車を借りました。
+EXAMPLE ENGLISH: i borrowed a bicycle
+
+TYPE: daily question
+QUESTION: 今日、何を返しましたか。
+ROMAJI: kyō, nani o kaeshimashita ka.
+ENGLISH: what did you return today?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を返しました。
+EXAMPLE ENGLISH: i returned a book
+
+TYPE: daily question
+QUESTION: 今日、何を送りましたか。
+ROMAJI: kyō, nani o okurimashita ka.
+ENGLISH: what did you send today?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 写真を送りました。
+EXAMPLE ENGLISH: i sent photograph
+
+TYPE: daily question
+QUESTION: 今日、何を撮りましたか。
+ROMAJI: kyō, nani o torimashita ka.
+ENGLISH: what did you photograph today?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 海を撮りました。
+EXAMPLE ENGLISH: i photographed sea
+
+TYPE: daily question
+QUESTION: 今日、何を着ましたか。
+ROMAJI: kyō, nani o kimashita ka.
+ENGLISH: what did you wear today?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: コートを着ました。
+EXAMPLE ENGLISH: i wore my coat
+
+TYPE: daily question
+QUESTION: 今日、何を選びましたか。
+ROMAJI: kyō, nani o erabimashita ka.
+ENGLISH: what did you choose today?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を選びました。
+EXAMPLE ENGLISH: i chose a book
+
+TYPE: daily question
+QUESTION: 今日、何に乗りましたか。
+ROMAJI: kyō, nani ni norimashita ka.
+ENGLISH: what did you ride today?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: タクシーに乗りました。
+EXAMPLE ENGLISH: i rode the taxi
+
+TYPE: daily question
+QUESTION: 今日、どこで降りましたか。
+ROMAJI: kyō, doko de orimashita ka.
+ENGLISH: where did you get off today?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で降りました。
+EXAMPLE ENGLISH: i got off at the station
+
+TYPE: daily question
+QUESTION: 今日、どこで食べましたか。
+ROMAJI: kyō, doko de tabemashita ka.
+ENGLISH: where did you eat today?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェで食べました。
+EXAMPLE ENGLISH: i ate at the cafe
+
+TYPE: daily question
+QUESTION: 今日、どこで買いましたか。
+ROMAJI: kyō, doko de kaimashita ka.
+ENGLISH: where did you buy it today?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: スーパーで買いました。
+EXAMPLE ENGLISH: i bought it at the supermarket
+
+TYPE: daily question
+QUESTION: 今日、どこで休みましたか。
+ROMAJI: kyō, doko de yasumimashita ka.
+ENGLISH: where did you rest today?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で休みました。
+EXAMPLE ENGLISH: i rested at the house
+
+TYPE: daily question
+QUESTION: 今日、どこで勉強しましたか。
+ROMAJI: kyō, doko de benkyōshimashita ka.
+ENGLISH: where did you study today?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 大学で勉強しました。
+EXAMPLE ENGLISH: i studied at the university
+
+TYPE: daily question
+QUESTION: 今日、どこで歩きましたか。
+ROMAJI: kyō, doko de arukimashita ka.
+ENGLISH: where did you walk today?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で歩きました。
+EXAMPLE ENGLISH: i walked at the station
+
+TYPE: daily question
+QUESTION: 今日、どこで働きましたか。
+ROMAJI: kyō, doko de hatarakimashita ka.
+ENGLISH: where did you work today?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で働きました。
+EXAMPLE ENGLISH: i worked at the house
+
+TYPE: daily question
+QUESTION: 今日、どこに泊まりましたか。
+ROMAJI: kyō, doko ni tomarimashita ka.
+ENGLISH: where did you stay today?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: 旅館に泊まりました。
+EXAMPLE ENGLISH: i stayed at the Japanese inn
+
+TYPE: daily question
+QUESTION: 今日、何を注文しましたか。
+ROMAJI: kyō, nani o chūmonshimashita ka.
+ENGLISH: what did you order today?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+今日 | kyō | today
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: カレーを注文しました。
+EXAMPLE ENGLISH: i ordered curry
+
+TYPE: daily question
+QUESTION: 今日、何を予約しましたか。
+ROMAJI: kyō, nani o yoyakushimashita ka.
+ENGLISH: what did you book today?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: ホテルを予約しました。
+EXAMPLE ENGLISH: i booked a hotel
+
+TYPE: daily question
+QUESTION: 今日、何で払いましたか。
+ROMAJI: kyō, nani de haraimashita ka.
+ENGLISH: how did you pay today?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: カードで払いました。
+EXAMPLE ENGLISH: i paid by card
+
+TYPE: daily question
+QUESTION: 今日、誰と散歩しましたか。
+ROMAJI: kyō, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with today?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 先生と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with my teacher
+
+TYPE: daily question
+QUESTION: 今日、何を練習しましたか。
+ROMAJI: kyō, nani o renshūshimashita ka.
+ENGLISH: what did you practice today?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+今日 | kyō | today
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: 日本語を練習しました。
+EXAMPLE ENGLISH: i practiced Japanese language
+
+TYPE: daily question
+QUESTION: 今日、何を覚えましたか。
+ROMAJI: kyō, nani o oboemashita ka.
+ENGLISH: what did you memorize today?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 言葉を覚えました。
+EXAMPLE ENGLISH: i memorized a word
+
+TYPE: daily question
+QUESTION: 今日、何を習いましたか。
+ROMAJI: kyō, nani o naraimashita ka.
+ENGLISH: what did you learn today?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: ピアノを習いました。
+EXAMPLE ENGLISH: i learned a piano
+
+TYPE: daily question
+QUESTION: 今日、何を洗いましたか。
+ROMAJI: kyō, nani o araimashita ka.
+ENGLISH: what did you wash today?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 皿を洗いました。
+EXAMPLE ENGLISH: i washed my plate
+
+TYPE: daily question
+QUESTION: 今日、どこを掃除しましたか。
+ROMAJI: kyō, doko o sōjishimashita ka.
+ENGLISH: what area did you clean today?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 台所を掃除しました。
+EXAMPLE ENGLISH: i cleaned the kitchen
+
+TYPE: daily question
+QUESTION: 今日、何を忘れましたか。
+ROMAJI: kyō, nani o wasuremashita ka.
+ENGLISH: what did you forget today?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 鍵を忘れました。
+EXAMPLE ENGLISH: i forgot my key
+
+TYPE: daily question
+QUESTION: 今日、何をなくしましたか。
+ROMAJI: kyō, nani o nakushimashita ka.
+ENGLISH: what did you lose today?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 切符をなくしました。
+EXAMPLE ENGLISH: i lost my ticket
+
+TYPE: daily question
+QUESTION: 今日、何を持って行きましたか。
+ROMAJI: kyō, nani o motteikimashita ka.
+ENGLISH: what did you take with you today?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+今日 | kyō | today
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 水を持って行きました。
+EXAMPLE ENGLISH: i took water with me
+
+TYPE: daily question
+QUESTION: 今日、誰に電話しましたか。
+ROMAJI: kyō, dare ni denwashimashita ka.
+ENGLISH: who did you call today?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 家族に電話しました。
+EXAMPLE ENGLISH: i called my family
+
+TYPE: daily question
+QUESTION: 今日、誰に連絡しましたか。
+ROMAJI: kyō, dare ni renrakushimashita ka.
+ENGLISH: who did you contact today?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 友達に連絡しました。
+EXAMPLE ENGLISH: i contacted my friend
+
+TYPE: daily question
+QUESTION: 今日、何が届きましたか。
+ROMAJI: kyō, nani ga todokimashita ka.
+ENGLISH: what arrived today?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 荷物が届きました。
+EXAMPLE ENGLISH: luggage arrived
+
+TYPE: daily question
+QUESTION: 今日、どこに着きましたか。
+ROMAJI: kyō, doko ni tsukimashita ka.
+ENGLISH: where did you arrive today?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ホテルに着きました。
+EXAMPLE ENGLISH: i arrived at the hotel
+
+TYPE: daily question
+QUESTION: 今日、何を教えましたか。
+ROMAJI: kyō, nani o oshiemashita ka.
+ENGLISH: what did you teach today?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+今日 | kyō | today
+少し | sukoshi | a little
+EXAMPLE ANSWER: 英語を教えました。
+EXAMPLE ENGLISH: i taught English language
+
+TYPE: daily question
+QUESTION: 今日、何を勉強しましたか。
+ROMAJI: kyō, nani o benkyōshimashita ka.
+ENGLISH: what did you study today?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+今日 | kyō | today
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 英語を勉強しました。
+EXAMPLE ENGLISH: i studied English language
+
+TYPE: daily question
+QUESTION: 今日、何を持ちましたか。
+ROMAJI: kyō, nani o mochimashita ka.
+ENGLISH: what did you hold today?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 帽子を持ちました。
+EXAMPLE ENGLISH: i held my hat
+
+TYPE: daily question
+QUESTION: 今日、何を開けましたか。
+ROMAJI: kyō, nani o akemashita ka.
+ENGLISH: what did you open today?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 窓を開けました。
+EXAMPLE ENGLISH: i opened the window
+
+TYPE: daily question
+QUESTION: 今日、何を閉めましたか。
+ROMAJI: kyō, nani o shimemashita ka.
+ENGLISH: what did you close today?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+今日 | kyō | today
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ドアを閉めました。
+EXAMPLE ENGLISH: i closed the door
+
+TYPE: daily question
+QUESTION: 昨日、何を食べましたか。
+ROMAJI: kinō, nani o tabemashita ka.
+ENGLISH: what did you eat yesterday?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 寿司を食べました。
+EXAMPLE ENGLISH: i ate sushi
+
+TYPE: daily question
+QUESTION: 昨日、何を飲みましたか。
+ROMAJI: kinō, nani o nomimashita ka.
+ENGLISH: what did you drink yesterday?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: コーヒーを飲みました。
+EXAMPLE ENGLISH: i drank coffee
+
+TYPE: daily question
+QUESTION: 昨日、どこに行きましたか。
+ROMAJI: kinō, doko ni ikimashita ka.
+ENGLISH: where did you go yesterday?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅に行きました。
+EXAMPLE ENGLISH: i went to the station
+
+TYPE: daily question
+QUESTION: 昨日、何を買いましたか。
+ROMAJI: kinō, nani o kaimashita ka.
+ENGLISH: what did you buy yesterday?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 傘を買いました。
+EXAMPLE ENGLISH: i bought an umbrella
+
+TYPE: daily question
+QUESTION: 昨日、何を見ましたか。
+ROMAJI: kinō, nani o mimashita ka.
+ENGLISH: what did you see yesterday?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 花を見ました。
+EXAMPLE ENGLISH: i saw a flower
+
+TYPE: daily question
+QUESTION: 昨日、何を読みましたか。
+ROMAJI: kinō, nani o yomimashita ka.
+ENGLISH: what did you read yesterday?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 本を読みました。
+EXAMPLE ENGLISH: i read a book
+
+TYPE: daily question
+QUESTION: 昨日、何を書きましたか。
+ROMAJI: kinō, nani o kakimashita ka.
+ENGLISH: what did you write yesterday?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日記を書きました。
+EXAMPLE ENGLISH: i wrote a diary
+
+TYPE: daily question
+QUESTION: 昨日、何を作りましたか。
+ROMAJI: kinō, nani o tsukurimashita ka.
+ENGLISH: what did you make yesterday?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: ケーキを作りました。
+EXAMPLE ENGLISH: i made a cake
+
+TYPE: daily question
+QUESTION: 昨日、誰に会いましたか。
+ROMAJI: kinō, dare ni aimashita ka.
+ENGLISH: who did you meet yesterday?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 友達に会いました。
+EXAMPLE ENGLISH: i met my friend
+
+TYPE: daily question
+QUESTION: 昨日、誰と話しましたか。
+ROMAJI: kinō, dare to hanashimashita ka.
+ENGLISH: who did you talk to yesterday?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 先生と話しました。
+EXAMPLE ENGLISH: i talked with my teacher
+
+TYPE: daily question
+QUESTION: 昨日、何を聞きましたか。
+ROMAJI: kinō, nani o kikimashita ka.
+ENGLISH: what did you listen to yesterday?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: ニュースを聞きました。
+EXAMPLE ENGLISH: i listened to news
+
+TYPE: daily question
+QUESTION: 昨日、何を使いましたか。
+ROMAJI: kinō, nani o tsukaimashita ka.
+ENGLISH: what did you use yesterday?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 辞書を使いました。
+EXAMPLE ENGLISH: i used my dictionary
+
+TYPE: daily question
+QUESTION: 昨日、何を探しましたか。
+ROMAJI: kinō, nani o sagashimashita ka.
+ENGLISH: what did you look for yesterday?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 鍵を探しました。
+EXAMPLE ENGLISH: i looked for my key
+
+TYPE: daily question
+QUESTION: 昨日、何を見つけましたか。
+ROMAJI: kinō, nani o mitsukemashita ka.
+ENGLISH: what did you find yesterday?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 財布を見つけました。
+EXAMPLE ENGLISH: i found my wallet
+
+TYPE: daily question
+QUESTION: 昨日、何を借りましたか。
+ROMAJI: kinō, nani o karimashita ka.
+ENGLISH: what did you borrow yesterday?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を借りました。
+EXAMPLE ENGLISH: i borrowed a book
+
+TYPE: daily question
+QUESTION: 昨日、何を返しましたか。
+ROMAJI: kinō, nani o kaeshimashita ka.
+ENGLISH: what did you return yesterday?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を返しました。
+EXAMPLE ENGLISH: i returned an umbrella
+
+TYPE: daily question
+QUESTION: 昨日、何を送りましたか。
+ROMAJI: kinō, nani o okurimashita ka.
+ENGLISH: what did you send yesterday?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 荷物を送りました。
+EXAMPLE ENGLISH: i sent luggage
+
+TYPE: daily question
+QUESTION: 昨日、何を撮りましたか。
+ROMAJI: kinō, nani o torimashita ka.
+ENGLISH: what did you photograph yesterday?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 猫を撮りました。
+EXAMPLE ENGLISH: i photographed a cat
+
+TYPE: daily question
+QUESTION: 昨日、何を着ましたか。
+ROMAJI: kinō, nani o kimashita ka.
+ENGLISH: what did you wear yesterday?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: シャツを着ました。
+EXAMPLE ENGLISH: i wore my shirt
+
+TYPE: daily question
+QUESTION: 昨日、何を選びましたか。
+ROMAJI: kinō, nani o erabimashita ka.
+ENGLISH: what did you choose yesterday?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ケーキを選びました。
+EXAMPLE ENGLISH: i chose a cake
+
+TYPE: daily question
+QUESTION: 昨日、何に乗りましたか。
+ROMAJI: kinō, nani ni norimashita ka.
+ENGLISH: what did you ride yesterday?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 電車に乗りました。
+EXAMPLE ENGLISH: i rode the train
+
+TYPE: daily question
+QUESTION: 昨日、どこで降りましたか。
+ROMAJI: kinō, doko de orimashita ka.
+ENGLISH: where did you get off yesterday?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 空港で降りました。
+EXAMPLE ENGLISH: i got off at the airport
+
+TYPE: daily question
+QUESTION: 昨日、どこで食べましたか。
+ROMAJI: kinō, doko de tabemashita ka.
+ENGLISH: where did you eat yesterday?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で食べました。
+EXAMPLE ENGLISH: i ate at the park
+
+TYPE: daily question
+QUESTION: 昨日、どこで買いましたか。
+ROMAJI: kinō, doko de kaimashita ka.
+ENGLISH: where did you buy it yesterday?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 市場で買いました。
+EXAMPLE ENGLISH: i bought it at the market
+
+TYPE: daily question
+QUESTION: 昨日、どこで休みましたか。
+ROMAJI: kinō, doko de yasumimashita ka.
+ENGLISH: where did you rest yesterday?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で休みました。
+EXAMPLE ENGLISH: i rested at the park
+
+TYPE: daily question
+QUESTION: 昨日、どこで勉強しましたか。
+ROMAJI: kinō, doko de benkyōshimashita ka.
+ENGLISH: where did you study yesterday?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 図書館で勉強しました。
+EXAMPLE ENGLISH: i studied at the library
+
+TYPE: daily question
+QUESTION: 昨日、どこで歩きましたか。
+ROMAJI: kinō, doko de arukimashita ka.
+ENGLISH: where did you walk yesterday?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で歩きました。
+EXAMPLE ENGLISH: i walked at the park
+
+TYPE: daily question
+QUESTION: 昨日、どこで働きましたか。
+ROMAJI: kinō, doko de hatarakimashita ka.
+ENGLISH: where did you work yesterday?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 大学で働きました。
+EXAMPLE ENGLISH: i worked at the university
+
+TYPE: daily question
+QUESTION: 昨日、どこに泊まりましたか。
+ROMAJI: kinō, doko ni tomarimashita ka.
+ENGLISH: where did you stay yesterday?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: 友達の家に泊まりました。
+EXAMPLE ENGLISH: i stayed at a friend’s house
+
+TYPE: daily question
+QUESTION: 昨日、何を注文しましたか。
+ROMAJI: kinō, nani o chūmonshimashita ka.
+ENGLISH: what did you order yesterday?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: うどんを注文しました。
+EXAMPLE ENGLISH: i ordered udon
+
+TYPE: daily question
+QUESTION: 昨日、何を予約しましたか。
+ROMAJI: kinō, nani o yoyakushimashita ka.
+ENGLISH: what did you book yesterday?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: 飛行機を予約しました。
+EXAMPLE ENGLISH: i booked airplane
+
+TYPE: daily question
+QUESTION: 昨日、何で払いましたか。
+ROMAJI: kinō, nani de haraimashita ka.
+ENGLISH: how did you pay yesterday?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: スマホで払いました。
+EXAMPLE ENGLISH: i paid with my phone
+
+TYPE: daily question
+QUESTION: 昨日、誰と散歩しましたか。
+ROMAJI: kinō, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with yesterday?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 友達と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with a friend
+
+TYPE: daily question
+QUESTION: 昨日、何を練習しましたか。
+ROMAJI: kinō, nani o renshūshimashita ka.
+ENGLISH: what did you practice yesterday?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: ピアノを練習しました。
+EXAMPLE ENGLISH: i practiced a piano
+
+TYPE: daily question
+QUESTION: 昨日、何を覚えましたか。
+ROMAJI: kinō, nani o oboemashita ka.
+ENGLISH: what did you memorize yesterday?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 住所を覚えました。
+EXAMPLE ENGLISH: i memorized an address
+
+TYPE: daily question
+QUESTION: 昨日、何を習いましたか。
+ROMAJI: kinō, nani o naraimashita ka.
+ENGLISH: what did you learn yesterday?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日本語を習いました。
+EXAMPLE ENGLISH: i learned Japanese language
+
+TYPE: daily question
+QUESTION: 昨日、何を洗いましたか。
+ROMAJI: kinō, nani o araimashita ka.
+ENGLISH: what did you wash yesterday?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 服を洗いました。
+EXAMPLE ENGLISH: i washed clothes
+
+TYPE: daily question
+QUESTION: 昨日、どこを掃除しましたか。
+ROMAJI: kinō, doko o sōjishimashita ka.
+ENGLISH: what area did you clean yesterday?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 玄関を掃除しました。
+EXAMPLE ENGLISH: i cleaned the entryway
+
+TYPE: daily question
+QUESTION: 昨日、何を忘れましたか。
+ROMAJI: kinō, nani o wasuremashita ka.
+ENGLISH: what did you forget yesterday?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を忘れました。
+EXAMPLE ENGLISH: i forgot my umbrella
+
+TYPE: daily question
+QUESTION: 昨日、何をなくしましたか。
+ROMAJI: kinō, nani o nakushimashita ka.
+ENGLISH: what did you lose yesterday?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 鍵をなくしました。
+EXAMPLE ENGLISH: i lost my key
+
+TYPE: daily question
+QUESTION: 昨日、何を持って行きましたか。
+ROMAJI: kinō, nani o motteikimashita ka.
+ENGLISH: what did you take with you yesterday?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 弁当を持って行きました。
+EXAMPLE ENGLISH: i took my bento with me
+
+TYPE: daily question
+QUESTION: 昨日、誰に電話しましたか。
+ROMAJI: kinō, dare ni denwashimashita ka.
+ENGLISH: who did you call yesterday?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 友達に電話しました。
+EXAMPLE ENGLISH: i called my friend
+
+TYPE: daily question
+QUESTION: 昨日、誰に連絡しましたか。
+ROMAJI: kinō, dare ni renrakushimashita ka.
+ENGLISH: who did you contact yesterday?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 先生に連絡しました。
+EXAMPLE ENGLISH: i contacted my teacher
+
+TYPE: daily question
+QUESTION: 昨日、何が届きましたか。
+ROMAJI: kinō, nani ga todokimashita ka.
+ENGLISH: what arrived yesterday?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本が届きました。
+EXAMPLE ENGLISH: book arrived
+
+TYPE: daily question
+QUESTION: 昨日、どこに着きましたか。
+ROMAJI: kinō, doko ni tsukimashita ka.
+ENGLISH: where did you arrive yesterday?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅に着きました。
+EXAMPLE ENGLISH: i arrived at the station
+
+TYPE: daily question
+QUESTION: 昨日、何を教えましたか。
+ROMAJI: kinō, nani o oshiemashita ka.
+ENGLISH: what did you teach yesterday?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日本語を教えました。
+EXAMPLE ENGLISH: i taught Japanese language
+
+TYPE: daily question
+QUESTION: 昨日、何を勉強しましたか。
+ROMAJI: kinō, nani o benkyōshimashita ka.
+ENGLISH: what did you study yesterday?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+昨日 | kinō | yesterday
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 漢字を勉強しました。
+EXAMPLE ENGLISH: i studied kanji
+
+TYPE: daily question
+QUESTION: 昨日、何を持ちましたか。
+ROMAJI: kinō, nani o mochimashita ka.
+ENGLISH: what did you hold yesterday?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 眼鏡を持ちました。
+EXAMPLE ENGLISH: i held glasses
+
+TYPE: daily question
+QUESTION: 昨日、何を開けましたか。
+ROMAJI: kinō, nani o akemashita ka.
+ENGLISH: what did you open yesterday?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 箱を開けました。
+EXAMPLE ENGLISH: i opened the box
+
+TYPE: daily question
+QUESTION: 昨日、何を閉めましたか。
+ROMAJI: kinō, nani o shimemashita ka.
+ENGLISH: what did you close yesterday?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+昨日 | kinō | yesterday
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カーテンを閉めました。
+EXAMPLE ENGLISH: i closed the curtain
+
+TYPE: daily question
+QUESTION: 今週、何を食べましたか。
+ROMAJI: konshū, nani o tabemashita ka.
+ENGLISH: what did you eat this week?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: パンを食べました。
+EXAMPLE ENGLISH: i ate bread
+
+TYPE: daily question
+QUESTION: 今週、何を飲みましたか。
+ROMAJI: konshū, nani o nomimashita ka.
+ENGLISH: what did you drink this week?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 水を飲みました。
+EXAMPLE ENGLISH: i drank water
+
+TYPE: daily question
+QUESTION: 今週、どこに行きましたか。
+ROMAJI: konshū, doko ni ikimashita ka.
+ENGLISH: where did you go this week?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園に行きました。
+EXAMPLE ENGLISH: i went to the park
+
+TYPE: daily question
+QUESTION: 今週、何を買いましたか。
+ROMAJI: konshū, nani o kaimashita ka.
+ENGLISH: what did you buy this week?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 服を買いました。
+EXAMPLE ENGLISH: i bought clothes
+
+TYPE: daily question
+QUESTION: 今週、何を見ましたか。
+ROMAJI: konshū, nani o mimashita ka.
+ENGLISH: what did you see this week?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 映画を見ました。
+EXAMPLE ENGLISH: i saw a movie
+
+TYPE: daily question
+QUESTION: 今週、何を読みましたか。
+ROMAJI: konshū, nani o yomimashita ka.
+ENGLISH: what did you read this week?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 漫画を読みました。
+EXAMPLE ENGLISH: i read manga
+
+TYPE: daily question
+QUESTION: 今週、何を書きましたか。
+ROMAJI: konshū, nani o kakimashita ka.
+ENGLISH: what did you write this week?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: メモを書きました。
+EXAMPLE ENGLISH: i wrote a note
+
+TYPE: daily question
+QUESTION: 今週、何を作りましたか。
+ROMAJI: konshū, nani o tsukurimashita ka.
+ENGLISH: what did you make this week?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 弁当を作りました。
+EXAMPLE ENGLISH: i made a bento
+
+TYPE: daily question
+QUESTION: 今週、誰に会いましたか。
+ROMAJI: konshū, dare ni aimashita ka.
+ENGLISH: who did you meet this week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 先生に会いました。
+EXAMPLE ENGLISH: i met my teacher
+
+TYPE: daily question
+QUESTION: 今週、誰と話しましたか。
+ROMAJI: konshū, dare to hanashimashita ka.
+ENGLISH: who did you talk to this week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家族と話しました。
+EXAMPLE ENGLISH: i talked with my family
+
+TYPE: daily question
+QUESTION: 今週、何を聞きましたか。
+ROMAJI: konshū, nani o kikimashita ka.
+ENGLISH: what did you listen to this week?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 音楽を聞きました。
+EXAMPLE ENGLISH: i listened to music
+
+TYPE: daily question
+QUESTION: 今週、何を使いましたか。
+ROMAJI: konshū, nani o tsukaimashita ka.
+ENGLISH: what did you use this week?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: スマホを使いました。
+EXAMPLE ENGLISH: i used my smartphone
+
+TYPE: daily question
+QUESTION: 今週、何を探しましたか。
+ROMAJI: konshū, nani o sagashimashita ka.
+ENGLISH: what did you look for this week?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 切符を探しました。
+EXAMPLE ENGLISH: i looked for my ticket
+
+TYPE: daily question
+QUESTION: 今週、何を見つけましたか。
+ROMAJI: konshū, nani o mitsukemashita ka.
+ENGLISH: what did you find this week?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 鍵を見つけました。
+EXAMPLE ENGLISH: i found my key
+
+TYPE: daily question
+QUESTION: 今週、何を借りましたか。
+ROMAJI: konshū, nani o karimashita ka.
+ENGLISH: what did you borrow this week?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を借りました。
+EXAMPLE ENGLISH: i borrowed an umbrella
+
+TYPE: daily question
+QUESTION: 今週、何を返しましたか。
+ROMAJI: konshū, nani o kaeshimashita ka.
+ENGLISH: what did you return this week?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 鍵を返しました。
+EXAMPLE ENGLISH: i returned a key
+
+TYPE: daily question
+QUESTION: 今週、何を送りましたか。
+ROMAJI: konshū, nani o okurimashita ka.
+ENGLISH: what did you send this week?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手紙を送りました。
+EXAMPLE ENGLISH: i sent a letter
+
+TYPE: daily question
+QUESTION: 今週、何を撮りましたか。
+ROMAJI: konshū, nani o torimashita ka.
+ENGLISH: what did you photograph this week?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 花を撮りました。
+EXAMPLE ENGLISH: i photographed a flower
+
+TYPE: daily question
+QUESTION: 今週、何を着ましたか。
+ROMAJI: konshū, nani o kimashita ka.
+ENGLISH: what did you wear this week?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 着物を着ました。
+EXAMPLE ENGLISH: i wore my kimono
+
+TYPE: daily question
+QUESTION: 今週、何を選びましたか。
+ROMAJI: konshū, nani o erabimashita ka.
+ENGLISH: what did you choose this week?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 服を選びました。
+EXAMPLE ENGLISH: i chose clothes
+
+TYPE: daily question
+QUESTION: 今週、何に乗りましたか。
+ROMAJI: konshū, nani ni norimashita ka.
+ENGLISH: what did you ride this week?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: バスに乗りました。
+EXAMPLE ENGLISH: i rode the bus
+
+TYPE: daily question
+QUESTION: 今週、どこで降りましたか。
+ROMAJI: konshū, doko de orimashita ka.
+ENGLISH: where did you get off this week?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 東京で降りました。
+EXAMPLE ENGLISH: i got off at Tokyo
+
+TYPE: daily question
+QUESTION: 今週、どこで食べましたか。
+ROMAJI: konshū, doko de tabemashita ka.
+ENGLISH: where did you eat this week?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で食べました。
+EXAMPLE ENGLISH: i ate at the house
+
+TYPE: daily question
+QUESTION: 今週、どこで買いましたか。
+ROMAJI: konshū, doko de kaimashita ka.
+ENGLISH: where did you buy it this week?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: コンビニで買いました。
+EXAMPLE ENGLISH: i bought it at the convenience store
+
+TYPE: daily question
+QUESTION: 今週、どこで休みましたか。
+ROMAJI: konshū, doko de yasumimashita ka.
+ENGLISH: where did you rest this week?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ホテルで休みました。
+EXAMPLE ENGLISH: i rested at the hotel
+
+TYPE: daily question
+QUESTION: 今週、どこで勉強しましたか。
+ROMAJI: konshū, doko de benkyōshimashita ka.
+ENGLISH: where did you study this week?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 家で勉強しました。
+EXAMPLE ENGLISH: i studied at the house
+
+TYPE: daily question
+QUESTION: 今週、どこで歩きましたか。
+ROMAJI: konshū, doko de arukimashita ka.
+ENGLISH: where did you walk this week?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 庭で歩きました。
+EXAMPLE ENGLISH: i walked at the garden
+
+TYPE: daily question
+QUESTION: 今週、どこで働きましたか。
+ROMAJI: konshū, doko de hatarakimashita ka.
+ENGLISH: where did you work this week?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 店で働きました。
+EXAMPLE ENGLISH: i worked at the shop
+
+TYPE: daily question
+QUESTION: 今週、どこに泊まりましたか。
+ROMAJI: konshū, doko ni tomarimashita ka.
+ENGLISH: where did you stay this week?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: ホテルに泊まりました。
+EXAMPLE ENGLISH: i stayed at the hotel
+
+TYPE: daily question
+QUESTION: 今週、何を注文しましたか。
+ROMAJI: konshū, nani o chūmonshimashita ka.
+ENGLISH: what did you order this week?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+今週 | konshū | this week
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: ラーメンを注文しました。
+EXAMPLE ENGLISH: i ordered ramen
+
+TYPE: daily question
+QUESTION: 今週、何を予約しましたか。
+ROMAJI: konshū, nani o yoyakushimashita ka.
+ENGLISH: what did you book this week?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: 新幹線を予約しました。
+EXAMPLE ENGLISH: i booked a bullet train
+
+TYPE: daily question
+QUESTION: 今週、何で払いましたか。
+ROMAJI: konshū, nani de haraimashita ka.
+ENGLISH: how did you pay this week?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 現金で払いました。
+EXAMPLE ENGLISH: i paid in cash
+
+TYPE: daily question
+QUESTION: 今週、誰と散歩しましたか。
+ROMAJI: konshū, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with this week?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 家族と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with my family
+
+TYPE: daily question
+QUESTION: 今週、何を練習しましたか。
+ROMAJI: konshū, nani o renshūshimashita ka.
+ENGLISH: what did you practice this week?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+今週 | konshū | this week
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: ギターを練習しました。
+EXAMPLE ENGLISH: i practiced a guitar
+
+TYPE: daily question
+QUESTION: 今週、何を覚えましたか。
+ROMAJI: konshū, nani o oboemashita ka.
+ENGLISH: what did you memorize this week?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 漢字を覚えました。
+EXAMPLE ENGLISH: i memorized kanji
+
+TYPE: daily question
+QUESTION: 今週、何を習いましたか。
+ROMAJI: konshū, nani o naraimashita ka.
+ENGLISH: what did you learn this week?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 料理を習いました。
+EXAMPLE ENGLISH: i learned cooking
+
+TYPE: daily question
+QUESTION: 今週、何を洗いましたか。
+ROMAJI: konshū, nani o araimashita ka.
+ENGLISH: what did you wash this week?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: コップを洗いました。
+EXAMPLE ENGLISH: i washed my glass
+
+TYPE: daily question
+QUESTION: 今週、どこを掃除しましたか。
+ROMAJI: konshū, doko o sōjishimashita ka.
+ENGLISH: what area did you clean this week?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 部屋を掃除しました。
+EXAMPLE ENGLISH: i cleaned the room
+
+TYPE: daily question
+QUESTION: 今週、何を忘れましたか。
+ROMAJI: konshū, nani o wasuremashita ka.
+ENGLISH: what did you forget this week?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 財布を忘れました。
+EXAMPLE ENGLISH: i forgot my wallet
+
+TYPE: daily question
+QUESTION: 今週、何をなくしましたか。
+ROMAJI: konshū, nani o nakushimashita ka.
+ENGLISH: what did you lose this week?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 財布をなくしました。
+EXAMPLE ENGLISH: i lost my wallet
+
+TYPE: daily question
+QUESTION: 今週、何を持って行きましたか。
+ROMAJI: konshū, nani o motteikimashita ka.
+ENGLISH: what did you take with you this week?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+今週 | konshū | this week
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 傘を持って行きました。
+EXAMPLE ENGLISH: i took my umbrella with me
+
+TYPE: daily question
+QUESTION: 今週、誰に電話しましたか。
+ROMAJI: konshū, dare ni denwashimashita ka.
+ENGLISH: who did you call this week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 先生に電話しました。
+EXAMPLE ENGLISH: i called my teacher
+
+TYPE: daily question
+QUESTION: 今週、誰に連絡しましたか。
+ROMAJI: konshū, dare ni renrakushimashita ka.
+ENGLISH: who did you contact this week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 家族に連絡しました。
+EXAMPLE ENGLISH: i contacted my family
+
+TYPE: daily question
+QUESTION: 今週、何が届きましたか。
+ROMAJI: konshū, nani ga todokimashita ka.
+ENGLISH: what arrived this week?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手紙が届きました。
+EXAMPLE ENGLISH: letter arrived
+
+TYPE: daily question
+QUESTION: 今週、どこに着きましたか。
+ROMAJI: konshū, doko ni tsukimashita ka.
+ENGLISH: where did you arrive this week?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 空港に着きました。
+EXAMPLE ENGLISH: i arrived at the airport
+
+TYPE: daily question
+QUESTION: 今週、何を教えましたか。
+ROMAJI: konshū, nani o oshiemashita ka.
+ENGLISH: what did you teach this week?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+今週 | konshū | this week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 料理を教えました。
+EXAMPLE ENGLISH: i taught cooking
+
+TYPE: daily question
+QUESTION: 今週、何を勉強しましたか。
+ROMAJI: konshū, nani o benkyōshimashita ka.
+ENGLISH: what did you study this week?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+今週 | konshū | this week
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 日本語を勉強しました。
+EXAMPLE ENGLISH: i studied Japanese language
+
+TYPE: daily question
+QUESTION: 今週、何を持ちましたか。
+ROMAJI: konshū, nani o mochimashita ka.
+ENGLISH: what did you hold this week?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手袋を持ちました。
+EXAMPLE ENGLISH: i held gloves
+
+TYPE: daily question
+QUESTION: 今週、何を開けましたか。
+ROMAJI: konshū, nani o akemashita ka.
+ENGLISH: what did you open this week?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ドアを開けました。
+EXAMPLE ENGLISH: i opened the door
+
+TYPE: daily question
+QUESTION: 今週、何を閉めましたか。
+ROMAJI: konshū, nani o shimemashita ka.
+ENGLISH: what did you close this week?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+今週 | konshū | this week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 窓を閉めました。
+EXAMPLE ENGLISH: i closed the window
+
+TYPE: daily question
+QUESTION: 先週、何を食べましたか。
+ROMAJI: senshū, nani o tabemashita ka.
+ENGLISH: what did you eat last week?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラーメンを食べました。
+EXAMPLE ENGLISH: i ate ramen
+
+TYPE: daily question
+QUESTION: 先週、何を飲みましたか。
+ROMAJI: senshū, nani o nomimashita ka.
+ENGLISH: what did you drink last week?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: お茶を飲みました。
+EXAMPLE ENGLISH: i drank tea
+
+TYPE: daily question
+QUESTION: 先週、どこに行きましたか。
+ROMAJI: senshū, doko ni ikimashita ka.
+ENGLISH: where did you go last week?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェに行きました。
+EXAMPLE ENGLISH: i went to the cafe
+
+TYPE: daily question
+QUESTION: 先週、何を買いましたか。
+ROMAJI: senshū, nani o kaimashita ka.
+ENGLISH: what did you buy last week?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 本を買いました。
+EXAMPLE ENGLISH: i bought a book
+
+TYPE: daily question
+QUESTION: 先週、何を見ましたか。
+ROMAJI: senshū, nani o mimashita ka.
+ENGLISH: what did you see last week?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 猫を見ました。
+EXAMPLE ENGLISH: i saw a cat
+
+TYPE: daily question
+QUESTION: 先週、何を読みましたか。
+ROMAJI: senshū, nani o yomimashita ka.
+ENGLISH: what did you read last week?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 新聞を読みました。
+EXAMPLE ENGLISH: i read a newspaper
+
+TYPE: daily question
+QUESTION: 先週、何を書きましたか。
+ROMAJI: senshū, nani o kakimashita ka.
+ENGLISH: what did you write last week?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 手紙を書きました。
+EXAMPLE ENGLISH: i wrote a letter
+
+TYPE: daily question
+QUESTION: 先週、何を作りましたか。
+ROMAJI: senshū, nani o tsukurimashita ka.
+ENGLISH: what did you make last week?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: カレーを作りました。
+EXAMPLE ENGLISH: i made curry
+
+TYPE: daily question
+QUESTION: 先週、誰に会いましたか。
+ROMAJI: senshū, dare ni aimashita ka.
+ENGLISH: who did you meet last week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家族に会いました。
+EXAMPLE ENGLISH: i met my family
+
+TYPE: daily question
+QUESTION: 先週、誰と話しましたか。
+ROMAJI: senshū, dare to hanashimashita ka.
+ENGLISH: who did you talk to last week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 友達と話しました。
+EXAMPLE ENGLISH: i talked with a friend
+
+TYPE: daily question
+QUESTION: 先週、何を聞きましたか。
+ROMAJI: senshū, nani o kikimashita ka.
+ENGLISH: what did you listen to last week?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラジオを聞きました。
+EXAMPLE ENGLISH: i listened to radio
+
+TYPE: daily question
+QUESTION: 先週、何を使いましたか。
+ROMAJI: senshū, nani o tsukaimashita ka.
+ENGLISH: what did you use last week?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: カメラを使いました。
+EXAMPLE ENGLISH: i used my camera
+
+TYPE: daily question
+QUESTION: 先週、何を探しましたか。
+ROMAJI: senshū, nani o sagashimashita ka.
+ENGLISH: what did you look for last week?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 財布を探しました。
+EXAMPLE ENGLISH: i looked for my wallet
+
+TYPE: daily question
+QUESTION: 先週、何を見つけましたか。
+ROMAJI: senshū, nani o mitsukemashita ka.
+ENGLISH: what did you find last week?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 本を見つけました。
+EXAMPLE ENGLISH: i found my book
+
+TYPE: daily question
+QUESTION: 先週、何を借りましたか。
+ROMAJI: senshū, nani o karimashita ka.
+ENGLISH: what did you borrow last week?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 自転車を借りました。
+EXAMPLE ENGLISH: i borrowed a bicycle
+
+TYPE: daily question
+QUESTION: 先週、何を返しましたか。
+ROMAJI: senshū, nani o kaeshimashita ka.
+ENGLISH: what did you return last week?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を返しました。
+EXAMPLE ENGLISH: i returned a book
+
+TYPE: daily question
+QUESTION: 先週、何を送りましたか。
+ROMAJI: senshū, nani o okurimashita ka.
+ENGLISH: what did you send last week?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 写真を送りました。
+EXAMPLE ENGLISH: i sent photograph
+
+TYPE: daily question
+QUESTION: 先週、何を撮りましたか。
+ROMAJI: senshū, nani o torimashita ka.
+ENGLISH: what did you photograph last week?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 海を撮りました。
+EXAMPLE ENGLISH: i photographed sea
+
+TYPE: daily question
+QUESTION: 先週、何を着ましたか。
+ROMAJI: senshū, nani o kimashita ka.
+ENGLISH: what did you wear last week?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: コートを着ました。
+EXAMPLE ENGLISH: i wore my coat
+
+TYPE: daily question
+QUESTION: 先週、何を選びましたか。
+ROMAJI: senshū, nani o erabimashita ka.
+ENGLISH: what did you choose last week?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を選びました。
+EXAMPLE ENGLISH: i chose a book
+
+TYPE: daily question
+QUESTION: 先週、何に乗りましたか。
+ROMAJI: senshū, nani ni norimashita ka.
+ENGLISH: what did you ride last week?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: タクシーに乗りました。
+EXAMPLE ENGLISH: i rode the taxi
+
+TYPE: daily question
+QUESTION: 先週、どこで降りましたか。
+ROMAJI: senshū, doko de orimashita ka.
+ENGLISH: where did you get off last week?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で降りました。
+EXAMPLE ENGLISH: i got off at the station
+
+TYPE: daily question
+QUESTION: 先週、どこで食べましたか。
+ROMAJI: senshū, doko de tabemashita ka.
+ENGLISH: where did you eat last week?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェで食べました。
+EXAMPLE ENGLISH: i ate at the cafe
+
+TYPE: daily question
+QUESTION: 先週、どこで買いましたか。
+ROMAJI: senshū, doko de kaimashita ka.
+ENGLISH: where did you buy it last week?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: スーパーで買いました。
+EXAMPLE ENGLISH: i bought it at the supermarket
+
+TYPE: daily question
+QUESTION: 先週、どこで休みましたか。
+ROMAJI: senshū, doko de yasumimashita ka.
+ENGLISH: where did you rest last week?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で休みました。
+EXAMPLE ENGLISH: i rested at the house
+
+TYPE: daily question
+QUESTION: 先週、どこで勉強しましたか。
+ROMAJI: senshū, doko de benkyōshimashita ka.
+ENGLISH: where did you study last week?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 大学で勉強しました。
+EXAMPLE ENGLISH: i studied at the university
+
+TYPE: daily question
+QUESTION: 先週、どこで歩きましたか。
+ROMAJI: senshū, doko de arukimashita ka.
+ENGLISH: where did you walk last week?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で歩きました。
+EXAMPLE ENGLISH: i walked at the station
+
+TYPE: daily question
+QUESTION: 先週、どこで働きましたか。
+ROMAJI: senshū, doko de hatarakimashita ka.
+ENGLISH: where did you work last week?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で働きました。
+EXAMPLE ENGLISH: i worked at the house
+
+TYPE: daily question
+QUESTION: 先週、どこに泊まりましたか。
+ROMAJI: senshū, doko ni tomarimashita ka.
+ENGLISH: where did you stay last week?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: 旅館に泊まりました。
+EXAMPLE ENGLISH: i stayed at the Japanese inn
+
+TYPE: daily question
+QUESTION: 先週、何を注文しましたか。
+ROMAJI: senshū, nani o chūmonshimashita ka.
+ENGLISH: what did you order last week?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+先週 | senshū | last week
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: カレーを注文しました。
+EXAMPLE ENGLISH: i ordered curry
+
+TYPE: daily question
+QUESTION: 先週、何を予約しましたか。
+ROMAJI: senshū, nani o yoyakushimashita ka.
+ENGLISH: what did you book last week?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: ホテルを予約しました。
+EXAMPLE ENGLISH: i booked a hotel
+
+TYPE: daily question
+QUESTION: 先週、何で払いましたか。
+ROMAJI: senshū, nani de haraimashita ka.
+ENGLISH: how did you pay last week?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: カードで払いました。
+EXAMPLE ENGLISH: i paid by card
+
+TYPE: daily question
+QUESTION: 先週、誰と散歩しましたか。
+ROMAJI: senshū, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with last week?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 先生と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with my teacher
+
+TYPE: daily question
+QUESTION: 先週、何を練習しましたか。
+ROMAJI: senshū, nani o renshūshimashita ka.
+ENGLISH: what did you practice last week?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+先週 | senshū | last week
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: 日本語を練習しました。
+EXAMPLE ENGLISH: i practiced Japanese language
+
+TYPE: daily question
+QUESTION: 先週、何を覚えましたか。
+ROMAJI: senshū, nani o oboemashita ka.
+ENGLISH: what did you memorize last week?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 言葉を覚えました。
+EXAMPLE ENGLISH: i memorized a word
+
+TYPE: daily question
+QUESTION: 先週、何を習いましたか。
+ROMAJI: senshū, nani o naraimashita ka.
+ENGLISH: what did you learn last week?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: ピアノを習いました。
+EXAMPLE ENGLISH: i learned a piano
+
+TYPE: daily question
+QUESTION: 先週、何を洗いましたか。
+ROMAJI: senshū, nani o araimashita ka.
+ENGLISH: what did you wash last week?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 皿を洗いました。
+EXAMPLE ENGLISH: i washed my plate
+
+TYPE: daily question
+QUESTION: 先週、どこを掃除しましたか。
+ROMAJI: senshū, doko o sōjishimashita ka.
+ENGLISH: what area did you clean last week?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 台所を掃除しました。
+EXAMPLE ENGLISH: i cleaned the kitchen
+
+TYPE: daily question
+QUESTION: 先週、何を忘れましたか。
+ROMAJI: senshū, nani o wasuremashita ka.
+ENGLISH: what did you forget last week?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 鍵を忘れました。
+EXAMPLE ENGLISH: i forgot my key
+
+TYPE: daily question
+QUESTION: 先週、何をなくしましたか。
+ROMAJI: senshū, nani o nakushimashita ka.
+ENGLISH: what did you lose last week?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 切符をなくしました。
+EXAMPLE ENGLISH: i lost my ticket
+
+TYPE: daily question
+QUESTION: 先週、何を持って行きましたか。
+ROMAJI: senshū, nani o motteikimashita ka.
+ENGLISH: what did you take with you last week?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+先週 | senshū | last week
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 水を持って行きました。
+EXAMPLE ENGLISH: i took water with me
+
+TYPE: daily question
+QUESTION: 先週、誰に電話しましたか。
+ROMAJI: senshū, dare ni denwashimashita ka.
+ENGLISH: who did you call last week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 家族に電話しました。
+EXAMPLE ENGLISH: i called my family
+
+TYPE: daily question
+QUESTION: 先週、誰に連絡しましたか。
+ROMAJI: senshū, dare ni renrakushimashita ka.
+ENGLISH: who did you contact last week?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 友達に連絡しました。
+EXAMPLE ENGLISH: i contacted my friend
+
+TYPE: daily question
+QUESTION: 先週、何が届きましたか。
+ROMAJI: senshū, nani ga todokimashita ka.
+ENGLISH: what arrived last week?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 荷物が届きました。
+EXAMPLE ENGLISH: luggage arrived
+
+TYPE: daily question
+QUESTION: 先週、どこに着きましたか。
+ROMAJI: senshū, doko ni tsukimashita ka.
+ENGLISH: where did you arrive last week?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ホテルに着きました。
+EXAMPLE ENGLISH: i arrived at the hotel
+
+TYPE: daily question
+QUESTION: 先週、何を教えましたか。
+ROMAJI: senshū, nani o oshiemashita ka.
+ENGLISH: what did you teach last week?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+先週 | senshū | last week
+少し | sukoshi | a little
+EXAMPLE ANSWER: 英語を教えました。
+EXAMPLE ENGLISH: i taught English language
+
+TYPE: daily question
+QUESTION: 先週、何を勉強しましたか。
+ROMAJI: senshū, nani o benkyōshimashita ka.
+ENGLISH: what did you study last week?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+先週 | senshū | last week
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 英語を勉強しました。
+EXAMPLE ENGLISH: i studied English language
+
+TYPE: daily question
+QUESTION: 先週、何を持ちましたか。
+ROMAJI: senshū, nani o mochimashita ka.
+ENGLISH: what did you hold last week?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 帽子を持ちました。
+EXAMPLE ENGLISH: i held my hat
+
+TYPE: daily question
+QUESTION: 先週、何を開けましたか。
+ROMAJI: senshū, nani o akemashita ka.
+ENGLISH: what did you open last week?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 窓を開けました。
+EXAMPLE ENGLISH: i opened the window
+
+TYPE: daily question
+QUESTION: 先週、何を閉めましたか。
+ROMAJI: senshū, nani o shimemashita ka.
+ENGLISH: what did you close last week?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+先週 | senshū | last week
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ドアを閉めました。
+EXAMPLE ENGLISH: i closed the door
+
+TYPE: daily question
+QUESTION: 最近、何を食べましたか。
+ROMAJI: saikin, nani o tabemashita ka.
+ENGLISH: what did you eat recently?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 寿司を食べました。
+EXAMPLE ENGLISH: i ate sushi
+
+TYPE: daily question
+QUESTION: 最近、何を飲みましたか。
+ROMAJI: saikin, nani o nomimashita ka.
+ENGLISH: what did you drink recently?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: コーヒーを飲みました。
+EXAMPLE ENGLISH: i drank coffee
+
+TYPE: daily question
+QUESTION: 最近、どこに行きましたか。
+ROMAJI: saikin, doko ni ikimashita ka.
+ENGLISH: where did you go recently?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅に行きました。
+EXAMPLE ENGLISH: i went to the station
+
+TYPE: daily question
+QUESTION: 最近、何を買いましたか。
+ROMAJI: saikin, nani o kaimashita ka.
+ENGLISH: what did you buy recently?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 傘を買いました。
+EXAMPLE ENGLISH: i bought an umbrella
+
+TYPE: daily question
+QUESTION: 最近、何を見ましたか。
+ROMAJI: saikin, nani o mimashita ka.
+ENGLISH: what did you see recently?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 花を見ました。
+EXAMPLE ENGLISH: i saw a flower
+
+TYPE: daily question
+QUESTION: 最近、何を読みましたか。
+ROMAJI: saikin, nani o yomimashita ka.
+ENGLISH: what did you read recently?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 本を読みました。
+EXAMPLE ENGLISH: i read a book
+
+TYPE: daily question
+QUESTION: 最近、何を書きましたか。
+ROMAJI: saikin, nani o kakimashita ka.
+ENGLISH: what did you write recently?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日記を書きました。
+EXAMPLE ENGLISH: i wrote a diary
+
+TYPE: daily question
+QUESTION: 最近、何を作りましたか。
+ROMAJI: saikin, nani o tsukurimashita ka.
+ENGLISH: what did you make recently?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: ケーキを作りました。
+EXAMPLE ENGLISH: i made a cake
+
+TYPE: daily question
+QUESTION: 最近、誰に会いましたか。
+ROMAJI: saikin, dare ni aimashita ka.
+ENGLISH: who did you meet recently?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 友達に会いました。
+EXAMPLE ENGLISH: i met my friend
+
+TYPE: daily question
+QUESTION: 最近、誰と話しましたか。
+ROMAJI: saikin, dare to hanashimashita ka.
+ENGLISH: who did you talk to recently?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 先生と話しました。
+EXAMPLE ENGLISH: i talked with my teacher
+
+TYPE: daily question
+QUESTION: 最近、何を聞きましたか。
+ROMAJI: saikin, nani o kikimashita ka.
+ENGLISH: what did you listen to recently?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: ニュースを聞きました。
+EXAMPLE ENGLISH: i listened to news
+
+TYPE: daily question
+QUESTION: 最近、何を使いましたか。
+ROMAJI: saikin, nani o tsukaimashita ka.
+ENGLISH: what did you use recently?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 辞書を使いました。
+EXAMPLE ENGLISH: i used my dictionary
+
+TYPE: daily question
+QUESTION: 最近、何を探しましたか。
+ROMAJI: saikin, nani o sagashimashita ka.
+ENGLISH: what did you look for recently?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 鍵を探しました。
+EXAMPLE ENGLISH: i looked for my key
+
+TYPE: daily question
+QUESTION: 最近、何を見つけましたか。
+ROMAJI: saikin, nani o mitsukemashita ka.
+ENGLISH: what did you find recently?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 財布を見つけました。
+EXAMPLE ENGLISH: i found my wallet
+
+TYPE: daily question
+QUESTION: 最近、何を借りましたか。
+ROMAJI: saikin, nani o karimashita ka.
+ENGLISH: what did you borrow recently?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を借りました。
+EXAMPLE ENGLISH: i borrowed a book
+
+TYPE: daily question
+QUESTION: 最近、何を返しましたか。
+ROMAJI: saikin, nani o kaeshimashita ka.
+ENGLISH: what did you return recently?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を返しました。
+EXAMPLE ENGLISH: i returned an umbrella
+
+TYPE: daily question
+QUESTION: 最近、何を送りましたか。
+ROMAJI: saikin, nani o okurimashita ka.
+ENGLISH: what did you send recently?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 荷物を送りました。
+EXAMPLE ENGLISH: i sent luggage
+
+TYPE: daily question
+QUESTION: 最近、何を撮りましたか。
+ROMAJI: saikin, nani o torimashita ka.
+ENGLISH: what did you photograph recently?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 猫を撮りました。
+EXAMPLE ENGLISH: i photographed a cat
+
+TYPE: daily question
+QUESTION: 最近、何を着ましたか。
+ROMAJI: saikin, nani o kimashita ka.
+ENGLISH: what did you wear recently?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: シャツを着ました。
+EXAMPLE ENGLISH: i wore my shirt
+
+TYPE: daily question
+QUESTION: 最近、何を選びましたか。
+ROMAJI: saikin, nani o erabimashita ka.
+ENGLISH: what did you choose recently?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ケーキを選びました。
+EXAMPLE ENGLISH: i chose a cake
+
+TYPE: daily question
+QUESTION: 最近、何に乗りましたか。
+ROMAJI: saikin, nani ni norimashita ka.
+ENGLISH: what did you ride recently?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 電車に乗りました。
+EXAMPLE ENGLISH: i rode the train
+
+TYPE: daily question
+QUESTION: 最近、どこで降りましたか。
+ROMAJI: saikin, doko de orimashita ka.
+ENGLISH: where did you get off recently?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 空港で降りました。
+EXAMPLE ENGLISH: i got off at the airport
+
+TYPE: daily question
+QUESTION: 最近、どこで食べましたか。
+ROMAJI: saikin, doko de tabemashita ka.
+ENGLISH: where did you eat recently?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で食べました。
+EXAMPLE ENGLISH: i ate at the park
+
+TYPE: daily question
+QUESTION: 最近、どこで買いましたか。
+ROMAJI: saikin, doko de kaimashita ka.
+ENGLISH: where did you buy it recently?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 市場で買いました。
+EXAMPLE ENGLISH: i bought it at the market
+
+TYPE: daily question
+QUESTION: 最近、どこで休みましたか。
+ROMAJI: saikin, doko de yasumimashita ka.
+ENGLISH: where did you rest recently?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で休みました。
+EXAMPLE ENGLISH: i rested at the park
+
+TYPE: daily question
+QUESTION: 最近、どこで勉強しましたか。
+ROMAJI: saikin, doko de benkyōshimashita ka.
+ENGLISH: where did you study recently?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 図書館で勉強しました。
+EXAMPLE ENGLISH: i studied at the library
+
+TYPE: daily question
+QUESTION: 最近、どこで歩きましたか。
+ROMAJI: saikin, doko de arukimashita ka.
+ENGLISH: where did you walk recently?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で歩きました。
+EXAMPLE ENGLISH: i walked at the park
+
+TYPE: daily question
+QUESTION: 最近、どこで働きましたか。
+ROMAJI: saikin, doko de hatarakimashita ka.
+ENGLISH: where did you work recently?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 大学で働きました。
+EXAMPLE ENGLISH: i worked at the university
+
+TYPE: daily question
+QUESTION: 最近、どこに泊まりましたか。
+ROMAJI: saikin, doko ni tomarimashita ka.
+ENGLISH: where did you stay recently?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: 友達の家に泊まりました。
+EXAMPLE ENGLISH: i stayed at a friend’s house
+
+TYPE: daily question
+QUESTION: 最近、何を注文しましたか。
+ROMAJI: saikin, nani o chūmonshimashita ka.
+ENGLISH: what did you order recently?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+最近 | saikin | recently
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: うどんを注文しました。
+EXAMPLE ENGLISH: i ordered udon
+
+TYPE: daily question
+QUESTION: 最近、何を予約しましたか。
+ROMAJI: saikin, nani o yoyakushimashita ka.
+ENGLISH: what did you book recently?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: 飛行機を予約しました。
+EXAMPLE ENGLISH: i booked airplane
+
+TYPE: daily question
+QUESTION: 最近、何で払いましたか。
+ROMAJI: saikin, nani de haraimashita ka.
+ENGLISH: how did you pay recently?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: スマホで払いました。
+EXAMPLE ENGLISH: i paid with my phone
+
+TYPE: daily question
+QUESTION: 最近、誰と散歩しましたか。
+ROMAJI: saikin, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with recently?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 友達と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with a friend
+
+TYPE: daily question
+QUESTION: 最近、何を練習しましたか。
+ROMAJI: saikin, nani o renshūshimashita ka.
+ENGLISH: what did you practice recently?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+最近 | saikin | recently
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: ピアノを練習しました。
+EXAMPLE ENGLISH: i practiced a piano
+
+TYPE: daily question
+QUESTION: 最近、何を覚えましたか。
+ROMAJI: saikin, nani o oboemashita ka.
+ENGLISH: what did you memorize recently?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 住所を覚えました。
+EXAMPLE ENGLISH: i memorized an address
+
+TYPE: daily question
+QUESTION: 最近、何を習いましたか。
+ROMAJI: saikin, nani o naraimashita ka.
+ENGLISH: what did you learn recently?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日本語を習いました。
+EXAMPLE ENGLISH: i learned Japanese language
+
+TYPE: daily question
+QUESTION: 最近、何を洗いましたか。
+ROMAJI: saikin, nani o araimashita ka.
+ENGLISH: what did you wash recently?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 服を洗いました。
+EXAMPLE ENGLISH: i washed clothes
+
+TYPE: daily question
+QUESTION: 最近、どこを掃除しましたか。
+ROMAJI: saikin, doko o sōjishimashita ka.
+ENGLISH: what area did you clean recently?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 玄関を掃除しました。
+EXAMPLE ENGLISH: i cleaned the entryway
+
+TYPE: daily question
+QUESTION: 最近、何を忘れましたか。
+ROMAJI: saikin, nani o wasuremashita ka.
+ENGLISH: what did you forget recently?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を忘れました。
+EXAMPLE ENGLISH: i forgot my umbrella
+
+TYPE: daily question
+QUESTION: 最近、何をなくしましたか。
+ROMAJI: saikin, nani o nakushimashita ka.
+ENGLISH: what did you lose recently?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 鍵をなくしました。
+EXAMPLE ENGLISH: i lost my key
+
+TYPE: daily question
+QUESTION: 最近、何を持って行きましたか。
+ROMAJI: saikin, nani o motteikimashita ka.
+ENGLISH: what did you take with you recently?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+最近 | saikin | recently
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 弁当を持って行きました。
+EXAMPLE ENGLISH: i took my bento with me
+
+TYPE: daily question
+QUESTION: 最近、誰に電話しましたか。
+ROMAJI: saikin, dare ni denwashimashita ka.
+ENGLISH: who did you call recently?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 友達に電話しました。
+EXAMPLE ENGLISH: i called my friend
+
+TYPE: daily question
+QUESTION: 最近、誰に連絡しましたか。
+ROMAJI: saikin, dare ni renrakushimashita ka.
+ENGLISH: who did you contact recently?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 先生に連絡しました。
+EXAMPLE ENGLISH: i contacted my teacher
+
+TYPE: daily question
+QUESTION: 最近、何が届きましたか。
+ROMAJI: saikin, nani ga todokimashita ka.
+ENGLISH: what arrived recently?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本が届きました。
+EXAMPLE ENGLISH: book arrived
+
+TYPE: daily question
+QUESTION: 最近、どこに着きましたか。
+ROMAJI: saikin, doko ni tsukimashita ka.
+ENGLISH: where did you arrive recently?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅に着きました。
+EXAMPLE ENGLISH: i arrived at the station
+
+TYPE: daily question
+QUESTION: 最近、何を教えましたか。
+ROMAJI: saikin, nani o oshiemashita ka.
+ENGLISH: what did you teach recently?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+最近 | saikin | recently
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日本語を教えました。
+EXAMPLE ENGLISH: i taught Japanese language
+
+TYPE: daily question
+QUESTION: 最近、何を勉強しましたか。
+ROMAJI: saikin, nani o benkyōshimashita ka.
+ENGLISH: what did you study recently?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+最近 | saikin | recently
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 漢字を勉強しました。
+EXAMPLE ENGLISH: i studied kanji
+
+TYPE: daily question
+QUESTION: 最近、何を持ちましたか。
+ROMAJI: saikin, nani o mochimashita ka.
+ENGLISH: what did you hold recently?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 眼鏡を持ちました。
+EXAMPLE ENGLISH: i held glasses
+
+TYPE: daily question
+QUESTION: 最近、何を開けましたか。
+ROMAJI: saikin, nani o akemashita ka.
+ENGLISH: what did you open recently?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 箱を開けました。
+EXAMPLE ENGLISH: i opened the box
+
+TYPE: daily question
+QUESTION: 最近、何を閉めましたか。
+ROMAJI: saikin, nani o shimemashita ka.
+ENGLISH: what did you close recently?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+最近 | saikin | recently
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カーテンを閉めました。
+EXAMPLE ENGLISH: i closed the curtain
+
+TYPE: daily question
+QUESTION: 先日、何を食べましたか。
+ROMAJI: senjitsu, nani o tabemashita ka.
+ENGLISH: what did you eat the other day?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: パンを食べました。
+EXAMPLE ENGLISH: i ate bread
+
+TYPE: daily question
+QUESTION: 先日、何を飲みましたか。
+ROMAJI: senjitsu, nani o nomimashita ka.
+ENGLISH: what did you drink the other day?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 水を飲みました。
+EXAMPLE ENGLISH: i drank water
+
+TYPE: daily question
+QUESTION: 先日、どこに行きましたか。
+ROMAJI: senjitsu, doko ni ikimashita ka.
+ENGLISH: where did you go the other day?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園に行きました。
+EXAMPLE ENGLISH: i went to the park
+
+TYPE: daily question
+QUESTION: 先日、何を買いましたか。
+ROMAJI: senjitsu, nani o kaimashita ka.
+ENGLISH: what did you buy the other day?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 服を買いました。
+EXAMPLE ENGLISH: i bought clothes
+
+TYPE: daily question
+QUESTION: 先日、何を見ましたか。
+ROMAJI: senjitsu, nani o mimashita ka.
+ENGLISH: what did you see the other day?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 映画を見ました。
+EXAMPLE ENGLISH: i saw a movie
+
+TYPE: daily question
+QUESTION: 先日、何を読みましたか。
+ROMAJI: senjitsu, nani o yomimashita ka.
+ENGLISH: what did you read the other day?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 漫画を読みました。
+EXAMPLE ENGLISH: i read manga
+
+TYPE: daily question
+QUESTION: 先日、何を書きましたか。
+ROMAJI: senjitsu, nani o kakimashita ka.
+ENGLISH: what did you write the other day?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: メモを書きました。
+EXAMPLE ENGLISH: i wrote a note
+
+TYPE: daily question
+QUESTION: 先日、何を作りましたか。
+ROMAJI: senjitsu, nani o tsukurimashita ka.
+ENGLISH: what did you make the other day?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 弁当を作りました。
+EXAMPLE ENGLISH: i made a bento
+
+TYPE: daily question
+QUESTION: 先日、誰に会いましたか。
+ROMAJI: senjitsu, dare ni aimashita ka.
+ENGLISH: who did you meet the other day?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 先生に会いました。
+EXAMPLE ENGLISH: i met my teacher
+
+TYPE: daily question
+QUESTION: 先日、誰と話しましたか。
+ROMAJI: senjitsu, dare to hanashimashita ka.
+ENGLISH: who did you talk to the other day?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家族と話しました。
+EXAMPLE ENGLISH: i talked with my family
+
+TYPE: daily question
+QUESTION: 先日、何を聞きましたか。
+ROMAJI: senjitsu, nani o kikimashita ka.
+ENGLISH: what did you listen to the other day?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 音楽を聞きました。
+EXAMPLE ENGLISH: i listened to music
+
+TYPE: daily question
+QUESTION: 先日、何を使いましたか。
+ROMAJI: senjitsu, nani o tsukaimashita ka.
+ENGLISH: what did you use the other day?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: スマホを使いました。
+EXAMPLE ENGLISH: i used my smartphone
+
+TYPE: daily question
+QUESTION: 先日、何を探しましたか。
+ROMAJI: senjitsu, nani o sagashimashita ka.
+ENGLISH: what did you look for the other day?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 切符を探しました。
+EXAMPLE ENGLISH: i looked for my ticket
+
+TYPE: daily question
+QUESTION: 先日、何を見つけましたか。
+ROMAJI: senjitsu, nani o mitsukemashita ka.
+ENGLISH: what did you find the other day?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 鍵を見つけました。
+EXAMPLE ENGLISH: i found my key
+
+TYPE: daily question
+QUESTION: 先日、何を借りましたか。
+ROMAJI: senjitsu, nani o karimashita ka.
+ENGLISH: what did you borrow the other day?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を借りました。
+EXAMPLE ENGLISH: i borrowed an umbrella
+
+TYPE: daily question
+QUESTION: 先日、何を返しましたか。
+ROMAJI: senjitsu, nani o kaeshimashita ka.
+ENGLISH: what did you return the other day?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 鍵を返しました。
+EXAMPLE ENGLISH: i returned a key
+
+TYPE: daily question
+QUESTION: 先日、何を送りましたか。
+ROMAJI: senjitsu, nani o okurimashita ka.
+ENGLISH: what did you send the other day?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手紙を送りました。
+EXAMPLE ENGLISH: i sent a letter
+
+TYPE: daily question
+QUESTION: 先日、何を撮りましたか。
+ROMAJI: senjitsu, nani o torimashita ka.
+ENGLISH: what did you photograph the other day?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 花を撮りました。
+EXAMPLE ENGLISH: i photographed a flower
+
+TYPE: daily question
+QUESTION: 先日、何を着ましたか。
+ROMAJI: senjitsu, nani o kimashita ka.
+ENGLISH: what did you wear the other day?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 着物を着ました。
+EXAMPLE ENGLISH: i wore my kimono
+
+TYPE: daily question
+QUESTION: 先日、何を選びましたか。
+ROMAJI: senjitsu, nani o erabimashita ka.
+ENGLISH: what did you choose the other day?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 服を選びました。
+EXAMPLE ENGLISH: i chose clothes
+
+TYPE: daily question
+QUESTION: 先日、何に乗りましたか。
+ROMAJI: senjitsu, nani ni norimashita ka.
+ENGLISH: what did you ride the other day?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: バスに乗りました。
+EXAMPLE ENGLISH: i rode the bus
+
+TYPE: daily question
+QUESTION: 先日、どこで降りましたか。
+ROMAJI: senjitsu, doko de orimashita ka.
+ENGLISH: where did you get off the other day?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 東京で降りました。
+EXAMPLE ENGLISH: i got off at Tokyo
+
+TYPE: daily question
+QUESTION: 先日、どこで食べましたか。
+ROMAJI: senjitsu, doko de tabemashita ka.
+ENGLISH: where did you eat the other day?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で食べました。
+EXAMPLE ENGLISH: i ate at the house
+
+TYPE: daily question
+QUESTION: 先日、どこで買いましたか。
+ROMAJI: senjitsu, doko de kaimashita ka.
+ENGLISH: where did you buy it the other day?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: コンビニで買いました。
+EXAMPLE ENGLISH: i bought it at the convenience store
+
+TYPE: daily question
+QUESTION: 先日、どこで休みましたか。
+ROMAJI: senjitsu, doko de yasumimashita ka.
+ENGLISH: where did you rest the other day?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ホテルで休みました。
+EXAMPLE ENGLISH: i rested at the hotel
+
+TYPE: daily question
+QUESTION: 先日、どこで勉強しましたか。
+ROMAJI: senjitsu, doko de benkyōshimashita ka.
+ENGLISH: where did you study the other day?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 家で勉強しました。
+EXAMPLE ENGLISH: i studied at the house
+
+TYPE: daily question
+QUESTION: 先日、どこで歩きましたか。
+ROMAJI: senjitsu, doko de arukimashita ka.
+ENGLISH: where did you walk the other day?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 庭で歩きました。
+EXAMPLE ENGLISH: i walked at the garden
+
+TYPE: daily question
+QUESTION: 先日、どこで働きましたか。
+ROMAJI: senjitsu, doko de hatarakimashita ka.
+ENGLISH: where did you work the other day?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 店で働きました。
+EXAMPLE ENGLISH: i worked at the shop
+
+TYPE: daily question
+QUESTION: 先日、どこに泊まりましたか。
+ROMAJI: senjitsu, doko ni tomarimashita ka.
+ENGLISH: where did you stay the other day?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: ホテルに泊まりました。
+EXAMPLE ENGLISH: i stayed at the hotel
+
+TYPE: daily question
+QUESTION: 先日、何を注文しましたか。
+ROMAJI: senjitsu, nani o chūmonshimashita ka.
+ENGLISH: what did you order the other day?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: ラーメンを注文しました。
+EXAMPLE ENGLISH: i ordered ramen
+
+TYPE: daily question
+QUESTION: 先日、何を予約しましたか。
+ROMAJI: senjitsu, nani o yoyakushimashita ka.
+ENGLISH: what did you book the other day?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: 新幹線を予約しました。
+EXAMPLE ENGLISH: i booked a bullet train
+
+TYPE: daily question
+QUESTION: 先日、何で払いましたか。
+ROMAJI: senjitsu, nani de haraimashita ka.
+ENGLISH: how did you pay the other day?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 現金で払いました。
+EXAMPLE ENGLISH: i paid in cash
+
+TYPE: daily question
+QUESTION: 先日、誰と散歩しましたか。
+ROMAJI: senjitsu, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with the other day?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 家族と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with my family
+
+TYPE: daily question
+QUESTION: 先日、何を練習しましたか。
+ROMAJI: senjitsu, nani o renshūshimashita ka.
+ENGLISH: what did you practice the other day?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: ギターを練習しました。
+EXAMPLE ENGLISH: i practiced a guitar
+
+TYPE: daily question
+QUESTION: 先日、何を覚えましたか。
+ROMAJI: senjitsu, nani o oboemashita ka.
+ENGLISH: what did you memorize the other day?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 漢字を覚えました。
+EXAMPLE ENGLISH: i memorized kanji
+
+TYPE: daily question
+QUESTION: 先日、何を習いましたか。
+ROMAJI: senjitsu, nani o naraimashita ka.
+ENGLISH: what did you learn the other day?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 料理を習いました。
+EXAMPLE ENGLISH: i learned cooking
+
+TYPE: daily question
+QUESTION: 先日、何を洗いましたか。
+ROMAJI: senjitsu, nani o araimashita ka.
+ENGLISH: what did you wash the other day?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: コップを洗いました。
+EXAMPLE ENGLISH: i washed my glass
+
+TYPE: daily question
+QUESTION: 先日、どこを掃除しましたか。
+ROMAJI: senjitsu, doko o sōjishimashita ka.
+ENGLISH: what area did you clean the other day?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 部屋を掃除しました。
+EXAMPLE ENGLISH: i cleaned the room
+
+TYPE: daily question
+QUESTION: 先日、何を忘れましたか。
+ROMAJI: senjitsu, nani o wasuremashita ka.
+ENGLISH: what did you forget the other day?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 財布を忘れました。
+EXAMPLE ENGLISH: i forgot my wallet
+
+TYPE: daily question
+QUESTION: 先日、何をなくしましたか。
+ROMAJI: senjitsu, nani o nakushimashita ka.
+ENGLISH: what did you lose the other day?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 財布をなくしました。
+EXAMPLE ENGLISH: i lost my wallet
+
+TYPE: daily question
+QUESTION: 先日、何を持って行きましたか。
+ROMAJI: senjitsu, nani o motteikimashita ka.
+ENGLISH: what did you take with you the other day?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 傘を持って行きました。
+EXAMPLE ENGLISH: i took my umbrella with me
+
+TYPE: daily question
+QUESTION: 先日、誰に電話しましたか。
+ROMAJI: senjitsu, dare ni denwashimashita ka.
+ENGLISH: who did you call the other day?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 先生に電話しました。
+EXAMPLE ENGLISH: i called my teacher
+
+TYPE: daily question
+QUESTION: 先日、誰に連絡しましたか。
+ROMAJI: senjitsu, dare ni renrakushimashita ka.
+ENGLISH: who did you contact the other day?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 家族に連絡しました。
+EXAMPLE ENGLISH: i contacted my family
+
+TYPE: daily question
+QUESTION: 先日、何が届きましたか。
+ROMAJI: senjitsu, nani ga todokimashita ka.
+ENGLISH: what arrived the other day?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手紙が届きました。
+EXAMPLE ENGLISH: letter arrived
+
+TYPE: daily question
+QUESTION: 先日、どこに着きましたか。
+ROMAJI: senjitsu, doko ni tsukimashita ka.
+ENGLISH: where did you arrive the other day?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 空港に着きました。
+EXAMPLE ENGLISH: i arrived at the airport
+
+TYPE: daily question
+QUESTION: 先日、何を教えましたか。
+ROMAJI: senjitsu, nani o oshiemashita ka.
+ENGLISH: what did you teach the other day?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+EXAMPLE ANSWER: 料理を教えました。
+EXAMPLE ENGLISH: i taught cooking
+
+TYPE: daily question
+QUESTION: 先日、何を勉強しましたか。
+ROMAJI: senjitsu, nani o benkyōshimashita ka.
+ENGLISH: what did you study the other day?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+先日 | senjitsu | the other day
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 日本語を勉強しました。
+EXAMPLE ENGLISH: i studied Japanese language
+
+TYPE: daily question
+QUESTION: 先日、何を持ちましたか。
+ROMAJI: senjitsu, nani o mochimashita ka.
+ENGLISH: what did you hold the other day?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手袋を持ちました。
+EXAMPLE ENGLISH: i held gloves
+
+TYPE: daily question
+QUESTION: 先日、何を開けましたか。
+ROMAJI: senjitsu, nani o akemashita ka.
+ENGLISH: what did you open the other day?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ドアを開けました。
+EXAMPLE ENGLISH: i opened the door
+
+TYPE: daily question
+QUESTION: 先日、何を閉めましたか。
+ROMAJI: senjitsu, nani o shimemashita ka.
+ENGLISH: what did you close the other day?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+先日 | senjitsu | the other day
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 窓を閉めました。
+EXAMPLE ENGLISH: i closed the window
+
+TYPE: daily question
+QUESTION: 今月、何を食べましたか。
+ROMAJI: kongetsu, nani o tabemashita ka.
+ENGLISH: what did you eat this month?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラーメンを食べました。
+EXAMPLE ENGLISH: i ate ramen
+
+TYPE: daily question
+QUESTION: 今月、何を飲みましたか。
+ROMAJI: kongetsu, nani o nomimashita ka.
+ENGLISH: what did you drink this month?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: お茶を飲みました。
+EXAMPLE ENGLISH: i drank tea
+
+TYPE: daily question
+QUESTION: 今月、どこに行きましたか。
+ROMAJI: kongetsu, doko ni ikimashita ka.
+ENGLISH: where did you go this month?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェに行きました。
+EXAMPLE ENGLISH: i went to the cafe
+
+TYPE: daily question
+QUESTION: 今月、何を買いましたか。
+ROMAJI: kongetsu, nani o kaimashita ka.
+ENGLISH: what did you buy this month?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 本を買いました。
+EXAMPLE ENGLISH: i bought a book
+
+TYPE: daily question
+QUESTION: 今月、何を見ましたか。
+ROMAJI: kongetsu, nani o mimashita ka.
+ENGLISH: what did you see this month?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 猫を見ました。
+EXAMPLE ENGLISH: i saw a cat
+
+TYPE: daily question
+QUESTION: 今月、何を読みましたか。
+ROMAJI: kongetsu, nani o yomimashita ka.
+ENGLISH: what did you read this month?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 新聞を読みました。
+EXAMPLE ENGLISH: i read a newspaper
+
+TYPE: daily question
+QUESTION: 今月、何を書きましたか。
+ROMAJI: kongetsu, nani o kakimashita ka.
+ENGLISH: what did you write this month?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 手紙を書きました。
+EXAMPLE ENGLISH: i wrote a letter
+
+TYPE: daily question
+QUESTION: 今月、何を作りましたか。
+ROMAJI: kongetsu, nani o tsukurimashita ka.
+ENGLISH: what did you make this month?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: カレーを作りました。
+EXAMPLE ENGLISH: i made curry
+
+TYPE: daily question
+QUESTION: 今月、誰に会いましたか。
+ROMAJI: kongetsu, dare ni aimashita ka.
+ENGLISH: who did you meet this month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家族に会いました。
+EXAMPLE ENGLISH: i met my family
+
+TYPE: daily question
+QUESTION: 今月、誰と話しましたか。
+ROMAJI: kongetsu, dare to hanashimashita ka.
+ENGLISH: who did you talk to this month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 友達と話しました。
+EXAMPLE ENGLISH: i talked with a friend
+
+TYPE: daily question
+QUESTION: 今月、何を聞きましたか。
+ROMAJI: kongetsu, nani o kikimashita ka.
+ENGLISH: what did you listen to this month?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラジオを聞きました。
+EXAMPLE ENGLISH: i listened to radio
+
+TYPE: daily question
+QUESTION: 今月、何を使いましたか。
+ROMAJI: kongetsu, nani o tsukaimashita ka.
+ENGLISH: what did you use this month?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: カメラを使いました。
+EXAMPLE ENGLISH: i used my camera
+
+TYPE: daily question
+QUESTION: 今月、何を探しましたか。
+ROMAJI: kongetsu, nani o sagashimashita ka.
+ENGLISH: what did you look for this month?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 財布を探しました。
+EXAMPLE ENGLISH: i looked for my wallet
+
+TYPE: daily question
+QUESTION: 今月、何を見つけましたか。
+ROMAJI: kongetsu, nani o mitsukemashita ka.
+ENGLISH: what did you find this month?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 本を見つけました。
+EXAMPLE ENGLISH: i found my book
+
+TYPE: daily question
+QUESTION: 今月、何を借りましたか。
+ROMAJI: kongetsu, nani o karimashita ka.
+ENGLISH: what did you borrow this month?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 自転車を借りました。
+EXAMPLE ENGLISH: i borrowed a bicycle
+
+TYPE: daily question
+QUESTION: 今月、何を返しましたか。
+ROMAJI: kongetsu, nani o kaeshimashita ka.
+ENGLISH: what did you return this month?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を返しました。
+EXAMPLE ENGLISH: i returned a book
+
+TYPE: daily question
+QUESTION: 今月、何を送りましたか。
+ROMAJI: kongetsu, nani o okurimashita ka.
+ENGLISH: what did you send this month?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 写真を送りました。
+EXAMPLE ENGLISH: i sent photograph
+
+TYPE: daily question
+QUESTION: 今月、何を撮りましたか。
+ROMAJI: kongetsu, nani o torimashita ka.
+ENGLISH: what did you photograph this month?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 海を撮りました。
+EXAMPLE ENGLISH: i photographed sea
+
+TYPE: daily question
+QUESTION: 今月、何を着ましたか。
+ROMAJI: kongetsu, nani o kimashita ka.
+ENGLISH: what did you wear this month?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: コートを着ました。
+EXAMPLE ENGLISH: i wore my coat
+
+TYPE: daily question
+QUESTION: 今月、何を選びましたか。
+ROMAJI: kongetsu, nani o erabimashita ka.
+ENGLISH: what did you choose this month?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を選びました。
+EXAMPLE ENGLISH: i chose a book
+
+TYPE: daily question
+QUESTION: 今月、何に乗りましたか。
+ROMAJI: kongetsu, nani ni norimashita ka.
+ENGLISH: what did you ride this month?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: タクシーに乗りました。
+EXAMPLE ENGLISH: i rode the taxi
+
+TYPE: daily question
+QUESTION: 今月、どこで降りましたか。
+ROMAJI: kongetsu, doko de orimashita ka.
+ENGLISH: where did you get off this month?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で降りました。
+EXAMPLE ENGLISH: i got off at the station
+
+TYPE: daily question
+QUESTION: 今月、どこで食べましたか。
+ROMAJI: kongetsu, doko de tabemashita ka.
+ENGLISH: where did you eat this month?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェで食べました。
+EXAMPLE ENGLISH: i ate at the cafe
+
+TYPE: daily question
+QUESTION: 今月、どこで買いましたか。
+ROMAJI: kongetsu, doko de kaimashita ka.
+ENGLISH: where did you buy it this month?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: スーパーで買いました。
+EXAMPLE ENGLISH: i bought it at the supermarket
+
+TYPE: daily question
+QUESTION: 今月、どこで休みましたか。
+ROMAJI: kongetsu, doko de yasumimashita ka.
+ENGLISH: where did you rest this month?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で休みました。
+EXAMPLE ENGLISH: i rested at the house
+
+TYPE: daily question
+QUESTION: 今月、どこで勉強しましたか。
+ROMAJI: kongetsu, doko de benkyōshimashita ka.
+ENGLISH: where did you study this month?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 大学で勉強しました。
+EXAMPLE ENGLISH: i studied at the university
+
+TYPE: daily question
+QUESTION: 今月、どこで歩きましたか。
+ROMAJI: kongetsu, doko de arukimashita ka.
+ENGLISH: where did you walk this month?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で歩きました。
+EXAMPLE ENGLISH: i walked at the station
+
+TYPE: daily question
+QUESTION: 今月、どこで働きましたか。
+ROMAJI: kongetsu, doko de hatarakimashita ka.
+ENGLISH: where did you work this month?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で働きました。
+EXAMPLE ENGLISH: i worked at the house
+
+TYPE: daily question
+QUESTION: 今月、どこに泊まりましたか。
+ROMAJI: kongetsu, doko ni tomarimashita ka.
+ENGLISH: where did you stay this month?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: 旅館に泊まりました。
+EXAMPLE ENGLISH: i stayed at the Japanese inn
+
+TYPE: daily question
+QUESTION: 今月、何を注文しましたか。
+ROMAJI: kongetsu, nani o chūmonshimashita ka.
+ENGLISH: what did you order this month?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+今月 | kongetsu | this month
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: カレーを注文しました。
+EXAMPLE ENGLISH: i ordered curry
+
+TYPE: daily question
+QUESTION: 今月、何を予約しましたか。
+ROMAJI: kongetsu, nani o yoyakushimashita ka.
+ENGLISH: what did you book this month?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: ホテルを予約しました。
+EXAMPLE ENGLISH: i booked a hotel
+
+TYPE: daily question
+QUESTION: 今月、何で払いましたか。
+ROMAJI: kongetsu, nani de haraimashita ka.
+ENGLISH: how did you pay this month?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: カードで払いました。
+EXAMPLE ENGLISH: i paid by card
+
+TYPE: daily question
+QUESTION: 今月、誰と散歩しましたか。
+ROMAJI: kongetsu, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with this month?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 先生と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with my teacher
+
+TYPE: daily question
+QUESTION: 今月、何を練習しましたか。
+ROMAJI: kongetsu, nani o renshūshimashita ka.
+ENGLISH: what did you practice this month?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+今月 | kongetsu | this month
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: 日本語を練習しました。
+EXAMPLE ENGLISH: i practiced Japanese language
+
+TYPE: daily question
+QUESTION: 今月、何を覚えましたか。
+ROMAJI: kongetsu, nani o oboemashita ka.
+ENGLISH: what did you memorize this month?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 言葉を覚えました。
+EXAMPLE ENGLISH: i memorized a word
+
+TYPE: daily question
+QUESTION: 今月、何を習いましたか。
+ROMAJI: kongetsu, nani o naraimashita ka.
+ENGLISH: what did you learn this month?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: ピアノを習いました。
+EXAMPLE ENGLISH: i learned a piano
+
+TYPE: daily question
+QUESTION: 今月、何を洗いましたか。
+ROMAJI: kongetsu, nani o araimashita ka.
+ENGLISH: what did you wash this month?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 皿を洗いました。
+EXAMPLE ENGLISH: i washed my plate
+
+TYPE: daily question
+QUESTION: 今月、どこを掃除しましたか。
+ROMAJI: kongetsu, doko o sōjishimashita ka.
+ENGLISH: what area did you clean this month?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 台所を掃除しました。
+EXAMPLE ENGLISH: i cleaned the kitchen
+
+TYPE: daily question
+QUESTION: 今月、何を忘れましたか。
+ROMAJI: kongetsu, nani o wasuremashita ka.
+ENGLISH: what did you forget this month?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 鍵を忘れました。
+EXAMPLE ENGLISH: i forgot my key
+
+TYPE: daily question
+QUESTION: 今月、何をなくしましたか。
+ROMAJI: kongetsu, nani o nakushimashita ka.
+ENGLISH: what did you lose this month?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 切符をなくしました。
+EXAMPLE ENGLISH: i lost my ticket
+
+TYPE: daily question
+QUESTION: 今月、何を持って行きましたか。
+ROMAJI: kongetsu, nani o motteikimashita ka.
+ENGLISH: what did you take with you this month?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+今月 | kongetsu | this month
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 水を持って行きました。
+EXAMPLE ENGLISH: i took water with me
+
+TYPE: daily question
+QUESTION: 今月、誰に電話しましたか。
+ROMAJI: kongetsu, dare ni denwashimashita ka.
+ENGLISH: who did you call this month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 家族に電話しました。
+EXAMPLE ENGLISH: i called my family
+
+TYPE: daily question
+QUESTION: 今月、誰に連絡しましたか。
+ROMAJI: kongetsu, dare ni renrakushimashita ka.
+ENGLISH: who did you contact this month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 友達に連絡しました。
+EXAMPLE ENGLISH: i contacted my friend
+
+TYPE: daily question
+QUESTION: 今月、何が届きましたか。
+ROMAJI: kongetsu, nani ga todokimashita ka.
+ENGLISH: what arrived this month?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 荷物が届きました。
+EXAMPLE ENGLISH: luggage arrived
+
+TYPE: daily question
+QUESTION: 今月、どこに着きましたか。
+ROMAJI: kongetsu, doko ni tsukimashita ka.
+ENGLISH: where did you arrive this month?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ホテルに着きました。
+EXAMPLE ENGLISH: i arrived at the hotel
+
+TYPE: daily question
+QUESTION: 今月、何を教えましたか。
+ROMAJI: kongetsu, nani o oshiemashita ka.
+ENGLISH: what did you teach this month?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+今月 | kongetsu | this month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 英語を教えました。
+EXAMPLE ENGLISH: i taught English language
+
+TYPE: daily question
+QUESTION: 今月、何を勉強しましたか。
+ROMAJI: kongetsu, nani o benkyōshimashita ka.
+ENGLISH: what did you study this month?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+今月 | kongetsu | this month
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 英語を勉強しました。
+EXAMPLE ENGLISH: i studied English language
+
+TYPE: daily question
+QUESTION: 今月、何を持ちましたか。
+ROMAJI: kongetsu, nani o mochimashita ka.
+ENGLISH: what did you hold this month?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 帽子を持ちました。
+EXAMPLE ENGLISH: i held my hat
+
+TYPE: daily question
+QUESTION: 今月、何を開けましたか。
+ROMAJI: kongetsu, nani o akemashita ka.
+ENGLISH: what did you open this month?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 窓を開けました。
+EXAMPLE ENGLISH: i opened the window
+
+TYPE: daily question
+QUESTION: 今月、何を閉めましたか。
+ROMAJI: kongetsu, nani o shimemashita ka.
+ENGLISH: what did you close this month?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+今月 | kongetsu | this month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ドアを閉めました。
+EXAMPLE ENGLISH: i closed the door
+
+TYPE: daily question
+QUESTION: 先月、何を食べましたか。
+ROMAJI: sengetsu, nani o tabemashita ka.
+ENGLISH: what did you eat last month?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 寿司を食べました。
+EXAMPLE ENGLISH: i ate sushi
+
+TYPE: daily question
+QUESTION: 先月、何を飲みましたか。
+ROMAJI: sengetsu, nani o nomimashita ka.
+ENGLISH: what did you drink last month?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: コーヒーを飲みました。
+EXAMPLE ENGLISH: i drank coffee
+
+TYPE: daily question
+QUESTION: 先月、どこに行きましたか。
+ROMAJI: sengetsu, doko ni ikimashita ka.
+ENGLISH: where did you go last month?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅に行きました。
+EXAMPLE ENGLISH: i went to the station
+
+TYPE: daily question
+QUESTION: 先月、何を買いましたか。
+ROMAJI: sengetsu, nani o kaimashita ka.
+ENGLISH: what did you buy last month?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 傘を買いました。
+EXAMPLE ENGLISH: i bought an umbrella
+
+TYPE: daily question
+QUESTION: 先月、何を見ましたか。
+ROMAJI: sengetsu, nani o mimashita ka.
+ENGLISH: what did you see last month?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 花を見ました。
+EXAMPLE ENGLISH: i saw a flower
+
+TYPE: daily question
+QUESTION: 先月、何を読みましたか。
+ROMAJI: sengetsu, nani o yomimashita ka.
+ENGLISH: what did you read last month?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 本を読みました。
+EXAMPLE ENGLISH: i read a book
+
+TYPE: daily question
+QUESTION: 先月、何を書きましたか。
+ROMAJI: sengetsu, nani o kakimashita ka.
+ENGLISH: what did you write last month?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日記を書きました。
+EXAMPLE ENGLISH: i wrote a diary
+
+TYPE: daily question
+QUESTION: 先月、何を作りましたか。
+ROMAJI: sengetsu, nani o tsukurimashita ka.
+ENGLISH: what did you make last month?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: ケーキを作りました。
+EXAMPLE ENGLISH: i made a cake
+
+TYPE: daily question
+QUESTION: 先月、誰に会いましたか。
+ROMAJI: sengetsu, dare ni aimashita ka.
+ENGLISH: who did you meet last month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 友達に会いました。
+EXAMPLE ENGLISH: i met my friend
+
+TYPE: daily question
+QUESTION: 先月、誰と話しましたか。
+ROMAJI: sengetsu, dare to hanashimashita ka.
+ENGLISH: who did you talk to last month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 先生と話しました。
+EXAMPLE ENGLISH: i talked with my teacher
+
+TYPE: daily question
+QUESTION: 先月、何を聞きましたか。
+ROMAJI: sengetsu, nani o kikimashita ka.
+ENGLISH: what did you listen to last month?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: ニュースを聞きました。
+EXAMPLE ENGLISH: i listened to news
+
+TYPE: daily question
+QUESTION: 先月、何を使いましたか。
+ROMAJI: sengetsu, nani o tsukaimashita ka.
+ENGLISH: what did you use last month?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 辞書を使いました。
+EXAMPLE ENGLISH: i used my dictionary
+
+TYPE: daily question
+QUESTION: 先月、何を探しましたか。
+ROMAJI: sengetsu, nani o sagashimashita ka.
+ENGLISH: what did you look for last month?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 鍵を探しました。
+EXAMPLE ENGLISH: i looked for my key
+
+TYPE: daily question
+QUESTION: 先月、何を見つけましたか。
+ROMAJI: sengetsu, nani o mitsukemashita ka.
+ENGLISH: what did you find last month?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 財布を見つけました。
+EXAMPLE ENGLISH: i found my wallet
+
+TYPE: daily question
+QUESTION: 先月、何を借りましたか。
+ROMAJI: sengetsu, nani o karimashita ka.
+ENGLISH: what did you borrow last month?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を借りました。
+EXAMPLE ENGLISH: i borrowed a book
+
+TYPE: daily question
+QUESTION: 先月、何を返しましたか。
+ROMAJI: sengetsu, nani o kaeshimashita ka.
+ENGLISH: what did you return last month?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を返しました。
+EXAMPLE ENGLISH: i returned an umbrella
+
+TYPE: daily question
+QUESTION: 先月、何を送りましたか。
+ROMAJI: sengetsu, nani o okurimashita ka.
+ENGLISH: what did you send last month?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 荷物を送りました。
+EXAMPLE ENGLISH: i sent luggage
+
+TYPE: daily question
+QUESTION: 先月、何を撮りましたか。
+ROMAJI: sengetsu, nani o torimashita ka.
+ENGLISH: what did you photograph last month?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 猫を撮りました。
+EXAMPLE ENGLISH: i photographed a cat
+
+TYPE: daily question
+QUESTION: 先月、何を着ましたか。
+ROMAJI: sengetsu, nani o kimashita ka.
+ENGLISH: what did you wear last month?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: シャツを着ました。
+EXAMPLE ENGLISH: i wore my shirt
+
+TYPE: daily question
+QUESTION: 先月、何を選びましたか。
+ROMAJI: sengetsu, nani o erabimashita ka.
+ENGLISH: what did you choose last month?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ケーキを選びました。
+EXAMPLE ENGLISH: i chose a cake
+
+TYPE: daily question
+QUESTION: 先月、何に乗りましたか。
+ROMAJI: sengetsu, nani ni norimashita ka.
+ENGLISH: what did you ride last month?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 電車に乗りました。
+EXAMPLE ENGLISH: i rode the train
+
+TYPE: daily question
+QUESTION: 先月、どこで降りましたか。
+ROMAJI: sengetsu, doko de orimashita ka.
+ENGLISH: where did you get off last month?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 空港で降りました。
+EXAMPLE ENGLISH: i got off at the airport
+
+TYPE: daily question
+QUESTION: 先月、どこで食べましたか。
+ROMAJI: sengetsu, doko de tabemashita ka.
+ENGLISH: where did you eat last month?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で食べました。
+EXAMPLE ENGLISH: i ate at the park
+
+TYPE: daily question
+QUESTION: 先月、どこで買いましたか。
+ROMAJI: sengetsu, doko de kaimashita ka.
+ENGLISH: where did you buy it last month?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 市場で買いました。
+EXAMPLE ENGLISH: i bought it at the market
+
+TYPE: daily question
+QUESTION: 先月、どこで休みましたか。
+ROMAJI: sengetsu, doko de yasumimashita ka.
+ENGLISH: where did you rest last month?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で休みました。
+EXAMPLE ENGLISH: i rested at the park
+
+TYPE: daily question
+QUESTION: 先月、どこで勉強しましたか。
+ROMAJI: sengetsu, doko de benkyōshimashita ka.
+ENGLISH: where did you study last month?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 図書館で勉強しました。
+EXAMPLE ENGLISH: i studied at the library
+
+TYPE: daily question
+QUESTION: 先月、どこで歩きましたか。
+ROMAJI: sengetsu, doko de arukimashita ka.
+ENGLISH: where did you walk last month?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園で歩きました。
+EXAMPLE ENGLISH: i walked at the park
+
+TYPE: daily question
+QUESTION: 先月、どこで働きましたか。
+ROMAJI: sengetsu, doko de hatarakimashita ka.
+ENGLISH: where did you work last month?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 大学で働きました。
+EXAMPLE ENGLISH: i worked at the university
+
+TYPE: daily question
+QUESTION: 先月、どこに泊まりましたか。
+ROMAJI: sengetsu, doko ni tomarimashita ka.
+ENGLISH: where did you stay last month?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: 友達の家に泊まりました。
+EXAMPLE ENGLISH: i stayed at a friend’s house
+
+TYPE: daily question
+QUESTION: 先月、何を注文しましたか。
+ROMAJI: sengetsu, nani o chūmonshimashita ka.
+ENGLISH: what did you order last month?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+先月 | sengetsu | last month
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: うどんを注文しました。
+EXAMPLE ENGLISH: i ordered udon
+
+TYPE: daily question
+QUESTION: 先月、何を予約しましたか。
+ROMAJI: sengetsu, nani o yoyakushimashita ka.
+ENGLISH: what did you book last month?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: 飛行機を予約しました。
+EXAMPLE ENGLISH: i booked airplane
+
+TYPE: daily question
+QUESTION: 先月、何で払いましたか。
+ROMAJI: sengetsu, nani de haraimashita ka.
+ENGLISH: how did you pay last month?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: スマホで払いました。
+EXAMPLE ENGLISH: i paid with my phone
+
+TYPE: daily question
+QUESTION: 先月、誰と散歩しましたか。
+ROMAJI: sengetsu, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with last month?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 友達と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with a friend
+
+TYPE: daily question
+QUESTION: 先月、何を練習しましたか。
+ROMAJI: sengetsu, nani o renshūshimashita ka.
+ENGLISH: what did you practice last month?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+先月 | sengetsu | last month
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: ピアノを練習しました。
+EXAMPLE ENGLISH: i practiced a piano
+
+TYPE: daily question
+QUESTION: 先月、何を覚えましたか。
+ROMAJI: sengetsu, nani o oboemashita ka.
+ENGLISH: what did you memorize last month?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 住所を覚えました。
+EXAMPLE ENGLISH: i memorized an address
+
+TYPE: daily question
+QUESTION: 先月、何を習いましたか。
+ROMAJI: sengetsu, nani o naraimashita ka.
+ENGLISH: what did you learn last month?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日本語を習いました。
+EXAMPLE ENGLISH: i learned Japanese language
+
+TYPE: daily question
+QUESTION: 先月、何を洗いましたか。
+ROMAJI: sengetsu, nani o araimashita ka.
+ENGLISH: what did you wash last month?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 服を洗いました。
+EXAMPLE ENGLISH: i washed clothes
+
+TYPE: daily question
+QUESTION: 先月、どこを掃除しましたか。
+ROMAJI: sengetsu, doko o sōjishimashita ka.
+ENGLISH: what area did you clean last month?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 玄関を掃除しました。
+EXAMPLE ENGLISH: i cleaned the entryway
+
+TYPE: daily question
+QUESTION: 先月、何を忘れましたか。
+ROMAJI: sengetsu, nani o wasuremashita ka.
+ENGLISH: what did you forget last month?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を忘れました。
+EXAMPLE ENGLISH: i forgot my umbrella
+
+TYPE: daily question
+QUESTION: 先月、何をなくしましたか。
+ROMAJI: sengetsu, nani o nakushimashita ka.
+ENGLISH: what did you lose last month?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 鍵をなくしました。
+EXAMPLE ENGLISH: i lost my key
+
+TYPE: daily question
+QUESTION: 先月、何を持って行きましたか。
+ROMAJI: sengetsu, nani o motteikimashita ka.
+ENGLISH: what did you take with you last month?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+先月 | sengetsu | last month
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 弁当を持って行きました。
+EXAMPLE ENGLISH: i took my bento with me
+
+TYPE: daily question
+QUESTION: 先月、誰に電話しましたか。
+ROMAJI: sengetsu, dare ni denwashimashita ka.
+ENGLISH: who did you call last month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 友達に電話しました。
+EXAMPLE ENGLISH: i called my friend
+
+TYPE: daily question
+QUESTION: 先月、誰に連絡しましたか。
+ROMAJI: sengetsu, dare ni renrakushimashita ka.
+ENGLISH: who did you contact last month?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 先生に連絡しました。
+EXAMPLE ENGLISH: i contacted my teacher
+
+TYPE: daily question
+QUESTION: 先月、何が届きましたか。
+ROMAJI: sengetsu, nani ga todokimashita ka.
+ENGLISH: what arrived last month?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本が届きました。
+EXAMPLE ENGLISH: book arrived
+
+TYPE: daily question
+QUESTION: 先月、どこに着きましたか。
+ROMAJI: sengetsu, doko ni tsukimashita ka.
+ENGLISH: where did you arrive last month?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅に着きました。
+EXAMPLE ENGLISH: i arrived at the station
+
+TYPE: daily question
+QUESTION: 先月、何を教えましたか。
+ROMAJI: sengetsu, nani o oshiemashita ka.
+ENGLISH: what did you teach last month?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+先月 | sengetsu | last month
+少し | sukoshi | a little
+EXAMPLE ANSWER: 日本語を教えました。
+EXAMPLE ENGLISH: i taught Japanese language
+
+TYPE: daily question
+QUESTION: 先月、何を勉強しましたか。
+ROMAJI: sengetsu, nani o benkyōshimashita ka.
+ENGLISH: what did you study last month?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+先月 | sengetsu | last month
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 漢字を勉強しました。
+EXAMPLE ENGLISH: i studied kanji
+
+TYPE: daily question
+QUESTION: 先月、何を持ちましたか。
+ROMAJI: sengetsu, nani o mochimashita ka.
+ENGLISH: what did you hold last month?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 眼鏡を持ちました。
+EXAMPLE ENGLISH: i held glasses
+
+TYPE: daily question
+QUESTION: 先月、何を開けましたか。
+ROMAJI: sengetsu, nani o akemashita ka.
+ENGLISH: what did you open last month?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 箱を開けました。
+EXAMPLE ENGLISH: i opened the box
+
+TYPE: daily question
+QUESTION: 先月、何を閉めましたか。
+ROMAJI: sengetsu, nani o shimemashita ka.
+ENGLISH: what did you close last month?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+先月 | sengetsu | last month
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カーテンを閉めました。
+EXAMPLE ENGLISH: i closed the curtain
+
+TYPE: daily question
+QUESTION: 先週末、何を食べましたか。
+ROMAJI: senshūmatsu, nani o tabemashita ka.
+ENGLISH: what did you eat last weekend?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: パンを食べました。
+EXAMPLE ENGLISH: i ate bread
+
+TYPE: daily question
+QUESTION: 先週末、何を飲みましたか。
+ROMAJI: senshūmatsu, nani o nomimashita ka.
+ENGLISH: what did you drink last weekend?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 水を飲みました。
+EXAMPLE ENGLISH: i drank water
+
+TYPE: daily question
+QUESTION: 先週末、どこに行きましたか。
+ROMAJI: senshūmatsu, doko ni ikimashita ka.
+ENGLISH: where did you go last weekend?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 公園に行きました。
+EXAMPLE ENGLISH: i went to the park
+
+TYPE: daily question
+QUESTION: 先週末、何を買いましたか。
+ROMAJI: senshūmatsu, nani o kaimashita ka.
+ENGLISH: what did you buy last weekend?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 服を買いました。
+EXAMPLE ENGLISH: i bought clothes
+
+TYPE: daily question
+QUESTION: 先週末、何を見ましたか。
+ROMAJI: senshūmatsu, nani o mimashita ka.
+ENGLISH: what did you see last weekend?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 映画を見ました。
+EXAMPLE ENGLISH: i saw a movie
+
+TYPE: daily question
+QUESTION: 先週末、何を読みましたか。
+ROMAJI: senshūmatsu, nani o yomimashita ka.
+ENGLISH: what did you read last weekend?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 漫画を読みました。
+EXAMPLE ENGLISH: i read manga
+
+TYPE: daily question
+QUESTION: 先週末、何を書きましたか。
+ROMAJI: senshūmatsu, nani o kakimashita ka.
+ENGLISH: what did you write last weekend?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: メモを書きました。
+EXAMPLE ENGLISH: i wrote a note
+
+TYPE: daily question
+QUESTION: 先週末、何を作りましたか。
+ROMAJI: senshūmatsu, nani o tsukurimashita ka.
+ENGLISH: what did you make last weekend?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 弁当を作りました。
+EXAMPLE ENGLISH: i made a bento
+
+TYPE: daily question
+QUESTION: 先週末、誰に会いましたか。
+ROMAJI: senshūmatsu, dare ni aimashita ka.
+ENGLISH: who did you meet last weekend?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 先生に会いました。
+EXAMPLE ENGLISH: i met my teacher
+
+TYPE: daily question
+QUESTION: 先週末、誰と話しましたか。
+ROMAJI: senshūmatsu, dare to hanashimashita ka.
+ENGLISH: who did you talk to last weekend?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家族と話しました。
+EXAMPLE ENGLISH: i talked with my family
+
+TYPE: daily question
+QUESTION: 先週末、何を聞きましたか。
+ROMAJI: senshūmatsu, nani o kikimashita ka.
+ENGLISH: what did you listen to last weekend?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 音楽を聞きました。
+EXAMPLE ENGLISH: i listened to music
+
+TYPE: daily question
+QUESTION: 先週末、何を使いましたか。
+ROMAJI: senshūmatsu, nani o tsukaimashita ka.
+ENGLISH: what did you use last weekend?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: スマホを使いました。
+EXAMPLE ENGLISH: i used my smartphone
+
+TYPE: daily question
+QUESTION: 先週末、何を探しましたか。
+ROMAJI: senshūmatsu, nani o sagashimashita ka.
+ENGLISH: what did you look for last weekend?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 切符を探しました。
+EXAMPLE ENGLISH: i looked for my ticket
+
+TYPE: daily question
+QUESTION: 先週末、何を見つけましたか。
+ROMAJI: senshūmatsu, nani o mitsukemashita ka.
+ENGLISH: what did you find last weekend?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 鍵を見つけました。
+EXAMPLE ENGLISH: i found my key
+
+TYPE: daily question
+QUESTION: 先週末、何を借りましたか。
+ROMAJI: senshūmatsu, nani o karimashita ka.
+ENGLISH: what did you borrow last weekend?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 傘を借りました。
+EXAMPLE ENGLISH: i borrowed an umbrella
+
+TYPE: daily question
+QUESTION: 先週末、何を返しましたか。
+ROMAJI: senshūmatsu, nani o kaeshimashita ka.
+ENGLISH: what did you return last weekend?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 鍵を返しました。
+EXAMPLE ENGLISH: i returned a key
+
+TYPE: daily question
+QUESTION: 先週末、何を送りましたか。
+ROMAJI: senshūmatsu, nani o okurimashita ka.
+ENGLISH: what did you send last weekend?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手紙を送りました。
+EXAMPLE ENGLISH: i sent a letter
+
+TYPE: daily question
+QUESTION: 先週末、何を撮りましたか。
+ROMAJI: senshūmatsu, nani o torimashita ka.
+ENGLISH: what did you photograph last weekend?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 花を撮りました。
+EXAMPLE ENGLISH: i photographed a flower
+
+TYPE: daily question
+QUESTION: 先週末、何を着ましたか。
+ROMAJI: senshūmatsu, nani o kimashita ka.
+ENGLISH: what did you wear last weekend?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 着物を着ました。
+EXAMPLE ENGLISH: i wore my kimono
+
+TYPE: daily question
+QUESTION: 先週末、何を選びましたか。
+ROMAJI: senshūmatsu, nani o erabimashita ka.
+ENGLISH: what did you choose last weekend?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 服を選びました。
+EXAMPLE ENGLISH: i chose clothes
+
+TYPE: daily question
+QUESTION: 先週末、何に乗りましたか。
+ROMAJI: senshūmatsu, nani ni norimashita ka.
+ENGLISH: what did you ride last weekend?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: バスに乗りました。
+EXAMPLE ENGLISH: i rode the bus
+
+TYPE: daily question
+QUESTION: 先週末、どこで降りましたか。
+ROMAJI: senshūmatsu, doko de orimashita ka.
+ENGLISH: where did you get off last weekend?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 東京で降りました。
+EXAMPLE ENGLISH: i got off at Tokyo
+
+TYPE: daily question
+QUESTION: 先週末、どこで食べましたか。
+ROMAJI: senshūmatsu, doko de tabemashita ka.
+ENGLISH: where did you eat last weekend?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で食べました。
+EXAMPLE ENGLISH: i ate at the house
+
+TYPE: daily question
+QUESTION: 先週末、どこで買いましたか。
+ROMAJI: senshūmatsu, doko de kaimashita ka.
+ENGLISH: where did you buy it last weekend?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: コンビニで買いました。
+EXAMPLE ENGLISH: i bought it at the convenience store
+
+TYPE: daily question
+QUESTION: 先週末、どこで休みましたか。
+ROMAJI: senshūmatsu, doko de yasumimashita ka.
+ENGLISH: where did you rest last weekend?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ホテルで休みました。
+EXAMPLE ENGLISH: i rested at the hotel
+
+TYPE: daily question
+QUESTION: 先週末、どこで勉強しましたか。
+ROMAJI: senshūmatsu, doko de benkyōshimashita ka.
+ENGLISH: where did you study last weekend?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 家で勉強しました。
+EXAMPLE ENGLISH: i studied at the house
+
+TYPE: daily question
+QUESTION: 先週末、どこで歩きましたか。
+ROMAJI: senshūmatsu, doko de arukimashita ka.
+ENGLISH: where did you walk last weekend?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 庭で歩きました。
+EXAMPLE ENGLISH: i walked at the garden
+
+TYPE: daily question
+QUESTION: 先週末、どこで働きましたか。
+ROMAJI: senshūmatsu, doko de hatarakimashita ka.
+ENGLISH: where did you work last weekend?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 店で働きました。
+EXAMPLE ENGLISH: i worked at the shop
+
+TYPE: daily question
+QUESTION: 先週末、どこに泊まりましたか。
+ROMAJI: senshūmatsu, doko ni tomarimashita ka.
+ENGLISH: where did you stay last weekend?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: ホテルに泊まりました。
+EXAMPLE ENGLISH: i stayed at the hotel
+
+TYPE: daily question
+QUESTION: 先週末、何を注文しましたか。
+ROMAJI: senshūmatsu, nani o chūmonshimashita ka.
+ENGLISH: what did you order last weekend?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: ラーメンを注文しました。
+EXAMPLE ENGLISH: i ordered ramen
+
+TYPE: daily question
+QUESTION: 先週末、何を予約しましたか。
+ROMAJI: senshūmatsu, nani o yoyakushimashita ka.
+ENGLISH: what did you book last weekend?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: 新幹線を予約しました。
+EXAMPLE ENGLISH: i booked a bullet train
+
+TYPE: daily question
+QUESTION: 先週末、何で払いましたか。
+ROMAJI: senshūmatsu, nani de haraimashita ka.
+ENGLISH: how did you pay last weekend?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 現金で払いました。
+EXAMPLE ENGLISH: i paid in cash
+
+TYPE: daily question
+QUESTION: 先週末、誰と散歩しましたか。
+ROMAJI: senshūmatsu, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with last weekend?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 家族と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with my family
+
+TYPE: daily question
+QUESTION: 先週末、何を練習しましたか。
+ROMAJI: senshūmatsu, nani o renshūshimashita ka.
+ENGLISH: what did you practice last weekend?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: ギターを練習しました。
+EXAMPLE ENGLISH: i practiced a guitar
+
+TYPE: daily question
+QUESTION: 先週末、何を覚えましたか。
+ROMAJI: senshūmatsu, nani o oboemashita ka.
+ENGLISH: what did you memorize last weekend?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 漢字を覚えました。
+EXAMPLE ENGLISH: i memorized kanji
+
+TYPE: daily question
+QUESTION: 先週末、何を習いましたか。
+ROMAJI: senshūmatsu, nani o naraimashita ka.
+ENGLISH: what did you learn last weekend?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 料理を習いました。
+EXAMPLE ENGLISH: i learned cooking
+
+TYPE: daily question
+QUESTION: 先週末、何を洗いましたか。
+ROMAJI: senshūmatsu, nani o araimashita ka.
+ENGLISH: what did you wash last weekend?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: コップを洗いました。
+EXAMPLE ENGLISH: i washed my glass
+
+TYPE: daily question
+QUESTION: 先週末、どこを掃除しましたか。
+ROMAJI: senshūmatsu, doko o sōjishimashita ka.
+ENGLISH: what area did you clean last weekend?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 部屋を掃除しました。
+EXAMPLE ENGLISH: i cleaned the room
+
+TYPE: daily question
+QUESTION: 先週末、何を忘れましたか。
+ROMAJI: senshūmatsu, nani o wasuremashita ka.
+ENGLISH: what did you forget last weekend?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 財布を忘れました。
+EXAMPLE ENGLISH: i forgot my wallet
+
+TYPE: daily question
+QUESTION: 先週末、何をなくしましたか。
+ROMAJI: senshūmatsu, nani o nakushimashita ka.
+ENGLISH: what did you lose last weekend?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 財布をなくしました。
+EXAMPLE ENGLISH: i lost my wallet
+
+TYPE: daily question
+QUESTION: 先週末、誰に電話しましたか。
+ROMAJI: senshūmatsu, dare ni denwashimashita ka.
+ENGLISH: who did you call last weekend?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 先生に電話しました。
+EXAMPLE ENGLISH: i called my teacher
+
+TYPE: daily question
+QUESTION: 先週末、誰に連絡しましたか。
+ROMAJI: senshūmatsu, dare ni renrakushimashita ka.
+ENGLISH: who did you contact last weekend?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 家族に連絡しました。
+EXAMPLE ENGLISH: i contacted my family
+
+TYPE: daily question
+QUESTION: 先週末、何が届きましたか。
+ROMAJI: senshūmatsu, nani ga todokimashita ka.
+ENGLISH: what arrived last weekend?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手紙が届きました。
+EXAMPLE ENGLISH: letter arrived
+
+TYPE: daily question
+QUESTION: 先週末、どこに着きましたか。
+ROMAJI: senshūmatsu, doko ni tsukimashita ka.
+ENGLISH: where did you arrive last weekend?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 空港に着きました。
+EXAMPLE ENGLISH: i arrived at the airport
+
+TYPE: daily question
+QUESTION: 先週末、何を教えましたか。
+ROMAJI: senshūmatsu, nani o oshiemashita ka.
+ENGLISH: what did you teach last weekend?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+EXAMPLE ANSWER: 料理を教えました。
+EXAMPLE ENGLISH: i taught cooking
+
+TYPE: daily question
+QUESTION: 先週末、何を勉強しましたか。
+ROMAJI: senshūmatsu, nani o benkyōshimashita ka.
+ENGLISH: what did you study last weekend?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+先週末 | senshūmatsu | last weekend
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 日本語を勉強しました。
+EXAMPLE ENGLISH: i studied Japanese language
+
+TYPE: daily question
+QUESTION: 先週末、何を持ちましたか。
+ROMAJI: senshūmatsu, nani o mochimashita ka.
+ENGLISH: what did you hold last weekend?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 手袋を持ちました。
+EXAMPLE ENGLISH: i held gloves
+
+TYPE: daily question
+QUESTION: 先週末、何を開けましたか。
+ROMAJI: senshūmatsu, nani o akemashita ka.
+ENGLISH: what did you open last weekend?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ドアを開けました。
+EXAMPLE ENGLISH: i opened the door
+
+TYPE: daily question
+QUESTION: 先週末、何を閉めましたか。
+ROMAJI: senshūmatsu, nani o shimemashita ka.
+ENGLISH: what did you close last weekend?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+先週末 | senshūmatsu | last weekend
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 窓を閉めました。
+EXAMPLE ENGLISH: i closed the window
+
+TYPE: daily question
+QUESTION: 今朝、何を食べましたか。
+ROMAJI: kesa, nani o tabemashita ka.
+ENGLISH: what did you eat this morning?
+HINTS:
+ラーメン | rāmen | ramen
+寿司 | sushi | sushi
+パン | pan | bread
+を | o | marks what the action affects
+食べました | tabemashita | ate
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラーメンを食べました。
+EXAMPLE ENGLISH: i ate ramen
+
+TYPE: daily question
+QUESTION: 今朝、何を飲みましたか。
+ROMAJI: kesa, nani o nomimashita ka.
+ENGLISH: what did you drink this morning?
+HINTS:
+水 | mizu | water
+お茶 | ocha | tea
+コーヒー | kōhī | coffee
+を | o | marks what the action affects
+飲みました | nomimashita | drank
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: お茶を飲みました。
+EXAMPLE ENGLISH: i drank tea
+
+TYPE: daily question
+QUESTION: 今朝、どこに行きましたか。
+ROMAJI: kesa, doko ni ikimashita ka.
+ENGLISH: where did you go this morning?
+HINTS:
+駅 | eki | station
+公園 | kōen | park
+カフェ | kafe | cafe
+に | ni | marks the destination or time
+行きました | ikimashita | went
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェに行きました。
+EXAMPLE ENGLISH: i went to the cafe
+
+TYPE: daily question
+QUESTION: 今朝、何を買いましたか。
+ROMAJI: kesa, nani o kaimashita ka.
+ENGLISH: what did you buy this morning?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+服 | fuku | clothes
+を | o | marks what the action affects
+買いました | kaimashita | bought
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 本を買いました。
+EXAMPLE ENGLISH: i bought a book
+
+TYPE: daily question
+QUESTION: 今朝、何を見ましたか。
+ROMAJI: kesa, nani o mimashita ka.
+ENGLISH: what did you see this morning?
+HINTS:
+映画 | eiga | movie
+猫 | neko | cat
+花 | hana | flower
+を | o | marks what the action affects
+見ました | mimashita | saw
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 猫を見ました。
+EXAMPLE ENGLISH: i saw a cat
+
+TYPE: daily question
+QUESTION: 今朝、何を読みましたか。
+ROMAJI: kesa, nani o yomimashita ka.
+ENGLISH: what did you read this morning?
+HINTS:
+本 | hon | book
+漫画 | manga | manga
+新聞 | shinbun | newspaper
+を | o | marks what the action affects
+読みました | yomimashita | read
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 新聞を読みました。
+EXAMPLE ENGLISH: i read a newspaper
+
+TYPE: daily question
+QUESTION: 今朝、何を書きましたか。
+ROMAJI: kesa, nani o kakimashita ka.
+ENGLISH: what did you write this morning?
+HINTS:
+手紙 | tegami | letter
+日記 | nikki | diary
+メモ | memo | note
+を | o | marks what the action affects
+書きました | kakimashita | wrote
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 手紙を書きました。
+EXAMPLE ENGLISH: i wrote a letter
+
+TYPE: daily question
+QUESTION: 今朝、何を作りましたか。
+ROMAJI: kesa, nani o tsukurimashita ka.
+ENGLISH: what did you make this morning?
+HINTS:
+弁当 | bentō | bento
+カレー | karē | curry
+ケーキ | kēki | cake
+を | o | marks what the action affects
+作りました | tsukurimashita | made
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: カレーを作りました。
+EXAMPLE ENGLISH: i made curry
+
+TYPE: daily question
+QUESTION: 今朝、誰に会いましたか。
+ROMAJI: kesa, dare ni aimashita ka.
+ENGLISH: who did you meet this morning?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+会いました | aimashita | met
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家族に会いました。
+EXAMPLE ENGLISH: i met my family
+
+TYPE: daily question
+QUESTION: 今朝、誰と話しましたか。
+ROMAJI: kesa, dare to hanashimashita ka.
+ENGLISH: who did you talk to this morning?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+と | to | with
+話しました | hanashimashita | spoke
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 友達と話しました。
+EXAMPLE ENGLISH: i talked with a friend
+
+TYPE: daily question
+QUESTION: 今朝、何を聞きましたか。
+ROMAJI: kesa, nani o kikimashita ka.
+ENGLISH: what did you listen to this morning?
+HINTS:
+音楽 | ongaku | music
+ラジオ | rajio | radio
+ニュース | nyūsu | news
+を | o | marks what the action affects
+聞きました | kikimashita | heard
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: ラジオを聞きました。
+EXAMPLE ENGLISH: i listened to radio
+
+TYPE: daily question
+QUESTION: 今朝、何を使いましたか。
+ROMAJI: kesa, nani o tsukaimashita ka.
+ENGLISH: what did you use this morning?
+HINTS:
+辞書 | jisho | dictionary
+スマホ | sumaho | smartphone
+カメラ | kamera | camera
+を | o | marks what the action affects
+使いました | tsukaimashita | used
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: カメラを使いました。
+EXAMPLE ENGLISH: i used my camera
+
+TYPE: daily question
+QUESTION: 今朝、何を探しましたか。
+ROMAJI: kesa, nani o sagashimashita ka.
+ENGLISH: what did you look for this morning?
+HINTS:
+財布 | saifu | wallet
+鍵 | kagi | key
+切符 | kippu | ticket
+を | o | marks what the action affects
+探しました | sagashimashita | looked for
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 財布を探しました。
+EXAMPLE ENGLISH: i looked for my wallet
+
+TYPE: daily question
+QUESTION: 今朝、何を見つけましたか。
+ROMAJI: kesa, nani o mitsukemashita ka.
+ENGLISH: what did you find this morning?
+HINTS:
+鍵 | kagi | key
+本 | hon | book
+財布 | saifu | wallet
+を | o | marks what the action affects
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+見つけました | mitsukemashita | found
+EXAMPLE ANSWER: 本を見つけました。
+EXAMPLE ENGLISH: i found my book
+
+TYPE: daily question
+QUESTION: 今朝、何を借りましたか。
+ROMAJI: kesa, nani o karimashita ka.
+ENGLISH: what did you borrow this morning?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+自転車 | jitensha | bicycle
+を | o | marks what the action affects
+借りました | karimashita | borrowed
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 自転車を借りました。
+EXAMPLE ENGLISH: i borrowed a bicycle
+
+TYPE: daily question
+QUESTION: 今朝、何を返しましたか。
+ROMAJI: kesa, nani o kaeshimashita ka.
+ENGLISH: what did you return this morning?
+HINTS:
+本 | hon | book
+傘 | kasa | umbrella
+鍵 | kagi | key
+を | o | marks what the action affects
+返しました | kaeshimashita | returned
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を返しました。
+EXAMPLE ENGLISH: i returned a book
+
+TYPE: daily question
+QUESTION: 今朝、何を送りましたか。
+ROMAJI: kesa, nani o okurimashita ka.
+ENGLISH: what did you send this morning?
+HINTS:
+手紙 | tegami | letter
+写真 | shashin | photograph
+荷物 | nimotsu | luggage
+を | o | marks what the action affects
+送りました | okurimashita | sent
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 写真を送りました。
+EXAMPLE ENGLISH: i sent photograph
+
+TYPE: daily question
+QUESTION: 今朝、何を撮りましたか。
+ROMAJI: kesa, nani o torimashita ka.
+ENGLISH: what did you photograph this morning?
+HINTS:
+猫 | neko | cat
+花 | hana | flower
+海 | umi | sea
+を | o | marks what the action affects
+撮りました | torimashita | took a photo
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 海を撮りました。
+EXAMPLE ENGLISH: i photographed sea
+
+TYPE: daily question
+QUESTION: 今朝、何を着ましたか。
+ROMAJI: kesa, nani o kimashita ka.
+ENGLISH: what did you wear this morning?
+HINTS:
+コート | kōto | coat
+シャツ | shatsu | shirt
+着物 | kimono | kimono
+を | o | marks what the action affects
+着ました | kimashita | wore
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: コートを着ました。
+EXAMPLE ENGLISH: i wore my coat
+
+TYPE: daily question
+QUESTION: 今朝、何を選びましたか。
+ROMAJI: kesa, nani o erabimashita ka.
+ENGLISH: what did you choose this morning?
+HINTS:
+服 | fuku | clothes
+本 | hon | book
+ケーキ | kēki | cake
+を | o | marks what the action affects
+選びました | erabimashita | chose
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 本を選びました。
+EXAMPLE ENGLISH: i chose a book
+
+TYPE: daily question
+QUESTION: 今朝、何に乗りましたか。
+ROMAJI: kesa, nani ni norimashita ka.
+ENGLISH: what did you ride this morning?
+HINTS:
+電車 | densha | train
+バス | basu | bus
+タクシー | takushī | taxi
+に | ni | marks the destination or time
+乗りました | norimashita | rode
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: タクシーに乗りました。
+EXAMPLE ENGLISH: i rode the taxi
+
+TYPE: daily question
+QUESTION: 今朝、どこで降りましたか。
+ROMAJI: kesa, doko de orimashita ka.
+ENGLISH: where did you get off this morning?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+東京 | tōkyō | Tokyo
+で | de | marks where or how
+降りました | orimashita | got off
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で降りました。
+EXAMPLE ENGLISH: i got off at the station
+
+TYPE: daily question
+QUESTION: 今朝、どこで食べましたか。
+ROMAJI: kesa, doko de tabemashita ka.
+ENGLISH: where did you eat this morning?
+HINTS:
+家 | ie | house
+カフェ | kafe | cafe
+公園 | kōen | park
+で | de | marks where or how
+食べました | tabemashita | ate
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: カフェで食べました。
+EXAMPLE ENGLISH: i ate at the cafe
+
+TYPE: daily question
+QUESTION: 今朝、どこで買いましたか。
+ROMAJI: kesa, doko de kaimashita ka.
+ENGLISH: where did you buy it this morning?
+HINTS:
+市場 | ichiba | market
+コンビニ | konbini | convenience store
+スーパー | sūpā | supermarket
+で | de | marks where or how
+買いました | kaimashita | bought
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: スーパーで買いました。
+EXAMPLE ENGLISH: i bought it at the supermarket
+
+TYPE: daily question
+QUESTION: 今朝、どこで休みましたか。
+ROMAJI: kesa, doko de yasumimashita ka.
+ENGLISH: where did you rest this morning?
+HINTS:
+家 | ie | house
+公園 | kōen | park
+ホテル | hoteru | hotel
+で | de | marks where or how
+休みました | yasumimashita | rested
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で休みました。
+EXAMPLE ENGLISH: i rested at the house
+
+TYPE: daily question
+QUESTION: 今朝、どこで勉強しましたか。
+ROMAJI: kesa, doko de benkyōshimashita ka.
+ENGLISH: where did you study this morning?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+図書館 | toshokan | library
+で | de | marks where or how
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 大学で勉強しました。
+EXAMPLE ENGLISH: i studied at the university
+
+TYPE: daily question
+QUESTION: 今朝、どこで歩きましたか。
+ROMAJI: kesa, doko de arukimashita ka.
+ENGLISH: where did you walk this morning?
+HINTS:
+公園 | kōen | park
+庭 | niwa | garden
+駅 | eki | station
+で | de | marks where or how
+歩きました | arukimashita | walked
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 駅で歩きました。
+EXAMPLE ENGLISH: i walked at the station
+
+TYPE: daily question
+QUESTION: 今朝、どこで働きましたか。
+ROMAJI: kesa, doko de hatarakimashita ka.
+ENGLISH: where did you work this morning?
+HINTS:
+家 | ie | house
+大学 | daigaku | university
+店 | mise | shop
+で | de | marks where or how
+働きました | hatarakimashita | worked
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 家で働きました。
+EXAMPLE ENGLISH: i worked at the house
+
+TYPE: daily question
+QUESTION: 今朝、どこに泊まりましたか。
+ROMAJI: kesa, doko ni tomarimashita ka.
+ENGLISH: where did you stay this morning?
+HINTS:
+ホテル | hoteru | hotel
+旅館 | ryokan | Japanese inn
+友達の家 | tomodachinoie | friend's house
+に | ni | marks the destination or time
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+泊まりました | tomarimashita | stayed overnight
+EXAMPLE ANSWER: 旅館に泊まりました。
+EXAMPLE ENGLISH: i stayed at the Japanese inn
+
+TYPE: daily question
+QUESTION: 今朝、何を注文しましたか。
+ROMAJI: kesa, nani o chūmonshimashita ka.
+ENGLISH: what did you order this morning?
+HINTS:
+うどん | udon | udon
+ラーメン | rāmen | ramen
+カレー | karē | curry
+を | o | marks what the action affects
+今朝 | kesa | this morning
+少し | sukoshi | a little
+注文しました | chūmonshimashita | ordered
+EXAMPLE ANSWER: カレーを注文しました。
+EXAMPLE ENGLISH: i ordered curry
+
+TYPE: daily question
+QUESTION: 今朝、何を予約しましたか。
+ROMAJI: kesa, nani o yoyakushimashita ka.
+ENGLISH: what did you book this morning?
+HINTS:
+ホテル | hoteru | hotel
+飛行機 | hikōki | airplane
+新幹線 | shinkansen | bullet train
+を | o | marks what the action affects
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+予約しました | yoyakushimashita | booked
+EXAMPLE ANSWER: ホテルを予約しました。
+EXAMPLE ENGLISH: i booked a hotel
+
+TYPE: daily question
+QUESTION: 今朝、何で払いましたか。
+ROMAJI: kesa, nani de haraimashita ka.
+ENGLISH: how did you pay this morning?
+HINTS:
+現金 | genkin | cash
+カード | kādo | card
+スマホ | sumaho | smartphone
+で | de | marks where or how
+払いました | haraimashita | paid
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: カードで払いました。
+EXAMPLE ENGLISH: i paid by card
+
+TYPE: daily question
+QUESTION: 今朝、誰と散歩しましたか。
+ROMAJI: kesa, dare to sanposhimashita ka.
+ENGLISH: who did you take a walk with this morning?
+HINTS:
+友達 | tomodachi | friend
+家族 | kazoku | family
+先生 | sensei | teacher
+と | to | with
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+散歩しました | sanposhimashita | walked
+EXAMPLE ANSWER: 先生と散歩しました。
+EXAMPLE ENGLISH: i went for a walk with my teacher
+
+TYPE: daily question
+QUESTION: 今朝、何を練習しましたか。
+ROMAJI: kesa, nani o renshūshimashita ka.
+ENGLISH: what did you practice this morning?
+HINTS:
+日本語 | nihongo | Japanese language
+ピアノ | piano | piano
+ギター | gitā | guitar
+を | o | marks what the action affects
+今朝 | kesa | this morning
+少し | sukoshi | a little
+練習しました | renshūshimashita | practiced
+EXAMPLE ANSWER: 日本語を練習しました。
+EXAMPLE ENGLISH: i practiced Japanese language
+
+TYPE: daily question
+QUESTION: 今朝、何を覚えましたか。
+ROMAJI: kesa, nani o oboemashita ka.
+ENGLISH: what did you memorize this morning?
+HINTS:
+漢字 | kanji | kanji
+言葉 | kotoba | word
+住所 | jūsho | address
+を | o | marks what the action affects
+覚えました | oboemashita | memorized
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 言葉を覚えました。
+EXAMPLE ENGLISH: i memorized a word
+
+TYPE: daily question
+QUESTION: 今朝、何を習いましたか。
+ROMAJI: kesa, nani o naraimashita ka.
+ENGLISH: what did you learn this morning?
+HINTS:
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+ピアノ | piano | piano
+を | o | marks what the action affects
+習いました | naraimashita | learned
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: ピアノを習いました。
+EXAMPLE ENGLISH: i learned a piano
+
+TYPE: daily question
+QUESTION: 今朝、何を洗いましたか。
+ROMAJI: kesa, nani o araimashita ka.
+ENGLISH: what did you wash this morning?
+HINTS:
+皿 | sara | plate
+服 | fuku | clothes
+コップ | koppu | glass
+を | o | marks what the action affects
+洗いました | araimashita | washed
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 皿を洗いました。
+EXAMPLE ENGLISH: i washed my plate
+
+TYPE: daily question
+QUESTION: 今朝、どこを掃除しましたか。
+ROMAJI: kesa, doko o sōjishimashita ka.
+ENGLISH: what area did you clean this morning?
+HINTS:
+部屋 | heya | room
+台所 | daidokoro | kitchen
+玄関 | genkan | entryway
+を | o | marks what the action affects
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+掃除しました | sōjishimashita | cleaned
+EXAMPLE ANSWER: 台所を掃除しました。
+EXAMPLE ENGLISH: i cleaned the kitchen
+
+TYPE: daily question
+QUESTION: 今朝、何を忘れましたか。
+ROMAJI: kesa, nani o wasuremashita ka.
+ENGLISH: what did you forget this morning?
+HINTS:
+傘 | kasa | umbrella
+財布 | saifu | wallet
+鍵 | kagi | key
+を | o | marks what the action affects
+忘れました | wasuremashita | forgot
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 鍵を忘れました。
+EXAMPLE ENGLISH: i forgot my key
+
+TYPE: daily question
+QUESTION: 今朝、何をなくしましたか。
+ROMAJI: kesa, nani o nakushimashita ka.
+ENGLISH: what did you lose this morning?
+HINTS:
+切符 | kippu | ticket
+鍵 | kagi | key
+財布 | saifu | wallet
+を | o | marks what the action affects
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+なくしました | nakushimashita | lost
+EXAMPLE ANSWER: 切符をなくしました。
+EXAMPLE ENGLISH: i lost my ticket
+
+TYPE: daily question
+QUESTION: 今朝、何を持って行きましたか。
+ROMAJI: kesa, nani o motteikimashita ka.
+ENGLISH: what did you take with you this morning?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+今朝 | kesa | this morning
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 水を持って行きました。
+EXAMPLE ENGLISH: i took water with me
+
+TYPE: daily question
+QUESTION: 今朝、誰に電話しましたか。
+ROMAJI: kesa, dare ni denwashimashita ka.
+ENGLISH: who did you call this morning?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+電話しました | denwashimashita | called
+EXAMPLE ANSWER: 家族に電話しました。
+EXAMPLE ENGLISH: i called my family
+
+TYPE: daily question
+QUESTION: 今朝、誰に連絡しましたか。
+ROMAJI: kesa, dare ni renrakushimashita ka.
+ENGLISH: who did you contact this morning?
+HINTS:
+友達 | tomodachi | friend
+先生 | sensei | teacher
+家族 | kazoku | family
+に | ni | marks the destination or time
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+連絡しました | renrakushimashita | contacted
+EXAMPLE ANSWER: 友達に連絡しました。
+EXAMPLE ENGLISH: i contacted my friend
+
+TYPE: daily question
+QUESTION: 今朝、何が届きましたか。
+ROMAJI: kesa, nani ga todokimashita ka.
+ENGLISH: what arrived this morning?
+HINTS:
+手紙 | tegami | letter
+荷物 | nimotsu | luggage
+本 | hon | book
+が | ga | marks what is described
+届きました | todokimashita | arrived
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 荷物が届きました。
+EXAMPLE ENGLISH: luggage arrived
+
+TYPE: daily question
+QUESTION: 今朝、どこに着きましたか。
+ROMAJI: kesa, doko ni tsukimashita ka.
+ENGLISH: where did you arrive this morning?
+HINTS:
+駅 | eki | station
+空港 | kūkō | airport
+ホテル | hoteru | hotel
+に | ni | marks the destination or time
+着きました | tsukimashita | arrived
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ホテルに着きました。
+EXAMPLE ENGLISH: i arrived at the hotel
+
+TYPE: daily question
+QUESTION: 今朝、何を教えましたか。
+ROMAJI: kesa, nani o oshiemashita ka.
+ENGLISH: what did you teach this morning?
+HINTS:
+英語 | eigo | English language
+日本語 | nihongo | Japanese language
+料理 | ryōri | cooking
+を | o | marks what the action affects
+教えました | oshiemashita | taught
+今朝 | kesa | this morning
+少し | sukoshi | a little
+EXAMPLE ANSWER: 英語を教えました。
+EXAMPLE ENGLISH: i taught English language
+
+TYPE: daily question
+QUESTION: 今朝、何を勉強しましたか。
+ROMAJI: kesa, nani o benkyōshimashita ka.
+ENGLISH: what did you study this morning?
+HINTS:
+日本語 | nihongo | Japanese language
+英語 | eigo | English language
+漢字 | kanji | kanji
+を | o | marks what the action affects
+今朝 | kesa | this morning
+少し | sukoshi | a little
+勉強しました | benkyōshimashita | studied
+EXAMPLE ANSWER: 英語を勉強しました。
+EXAMPLE ENGLISH: i studied English language
+
+TYPE: daily question
+QUESTION: 今朝、何を持ちましたか。
+ROMAJI: kesa, nani o mochimashita ka.
+ENGLISH: what did you hold this morning?
+HINTS:
+眼鏡 | megane | glasses
+手袋 | tebukuro | gloves
+帽子 | bōshi | hat
+を | o | marks what the action affects
+持ちました | mochimashita | held
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 帽子を持ちました。
+EXAMPLE ENGLISH: i held my hat
+
+TYPE: daily question
+QUESTION: 今朝、何を開けましたか。
+ROMAJI: kesa, nani o akemashita ka.
+ENGLISH: what did you open this morning?
+HINTS:
+窓 | mado | window
+箱 | hako | box
+ドア | doa | door
+を | o | marks what the action affects
+開けました | akemashita | opened
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: 窓を開けました。
+EXAMPLE ENGLISH: i opened the window
+
+TYPE: daily question
+QUESTION: 今朝、何を閉めましたか。
+ROMAJI: kesa, nani o shimemashita ka.
+ENGLISH: what did you close this morning?
+HINTS:
+窓 | mado | window
+ドア | doa | door
+カーテン | kāten | curtain
+を | o | marks what the action affects
+閉めました | shimemashita | closed
+今朝 | kesa | this morning
+午前中 | gozenchū | in the morning
+EXAMPLE ANSWER: ドアを閉めました。
+EXAMPLE ENGLISH: i closed the door
+
+TYPE: daily question
+QUESTION: 昨夜、何を持って行きましたか。
+ROMAJI: sakuya, nani o motteikimashita ka.
+ENGLISH: what did you take with you last night?
+HINTS:
+傘 | kasa | umbrella
+水 | mizu | water
+弁当 | bentō | bento
+を | o | marks what the action affects
+昨夜 | sakuya | last night
+少し | sukoshi | a little
+持って行きました | motteikimashita | took along
+EXAMPLE ANSWER: 弁当を持って行きました。
+EXAMPLE ENGLISH: i took my bento with me

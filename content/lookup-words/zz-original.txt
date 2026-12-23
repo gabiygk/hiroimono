@@ -1,0 +1,6 @@
+TYPE: lookup words
+
+楽しかった | たのしかった | tanoshikatta | was fun
+疲れた | つかれた | tsukareta | tired
+映画 | えいが | eiga | movie
+音楽 | おんがく | ongaku | music

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hiroimono app prototype</title>
+<meta name="claude:search" content="A clickable phone prototype of a Japanese learning app called hiroimono. Every feature is a Japanese object on a blue picnic sheet: 280+ daily words from a capsule machine, 101 short stories on train tickets, a weekly newspaper, 27 sets of particle drinks in a vending machine, conversations with an old man in a park who checks your Japanese, a picture diary with word lookup, 500 illustrated picture cards and a ring of saved word cards.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f63d6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ひろいもの">
+<style>html{background:#1f63d6}</style>
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DotGothic16&family=Shippori+Mincho+B1:wght@500;800&family=Yuji+Boku&family=Yusei+Magic&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="stage">
+  <header id="intro">
+    <h1>hiroimono <span lang="ja">ひろいもの</span></h1>
+    <p>A lucky find, or anything you pick up off the ground. Here it's Japanese: pick up an object and see what's in it.</p>
+    <p class="fine">What you write stays in this browser.</p>
+  </header>
+  <main class="phone" id="app" aria-label="The app">
+    <div id="home"></div>
+    <section id="screen" hidden></section>
+    <div id="gloss" hidden aria-live="polite"></div>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="kana.js"></script>
+<script src="pictures.js"></script>
+<script src="park.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

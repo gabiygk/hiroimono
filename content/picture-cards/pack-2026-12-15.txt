@@ -1,0 +1,2999 @@
+TYPE: picture card
+WORD: 傘 | かさ | kasa
+ENGLISH: umbrella
+PICTURE: one open umbrella; no raincoat
+ALSO ACCEPT: かさ
+
+TYPE: picture card
+WORD: 切符 | きっぷ | kippu
+ENGLISH: ticket
+PICTURE: one paper rail ticket; no boarding pass
+ALSO ACCEPT: きっぷ
+
+TYPE: picture card
+WORD: 定期券 | ていきけん | teikiken
+ENGLISH: commuter pass
+PICTURE: a commuter rail pass; no single-trip ticket
+ALSO ACCEPT: ていきけん
+
+TYPE: picture card
+WORD: 財布 | さいふ | saifu
+ENGLISH: wallet
+PICTURE: one clear illustration of wallet, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さいふ
+
+TYPE: picture card
+WORD: 小銭 | こぜに | kozeni
+ENGLISH: coins
+PICTURE: one clear illustration of coins, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こぜに
+
+TYPE: picture card
+WORD: お札 | おさつ | osatsu
+ENGLISH: banknote
+PICTURE: one clear illustration of banknote, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おさつ
+
+TYPE: picture card
+WORD: 鍵 | かぎ | kagi
+ENGLISH: key
+PICTURE: one clear illustration of key, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かぎ
+
+TYPE: picture card
+WORD: 地図 | ちず | chizu
+ENGLISH: map
+PICTURE: one clear illustration of map, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ちず
+
+TYPE: picture card
+WORD: 荷物 | にもつ | nimotsu
+ENGLISH: luggage
+PICTURE: one clear illustration of luggage, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: にもつ
+
+TYPE: picture card
+WORD: スーツケース | スーツケース | sūtsukēsu
+ENGLISH: suitcase
+PICTURE: one clear illustration of suitcase, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: sutsukesu, suutsukeesu
+
+TYPE: picture card
+WORD: リュック | リュック | ryukku
+ENGLISH: backpack
+PICTURE: one clear illustration of backpack, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: リュック
+
+TYPE: picture card
+WORD: パスポート | パスポート | pasupōto
+ENGLISH: passport
+PICTURE: one clear illustration of passport, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: pasupoto, pasupouto
+
+TYPE: picture card
+WORD: 搭乗券 | とうじょうけん | tōjōken
+ENGLISH: boarding pass
+PICTURE: one airline boarding pass with a plane icon; no passport
+ALSO ACCEPT: とうじょうけん, tojoken, toujouken
+
+TYPE: picture card
+WORD: 電車 | でんしゃ | densha
+ENGLISH: train
+PICTURE: a regular commuter train with side doors; no pointed bullet-train nose
+ALSO ACCEPT: でんしゃ
+
+TYPE: picture card
+WORD: 新幹線 | しんかんせん | shinkansen
+ENGLISH: bullet train
+PICTURE: a white bullet train with a streamlined nose; no commuter train
+ALSO ACCEPT: しんかんせん
+
+TYPE: picture card
+WORD: 地下鉄 | ちかてつ | chikatetsu
+ENGLISH: subway
+PICTURE: a subway train in an underground tunnel; no outdoor tracks
+ALSO ACCEPT: ちかてつ
+
+TYPE: picture card
+WORD: バス | バス | basu
+ENGLISH: bus
+PICTURE: one clear illustration of bus, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: バス
+
+TYPE: picture card
+WORD: タクシー | タクシー | takushī
+ENGLISH: taxi
+PICTURE: one clear illustration of taxi, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: takushi, takushii
+
+TYPE: picture card
+WORD: 飛行機 | ひこうき | hikōki
+ENGLISH: airplane
+PICTURE: one clear illustration of airplane, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ひこうき, hikoki, hikouki
+
+TYPE: picture card
+WORD: 自転車 | じてんしゃ | jitensha
+ENGLISH: bicycle
+PICTURE: one clear illustration of bicycle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じてんしゃ
+
+TYPE: picture card
+WORD: 車 | くるま | kuruma
+ENGLISH: car
+PICTURE: one clear illustration of car, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くるま
+
+TYPE: picture card
+WORD: 船 | ふね | fune
+ENGLISH: ship
+PICTURE: one clear illustration of ship, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふね
+
+TYPE: picture card
+WORD: 駅 | えき | eki
+ENGLISH: station
+PICTURE: one clear illustration of station, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えき
+
+TYPE: picture card
+WORD: 空港 | くうこう | kūkō
+ENGLISH: airport
+PICTURE: one clear illustration of airport, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くうこう, kuko, kuukou
+
+TYPE: picture card
+WORD: 改札 | かいさつ | kaisatsu
+ENGLISH: ticket gate
+PICTURE: one clear illustration of ticket gate, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かいさつ
+
+TYPE: picture card
+WORD: ホーム | ホーム | hōmu
+ENGLISH: platform
+PICTURE: one clear illustration of platform, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: homu, houmu
+
+TYPE: picture card
+WORD: 階段 | かいだん | kaidan
+ENGLISH: stairs
+PICTURE: one clear illustration of stairs, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かいだん
+
+TYPE: picture card
+WORD: エレベーター | エレベーター | erebētā
+ENGLISH: elevator
+PICTURE: one clear illustration of elevator, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: erebeta, erebeetaa
+
+TYPE: picture card
+WORD: エスカレーター | エスカレーター | esukarētā
+ENGLISH: escalator
+PICTURE: one clear illustration of escalator, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: esukareta, esukareetaa
+
+TYPE: picture card
+WORD: 信号 | しんごう | shingō
+ENGLISH: traffic light
+PICTURE: one clear illustration of traffic light, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しんごう, shingo, shingou
+
+TYPE: picture card
+WORD: 横断歩道 | おうだんほどう | ōdanhodō
+ENGLISH: crosswalk
+PICTURE: one clear illustration of crosswalk, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おうだんほどう, odanhodo, oudanhodou
+
+TYPE: picture card
+WORD: 道路 | どうろ | dōro
+ENGLISH: road
+PICTURE: one clear illustration of road, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: どうろ, doro, douro
+
+TYPE: picture card
+WORD: 橋 | はし | hashi
+ENGLISH: bridge
+PICTURE: one clear illustration of bridge, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はし
+
+TYPE: picture card
+WORD: 交番 | こうばん | kōban
+ENGLISH: police box
+PICTURE: one clear illustration of police box, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こうばん, koban, kouban
+
+TYPE: picture card
+WORD: 郵便局 | ゆうびんきょく | yūbinkyoku
+ENGLISH: post office
+PICTURE: one clear illustration of post office, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ゆうびんきょく, yubinkyoku, yuubinkyoku
+
+TYPE: picture card
+WORD: 銀行 | ぎんこう | ginkō
+ENGLISH: bank
+PICTURE: one clear illustration of bank, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぎんこう, ginko, ginkou
+
+TYPE: picture card
+WORD: 病院 | びょういん | byōin
+ENGLISH: hospital
+PICTURE: one clear illustration of hospital, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: びょういん, byoin, byouin
+
+TYPE: picture card
+WORD: 薬局 | やっきょく | yakkyoku
+ENGLISH: pharmacy
+PICTURE: one clear illustration of pharmacy, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: やっきょく
+
+TYPE: picture card
+WORD: ホテル | ホテル | hoteru
+ENGLISH: hotel
+PICTURE: one clear illustration of hotel, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ホテル
+
+TYPE: picture card
+WORD: 旅館 | りょかん | ryokan
+ENGLISH: Japanese inn
+PICTURE: one clear illustration of Japanese inn, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: りょかん
+
+TYPE: picture card
+WORD: 入口 | いりぐち | iriguchi
+ENGLISH: entrance
+PICTURE: a doorway with an inward arrow; no exit arrow
+ALSO ACCEPT: いりぐち
+
+TYPE: picture card
+WORD: 出口 | でぐち | deguchi
+ENGLISH: exit
+PICTURE: a doorway with an outward arrow; no entrance arrow
+ALSO ACCEPT: でぐち
+
+TYPE: picture card
+WORD: 案内板 | あんないばん | annaiban
+ENGLISH: information sign
+PICTURE: one clear illustration of information sign, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: あんないばん
+
+TYPE: picture card
+WORD: 時刻表 | じこくひょう | jikokuhyō
+ENGLISH: timetable
+PICTURE: one clear illustration of timetable, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じこくひょう, jikokuhyo, jikokuhyou
+
+TYPE: picture card
+WORD: 券売機 | けんばいき | kenbaiki
+ENGLISH: ticket machine
+PICTURE: one clear illustration of ticket machine, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: けんばいき
+
+TYPE: picture card
+WORD: 自販機 | じはんき | jihanki
+ENGLISH: vending machine
+PICTURE: one clear illustration of vending machine, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じはんき
+
+TYPE: picture card
+WORD: ロッカー | ロッカー | rokkā
+ENGLISH: locker
+PICTURE: one clear illustration of locker, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: rokka, rokkaa
+
+TYPE: picture card
+WORD: コンビニ | コンビニ | konbini
+ENGLISH: convenience store
+PICTURE: one clear illustration of convenience store, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: コンビニエンスストア
+
+TYPE: picture card
+WORD: 本屋 | ほんや | hon'ya
+ENGLISH: bookshop
+PICTURE: one clear illustration of bookshop, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ほんや
+
+TYPE: picture card
+WORD: 花屋 | はなや | hanaya
+ENGLISH: flower shop
+PICTURE: one clear illustration of flower shop, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はなや
+
+TYPE: picture card
+WORD: パン屋 | パンや | pan'ya
+ENGLISH: bakery
+PICTURE: one clear illustration of bakery, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: パンや
+
+TYPE: picture card
+WORD: カフェ | カフェ | kafe
+ENGLISH: cafe
+PICTURE: one clear illustration of cafe, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: カフェ
+
+TYPE: picture card
+WORD: 図書館 | としょかん | toshokan
+ENGLISH: library
+PICTURE: one clear illustration of library, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: としょかん
+
+TYPE: picture card
+WORD: 公園 | こうえん | kōen
+ENGLISH: park
+PICTURE: one clear illustration of park, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こうえん, koen, kouen
+
+TYPE: picture card
+WORD: 神社 | じんじゃ | jinja
+ENGLISH: Shinto shrine
+PICTURE: one clear illustration of Shinto shrine, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じんじゃ
+
+TYPE: picture card
+WORD: 寺 | てら | tera
+ENGLISH: Buddhist temple
+PICTURE: one clear illustration of Buddhist temple, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: てら
+
+TYPE: picture card
+WORD: 温泉 | おんせん | onsen
+ENGLISH: hot spring
+PICTURE: one clear illustration of hot spring, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おんせん
+
+TYPE: picture card
+WORD: 銭湯 | せんとう | sentō
+ENGLISH: public bath
+PICTURE: one clear illustration of public bath, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんとう, sento, sentou
+
+TYPE: picture card
+WORD: 学校 | がっこう | gakkō
+ENGLISH: school
+PICTURE: one clear illustration of school, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: がっこう, gakko, gakkou
+
+TYPE: picture card
+WORD: 大学 | だいがく | daigaku
+ENGLISH: university
+PICTURE: one clear illustration of university, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だいがく
+
+TYPE: picture card
+WORD: 美術館 | びじゅつかん | bijutsukan
+ENGLISH: art museum
+PICTURE: one clear illustration of art museum, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: びじゅつかん
+
+TYPE: picture card
+WORD: 映画館 | えいがかん | eigakan
+ENGLISH: cinema
+PICTURE: one clear illustration of cinema, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えいがかん
+
+TYPE: picture card
+WORD: 水族館 | すいぞくかん | suizokukan
+ENGLISH: aquarium
+PICTURE: one clear illustration of aquarium, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: すいぞくかん
+
+TYPE: picture card
+WORD: 動物園 | どうぶつえん | dōbutsuen
+ENGLISH: zoo
+PICTURE: one clear illustration of zoo, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: どうぶつえん, dobutsuen, doubutsuen
+
+TYPE: picture card
+WORD: 市場 | いちば | ichiba
+ENGLISH: market
+PICTURE: one clear illustration of market, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いちば
+
+TYPE: picture card
+WORD: スーパー | スーパー | sūpā
+ENGLISH: supermarket
+PICTURE: one clear illustration of supermarket, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: supa, suupaa
+
+TYPE: picture card
+WORD: レジ | レジ | reji
+ENGLISH: cash register
+PICTURE: one clear illustration of cash register, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: レジ
+
+TYPE: picture card
+WORD: レシート | レシート | reshīto
+ENGLISH: receipt
+PICTURE: one clear illustration of receipt, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: reshito, reshiito
+
+TYPE: picture card
+WORD: 袋 | ふくろ | fukuro
+ENGLISH: bag
+PICTURE: one clear illustration of bag, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふくろ
+
+TYPE: picture card
+WORD: 箱 | はこ | hako
+ENGLISH: box
+PICTURE: one clear illustration of box, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はこ
+
+TYPE: picture card
+WORD: 手紙 | てがみ | tegami
+ENGLISH: letter
+PICTURE: one clear illustration of letter, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: てがみ
+
+TYPE: picture card
+WORD: 切手 | きって | kitte
+ENGLISH: stamp
+PICTURE: one clear illustration of stamp, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きって
+
+TYPE: picture card
+WORD: 封筒 | ふうとう | fūtō
+ENGLISH: envelope
+PICTURE: one clear illustration of envelope, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふうとう, futo, fuutou
+
+TYPE: picture card
+WORD: はがき | はがき | hagaki
+ENGLISH: postcard
+PICTURE: one clear illustration of postcard, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はがき
+
+TYPE: picture card
+WORD: ご飯 | ごはん | gohan
+ENGLISH: cooked rice
+PICTURE: one clear illustration of cooked rice, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ごはん
+
+TYPE: picture card
+WORD: おにぎり | おにぎり | onigiri
+ENGLISH: rice ball
+PICTURE: a triangular rice ball with a small strip of nori; no sushi
+ALSO ACCEPT: おにぎり
+
+TYPE: picture card
+WORD: 寿司 | すし | sushi
+ENGLISH: sushi
+PICTURE: one piece of nigiri with fish on rice; no rice ball
+ALSO ACCEPT: すし, お寿司, おすし, osushi
+
+TYPE: picture card
+WORD: ラーメン | ラーメン | rāmen
+ENGLISH: ramen
+PICTURE: one clear illustration of ramen, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ramen, raamen
+
+TYPE: picture card
+WORD: うどん | うどん | udon
+ENGLISH: udon
+PICTURE: one clear illustration of udon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うどん
+
+TYPE: picture card
+WORD: そば | そば | soba
+ENGLISH: soba
+PICTURE: one clear illustration of soba, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: そば
+
+TYPE: picture card
+WORD: 焼きそば | やきそば | yakisoba
+ENGLISH: fried noodles
+PICTURE: one clear illustration of fried noodles, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: やきそば
+
+TYPE: picture card
+WORD: 天ぷら | てんぷら | tenpura
+ENGLISH: tempura
+PICTURE: a battered fried shrimp; no plain fried chicken
+ALSO ACCEPT: てんぷら
+
+TYPE: picture card
+WORD: 唐揚げ | からあげ | karāge
+ENGLISH: fried chicken
+PICTURE: one clear illustration of fried chicken, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: からあげ, karage, karaage
+
+TYPE: picture card
+WORD: 餃子 | ぎょうざ | gyōza
+ENGLISH: dumplings
+PICTURE: one clear illustration of dumplings, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぎょうざ, gyoza, gyouza
+
+TYPE: picture card
+WORD: カレー | カレー | karē
+ENGLISH: curry
+PICTURE: one clear illustration of curry, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: kare, karee
+
+TYPE: picture card
+WORD: 味噌汁 | みそしる | misoshiru
+ENGLISH: miso soup
+PICTURE: one clear illustration of miso soup, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: みそしる
+
+TYPE: picture card
+WORD: 弁当 | べんとう | bentō
+ENGLISH: bento
+PICTURE: one clear illustration of bento, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: べんとう, bento, bentou, お弁当, おべんとう, obentō, obentou
+
+TYPE: picture card
+WORD: 卵 | たまご | tamago
+ENGLISH: egg
+PICTURE: one clear illustration of egg, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たまご
+
+TYPE: picture card
+WORD: 目玉焼き | めだまやき | medamayaki
+ENGLISH: fried egg
+PICTURE: one clear illustration of fried egg, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: めだまやき
+
+TYPE: picture card
+WORD: 卵焼き | たまごやき | tamagoyaki
+ENGLISH: rolled omelet
+PICTURE: one clear illustration of rolled omelet, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たまごやき
+
+TYPE: picture card
+WORD: 豆腐 | とうふ | tōfu
+ENGLISH: tofu
+PICTURE: one clear illustration of tofu, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: とうふ, tofu, toufu
+
+TYPE: picture card
+WORD: 納豆 | なっとう | nattō
+ENGLISH: natto
+PICTURE: one clear illustration of natto, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: なっとう, natto, nattou
+
+TYPE: picture card
+WORD: 海苔 | のり | nori
+ENGLISH: seaweed sheet
+PICTURE: a flat dark sheet of dried seaweed; no glue
+ALSO ACCEPT: のり
+
+TYPE: picture card
+WORD: 梅干し | うめぼし | umeboshi
+ENGLISH: pickled plum
+PICTURE: one clear illustration of pickled plum, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うめぼし
+
+TYPE: picture card
+WORD: 漬物 | つけもの | tsukemono
+ENGLISH: pickles
+PICTURE: one clear illustration of pickles, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: つけもの
+
+TYPE: picture card
+WORD: 牛肉 | ぎゅうにく | gyūniku
+ENGLISH: beef
+PICTURE: a cut of beef; no live cow
+ALSO ACCEPT: ぎゅうにく, gyuniku, gyuuniku
+
+TYPE: picture card
+WORD: 豚肉 | ぶたにく | butaniku
+ENGLISH: pork
+PICTURE: a cut of pork; no live pig
+ALSO ACCEPT: ぶたにく
+
+TYPE: picture card
+WORD: 鶏肉 | とりにく | toriniku
+ENGLISH: chicken meat
+PICTURE: raw chicken meat on a tray; no live bird
+ALSO ACCEPT: とりにく
+
+TYPE: picture card
+WORD: 鮭 | さけ | sake
+ENGLISH: salmon
+PICTURE: a salmon fillet; no whole live fish
+ALSO ACCEPT: さけ
+
+TYPE: picture card
+WORD: まぐろ | まぐろ | maguro
+ENGLISH: tuna
+PICTURE: a deep-red tuna fillet; no salmon
+ALSO ACCEPT: まぐろ
+
+TYPE: picture card
+WORD: えび | えび | ebi
+ENGLISH: shrimp
+PICTURE: one clear illustration of shrimp, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えび
+
+TYPE: picture card
+WORD: いか | いか | ika
+ENGLISH: squid
+PICTURE: one clear illustration of squid, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いか
+
+TYPE: picture card
+WORD: たこ | たこ | tako
+ENGLISH: octopus
+PICTURE: one clear illustration of octopus, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たこ
+
+TYPE: picture card
+WORD: しらす | しらす | shirasu
+ENGLISH: whitebait
+PICTURE: one clear illustration of whitebait, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しらす
+
+TYPE: picture card
+WORD: パン | パン | pan
+ENGLISH: bread
+PICTURE: one clear illustration of bread, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: パン
+
+TYPE: picture card
+WORD: 食パン | しょくパン | shokupan
+ENGLISH: sliced bread
+PICTURE: one clear illustration of sliced bread, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しょくパン
+
+TYPE: picture card
+WORD: サンドイッチ | サンドイッチ | sandoitchi
+ENGLISH: sandwich
+PICTURE: one clear illustration of sandwich, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: サンドイッチ
+
+TYPE: picture card
+WORD: チーズ | チーズ | chīzu
+ENGLISH: cheese
+PICTURE: one clear illustration of cheese, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: chizu, chiizu
+
+TYPE: picture card
+WORD: バター | バター | batā
+ENGLISH: butter
+PICTURE: one clear illustration of butter, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: bata, bataa
+
+TYPE: picture card
+WORD: ヨーグルト | ヨーグルト | yōguruto
+ENGLISH: yogurt
+PICTURE: one clear illustration of yogurt, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: yoguruto, youguruto
+
+TYPE: picture card
+WORD: 牛乳 | ぎゅうにゅう | gyūnyū
+ENGLISH: milk
+PICTURE: one clear illustration of milk, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぎゅうにゅう, gyunyu, gyuunyuu
+
+TYPE: picture card
+WORD: 水 | みず | mizu
+ENGLISH: water
+PICTURE: one clear illustration of water, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: みず, お水, おみず, omizu
+
+TYPE: picture card
+WORD: お茶 | おちゃ | ocha
+ENGLISH: tea
+PICTURE: one clear illustration of tea, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おちゃ
+
+TYPE: picture card
+WORD: 緑茶 | りょくちゃ | ryokucha
+ENGLISH: green tea
+PICTURE: one clear illustration of green tea, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: りょくちゃ
+
+TYPE: picture card
+WORD: 紅茶 | こうちゃ | kōcha
+ENGLISH: black tea
+PICTURE: one clear illustration of black tea, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こうちゃ, kocha, koucha
+
+TYPE: picture card
+WORD: コーヒー | コーヒー | kōhī
+ENGLISH: coffee
+PICTURE: one clear illustration of coffee, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: kohi, kouhii
+
+TYPE: picture card
+WORD: ジュース | ジュース | jūsu
+ENGLISH: juice
+PICTURE: one clear illustration of juice, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: jusu, juusu
+
+TYPE: picture card
+WORD: 麦茶 | むぎちゃ | mugicha
+ENGLISH: barley tea
+PICTURE: one clear illustration of barley tea, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: むぎちゃ
+
+TYPE: picture card
+WORD: 抹茶 | まっちゃ | matcha
+ENGLISH: matcha
+PICTURE: one clear illustration of matcha, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: まっちゃ
+
+TYPE: picture card
+WORD: ケーキ | ケーキ | kēki
+ENGLISH: cake
+PICTURE: one clear illustration of cake, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: keki, keeki
+
+TYPE: picture card
+WORD: プリン | プリン | purin
+ENGLISH: custard pudding
+PICTURE: one clear illustration of custard pudding, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: プリン
+
+TYPE: picture card
+WORD: アイス | アイス | aisu
+ENGLISH: ice cream
+PICTURE: one clear illustration of ice cream, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: アイス
+
+TYPE: picture card
+WORD: 団子 | だんご | dango
+ENGLISH: dango
+PICTURE: one clear illustration of dango, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だんご
+
+TYPE: picture card
+WORD: 大福 | だいふく | daifuku
+ENGLISH: daifuku
+PICTURE: one clear illustration of daifuku, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だいふく
+
+TYPE: picture card
+WORD: たい焼き | たいやき | taiyaki
+ENGLISH: taiyaki
+PICTURE: one clear illustration of taiyaki, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たいやき
+
+TYPE: picture card
+WORD: どら焼き | どらやき | dorayaki
+ENGLISH: dorayaki
+PICTURE: one clear illustration of dorayaki, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: どらやき
+
+TYPE: picture card
+WORD: 餅 | もち | mochi
+ENGLISH: mochi
+PICTURE: one clear illustration of mochi, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: もち
+
+TYPE: picture card
+WORD: せんべい | せんべい | senbei
+ENGLISH: rice cracker
+PICTURE: one clear illustration of rice cracker, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんべい
+
+TYPE: picture card
+WORD: クッキー | クッキー | kukkī
+ENGLISH: cookie
+PICTURE: one clear illustration of cookie, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: kukki, kukkii
+
+TYPE: picture card
+WORD: チョコ | チョコ | choko
+ENGLISH: chocolate
+PICTURE: one clear illustration of chocolate, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: チョコ
+
+TYPE: picture card
+WORD: 飴 | あめ | ame
+ENGLISH: candy
+PICTURE: one wrapped hard candy; no rain
+ALSO ACCEPT: あめ
+
+TYPE: picture card
+WORD: 砂糖 | さとう | satō
+ENGLISH: sugar
+PICTURE: one clear illustration of sugar, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さとう, sato, satou
+
+TYPE: picture card
+WORD: 塩 | しお | shio
+ENGLISH: salt
+PICTURE: one clear illustration of salt, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しお
+
+TYPE: picture card
+WORD: 醤油 | しょうゆ | shōyu
+ENGLISH: soy sauce
+PICTURE: one clear illustration of soy sauce, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しょうゆ, shoyu, shouyu
+
+TYPE: picture card
+WORD: 味噌 | みそ | miso
+ENGLISH: miso
+PICTURE: one clear illustration of miso, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: みそ
+
+TYPE: picture card
+WORD: 酢 | す | su
+ENGLISH: vinegar
+PICTURE: one clear illustration of vinegar, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: す
+
+TYPE: picture card
+WORD: 胡椒 | こしょう | koshō
+ENGLISH: pepper
+PICTURE: one clear illustration of pepper, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こしょう, kosho, koshou
+
+TYPE: picture card
+WORD: わさび | わさび | wasabi
+ENGLISH: wasabi
+PICTURE: one clear illustration of wasabi, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: わさび
+
+TYPE: picture card
+WORD: 生姜 | しょうが | shōga
+ENGLISH: ginger
+PICTURE: one clear illustration of ginger, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しょうが, shoga, shouga
+
+TYPE: picture card
+WORD: にんにく | にんにく | ninniku
+ENGLISH: garlic
+PICTURE: one clear illustration of garlic, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: にんにく
+
+TYPE: picture card
+WORD: 蜂蜜 | はちみつ | hachimitsu
+ENGLISH: honey
+PICTURE: one clear illustration of honey, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はちみつ
+
+TYPE: picture card
+WORD: りんご | りんご | ringo
+ENGLISH: apple
+PICTURE: one clear illustration of apple, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: りんご
+
+TYPE: picture card
+WORD: みかん | みかん | mikan
+ENGLISH: mandarin orange
+PICTURE: one clear illustration of mandarin orange, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: みかん
+
+TYPE: picture card
+WORD: バナナ | バナナ | banana
+ENGLISH: banana
+PICTURE: one clear illustration of banana, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: バナナ
+
+TYPE: picture card
+WORD: いちご | いちご | ichigo
+ENGLISH: strawberry
+PICTURE: one clear illustration of strawberry, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いちご
+
+TYPE: picture card
+WORD: ぶどう | ぶどう | budō
+ENGLISH: grapes
+PICTURE: one clear illustration of grapes, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: budo, budou
+
+TYPE: picture card
+WORD: 桃 | もも | momo
+ENGLISH: peach
+PICTURE: one clear illustration of peach, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: もも
+
+TYPE: picture card
+WORD: 梨 | なし | nashi
+ENGLISH: pear
+PICTURE: one clear illustration of pear, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: なし
+
+TYPE: picture card
+WORD: 柿 | かき | kaki
+ENGLISH: persimmon
+PICTURE: one orange persimmon with green calyx; no tomato
+ALSO ACCEPT: かき
+
+TYPE: picture card
+WORD: すいか | すいか | suika
+ENGLISH: watermelon
+PICTURE: one clear illustration of watermelon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: すいか
+
+TYPE: picture card
+WORD: メロン | メロン | meron
+ENGLISH: melon
+PICTURE: one clear illustration of melon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: メロン
+
+TYPE: picture card
+WORD: レモン | レモン | remon
+ENGLISH: lemon
+PICTURE: one clear illustration of lemon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: レモン
+
+TYPE: picture card
+WORD: キウイ | キウイ | kiui
+ENGLISH: kiwi fruit
+PICTURE: one clear illustration of kiwi fruit, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: キウイ
+
+TYPE: picture card
+WORD: パイナップル | パイナップル | painappuru
+ENGLISH: pineapple
+PICTURE: one clear illustration of pineapple, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: パイナップル
+
+TYPE: picture card
+WORD: さくらんぼ | さくらんぼ | sakuranbo
+ENGLISH: cherries
+PICTURE: one clear illustration of cherries, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さくらんぼ
+
+TYPE: picture card
+WORD: トマト | トマト | tomato
+ENGLISH: tomato
+PICTURE: one clear illustration of tomato, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: トマト
+
+TYPE: picture card
+WORD: きゅうり | きゅうり | kyūri
+ENGLISH: cucumber
+PICTURE: one clear illustration of cucumber, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: kyuri, kyuuri
+
+TYPE: picture card
+WORD: 人参 | にんじん | ninjin
+ENGLISH: carrot
+PICTURE: one clear illustration of carrot, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: にんじん
+
+TYPE: picture card
+WORD: 大根 | だいこん | daikon
+ENGLISH: daikon
+PICTURE: one clear illustration of daikon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だいこん
+
+TYPE: picture card
+WORD: 玉ねぎ | たまねぎ | tamanegi
+ENGLISH: onion
+PICTURE: one clear illustration of onion, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たまねぎ
+
+TYPE: picture card
+WORD: じゃがいも | じゃがいも | jagaimo
+ENGLISH: potato
+PICTURE: one clear illustration of potato, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じゃがいも
+
+TYPE: picture card
+WORD: さつまいも | さつまいも | satsumaimo
+ENGLISH: sweet potato
+PICTURE: one clear illustration of sweet potato, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さつまいも
+
+TYPE: picture card
+WORD: かぼちゃ | かぼちゃ | kabocha
+ENGLISH: pumpkin
+PICTURE: one clear illustration of pumpkin, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かぼちゃ
+
+TYPE: picture card
+WORD: 白菜 | はくさい | hakusai
+ENGLISH: napa cabbage
+PICTURE: one clear illustration of napa cabbage, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はくさい
+
+TYPE: picture card
+WORD: キャベツ | キャベツ | kyabetsu
+ENGLISH: cabbage
+PICTURE: one clear illustration of cabbage, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: キャベツ
+
+TYPE: picture card
+WORD: レタス | レタス | retasu
+ENGLISH: lettuce
+PICTURE: one clear illustration of lettuce, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: レタス
+
+TYPE: picture card
+WORD: ほうれん草 | ほうれんそう | hōrensō
+ENGLISH: spinach
+PICTURE: one clear illustration of spinach, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ほうれんそう, horenso, hourensou
+
+TYPE: picture card
+WORD: 枝豆 | えだまめ | edamame
+ENGLISH: edamame
+PICTURE: one clear illustration of edamame, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えだまめ
+
+TYPE: picture card
+WORD: なす | なす | nasu
+ENGLISH: eggplant
+PICTURE: one clear illustration of eggplant, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: なす
+
+TYPE: picture card
+WORD: ピーマン | ピーマン | pīman
+ENGLISH: green pepper
+PICTURE: one clear illustration of green pepper, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: piman, piiman
+
+TYPE: picture card
+WORD: とうもろこし | とうもろこし | tōmorokoshi
+ENGLISH: corn
+PICTURE: one clear illustration of corn, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: tomorokoshi, toumorokoshi
+
+TYPE: picture card
+WORD: しいたけ | しいたけ | shiitake
+ENGLISH: shiitake
+PICTURE: one clear illustration of shiitake, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しいたけ
+
+TYPE: picture card
+WORD: しめじ | しめじ | shimeji
+ENGLISH: shimeji
+PICTURE: one clear illustration of shimeji, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しめじ
+
+TYPE: picture card
+WORD: えのき | えのき | enoki
+ENGLISH: enoki
+PICTURE: one clear illustration of enoki, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えのき
+
+TYPE: picture card
+WORD: ブロッコリー | ブロッコリー | burokkorī
+ENGLISH: broccoli
+PICTURE: one clear illustration of broccoli, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: burokkori, burokkorii
+
+TYPE: picture card
+WORD: アボカド | アボカド | abokado
+ENGLISH: avocado
+PICTURE: one clear illustration of avocado, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: アボカド
+
+TYPE: picture card
+WORD: 栗 | くり | kuri
+ENGLISH: chestnut
+PICTURE: one clear illustration of chestnut, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くり
+
+TYPE: picture card
+WORD: ピーナッツ | ピーナッツ | pīnattsu
+ENGLISH: peanuts
+PICTURE: one clear illustration of peanuts, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: pinattsu, piinattsu
+
+TYPE: picture card
+WORD: アーモンド | アーモンド | āmondo
+ENGLISH: almonds
+PICTURE: one clear illustration of almonds, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: amondo, aamondo
+
+TYPE: picture card
+WORD: 家 | いえ | ie
+ENGLISH: house
+PICTURE: one clear illustration of house, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いえ
+
+TYPE: picture card
+WORD: 玄関 | げんかん | genkan
+ENGLISH: entryway
+PICTURE: one clear illustration of entryway, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: げんかん
+
+TYPE: picture card
+WORD: 部屋 | へや | heya
+ENGLISH: room
+PICTURE: one clear illustration of room, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: へや
+
+TYPE: picture card
+WORD: 台所 | だいどころ | daidokoro
+ENGLISH: kitchen
+PICTURE: one clear illustration of kitchen, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だいどころ
+
+TYPE: picture card
+WORD: お風呂 | おふろ | ofuro
+ENGLISH: bath
+PICTURE: one clear illustration of bath, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おふろ
+
+TYPE: picture card
+WORD: トイレ | トイレ | toire
+ENGLISH: toilet
+PICTURE: one clear illustration of toilet, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: トイレ
+
+TYPE: picture card
+WORD: 窓 | まど | mado
+ENGLISH: window
+PICTURE: one clear illustration of window, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: まど
+
+TYPE: picture card
+WORD: ドア | ドア | doa
+ENGLISH: door
+PICTURE: one clear illustration of door, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ドア
+
+TYPE: picture card
+WORD: 壁 | かべ | kabe
+ENGLISH: wall
+PICTURE: one clear illustration of wall, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かべ
+
+TYPE: picture card
+WORD: 床 | ゆか | yuka
+ENGLISH: floor
+PICTURE: one clear illustration of floor, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ゆか
+
+TYPE: picture card
+WORD: 屋根 | やね | yane
+ENGLISH: roof
+PICTURE: one clear illustration of roof, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: やね
+
+TYPE: picture card
+WORD: 庭 | にわ | niwa
+ENGLISH: garden
+PICTURE: one clear illustration of garden, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: にわ
+
+TYPE: picture card
+WORD: 畳 | たたみ | tatami
+ENGLISH: tatami mat
+PICTURE: one clear illustration of tatami mat, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たたみ
+
+TYPE: picture card
+WORD: 布団 | ふとん | futon
+ENGLISH: futon
+PICTURE: one clear illustration of futon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふとん
+
+TYPE: picture card
+WORD: 枕 | まくら | makura
+ENGLISH: pillow
+PICTURE: one clear illustration of pillow, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: まくら
+
+TYPE: picture card
+WORD: 毛布 | もうふ | mōfu
+ENGLISH: blanket
+PICTURE: one clear illustration of blanket, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: もうふ, mofu, moufu
+
+TYPE: picture card
+WORD: ベッド | ベッド | beddo
+ENGLISH: bed
+PICTURE: one clear illustration of bed, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ベッド
+
+TYPE: picture card
+WORD: 机 | つくえ | tsukue
+ENGLISH: desk
+PICTURE: one clear illustration of desk, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: つくえ
+
+TYPE: picture card
+WORD: 椅子 | いす | isu
+ENGLISH: chair
+PICTURE: one clear illustration of chair, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いす
+
+TYPE: picture card
+WORD: ソファ | ソファ | sofa
+ENGLISH: sofa
+PICTURE: one clear illustration of sofa, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ソファ
+
+TYPE: picture card
+WORD: 棚 | たな | tana
+ENGLISH: shelf
+PICTURE: one clear illustration of shelf, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たな
+
+TYPE: picture card
+WORD: 本棚 | ほんだな | hondana
+ENGLISH: bookshelf
+PICTURE: one clear illustration of bookshelf, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ほんだな
+
+TYPE: picture card
+WORD: 時計 | とけい | tokei
+ENGLISH: clock
+PICTURE: one clear illustration of clock, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: とけい
+
+TYPE: picture card
+WORD: 鏡 | かがみ | kagami
+ENGLISH: mirror
+PICTURE: one clear illustration of mirror, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かがみ
+
+TYPE: picture card
+WORD: カーテン | カーテン | kāten
+ENGLISH: curtain
+PICTURE: one clear illustration of curtain, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: katen, kaaten
+
+TYPE: picture card
+WORD: 照明 | しょうめい | shōmei
+ENGLISH: light fixture
+PICTURE: one clear illustration of light fixture, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しょうめい, shomei, shoumei
+
+TYPE: picture card
+WORD: 電球 | でんきゅう | denkyū
+ENGLISH: light bulb
+PICTURE: one clear illustration of light bulb, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: でんきゅう, denkyu, denkyuu
+
+TYPE: picture card
+WORD: 冷蔵庫 | れいぞうこ | reizōko
+ENGLISH: refrigerator
+PICTURE: one clear illustration of refrigerator, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: れいぞうこ, reizoko, reizouko
+
+TYPE: picture card
+WORD: 冷凍庫 | れいとうこ | reitōko
+ENGLISH: freezer
+PICTURE: one clear illustration of freezer, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: れいとうこ, reitoko, reitouko
+
+TYPE: picture card
+WORD: 洗濯機 | せんたくき | sentakuki
+ENGLISH: washing machine
+PICTURE: one clear illustration of washing machine, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんたくき
+
+TYPE: picture card
+WORD: 掃除機 | そうじき | sōjiki
+ENGLISH: vacuum cleaner
+PICTURE: one clear illustration of vacuum cleaner, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: そうじき, sojiki, soujiki
+
+TYPE: picture card
+WORD: 炊飯器 | すいはんき | suihanki
+ENGLISH: rice cooker
+PICTURE: one clear illustration of rice cooker, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: すいはんき
+
+TYPE: picture card
+WORD: 電子レンジ | でんしレンジ | denshirenji
+ENGLISH: microwave
+PICTURE: one clear illustration of microwave, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: でんしレンジ
+
+TYPE: picture card
+WORD: オーブン | オーブン | ōbun
+ENGLISH: oven
+PICTURE: one clear illustration of oven, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: obun, oubun
+
+TYPE: picture card
+WORD: やかん | やかん | yakan
+ENGLISH: kettle
+PICTURE: one clear illustration of kettle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: やかん
+
+TYPE: picture card
+WORD: 鍋 | なべ | nabe
+ENGLISH: pot
+PICTURE: one clear illustration of pot, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: なべ
+
+TYPE: picture card
+WORD: フライパン | フライパン | furaipan
+ENGLISH: frying pan
+PICTURE: one clear illustration of frying pan, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: フライパン
+
+TYPE: picture card
+WORD: 包丁 | ほうちょう | hōchō
+ENGLISH: kitchen knife
+PICTURE: one clear illustration of kitchen knife, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ほうちょう, hocho, houchou
+
+TYPE: picture card
+WORD: まな板 | まないた | manaita
+ENGLISH: cutting board
+PICTURE: one clear illustration of cutting board, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: まないた
+
+TYPE: picture card
+WORD: 皿 | さら | sara
+ENGLISH: plate
+PICTURE: one clear illustration of plate, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さら
+
+TYPE: picture card
+WORD: 茶碗 | ちゃわん | chawan
+ENGLISH: rice bowl
+PICTURE: a small bowl filled with white rice; no tea
+ALSO ACCEPT: ちゃわん
+
+TYPE: picture card
+WORD: 箸 | はし | hashi
+ENGLISH: chopsticks
+PICTURE: a matching pair of wooden chopsticks; no spoon
+ALSO ACCEPT: はし
+
+TYPE: picture card
+WORD: スプーン | スプーン | supūn
+ENGLISH: spoon
+PICTURE: one clear illustration of spoon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: supun, supuun
+
+TYPE: picture card
+WORD: フォーク | フォーク | fōku
+ENGLISH: fork
+PICTURE: one clear illustration of fork, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: foku, fouku
+
+TYPE: picture card
+WORD: ナイフ | ナイフ | naifu
+ENGLISH: table knife
+PICTURE: one clear illustration of table knife, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ナイフ
+
+TYPE: picture card
+WORD: コップ | コップ | koppu
+ENGLISH: glass
+PICTURE: a clear straight-sided drinking glass; no handle
+ALSO ACCEPT: コップ
+
+TYPE: picture card
+WORD: 湯飲み | ゆのみ | yunomi
+ENGLISH: tea cup
+PICTURE: a handleless cylindrical tea cup; no rice
+ALSO ACCEPT: ゆのみ
+
+TYPE: picture card
+WORD: マグカップ | マグカップ | magukappu
+ENGLISH: mug
+PICTURE: a ceramic mug with a handle; no saucer
+ALSO ACCEPT: マグカップ
+
+TYPE: picture card
+WORD: 急須 | きゅうす | kyūsu
+ENGLISH: teapot
+PICTURE: one clear illustration of teapot, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きゅうす, kyusu, kyuusu
+
+TYPE: picture card
+WORD: 水筒 | すいとう | suitō
+ENGLISH: water bottle
+PICTURE: one clear illustration of water bottle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: すいとう, suito, suitou
+
+TYPE: picture card
+WORD: 弁当箱 | べんとうばこ | bentōbako
+ENGLISH: lunch box
+PICTURE: one clear illustration of lunch box, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: べんとうばこ, bentobako, bentoubako
+
+TYPE: picture card
+WORD: 栓抜き | せんぬき | sennuki
+ENGLISH: bottle opener
+PICTURE: one clear illustration of bottle opener, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんぬき
+
+TYPE: picture card
+WORD: ざる | ざる | zaru
+ENGLISH: colander
+PICTURE: one clear illustration of colander, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ざる
+
+TYPE: picture card
+WORD: おたま | おたま | otama
+ENGLISH: ladle
+PICTURE: one clear illustration of ladle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おたま
+
+TYPE: picture card
+WORD: ボウル | ボウル | bōru
+ENGLISH: mixing bowl
+PICTURE: one clear illustration of mixing bowl, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: boru, bouru
+
+TYPE: picture card
+WORD: ふきん | ふきん | fukin
+ENGLISH: dishcloth
+PICTURE: one clear illustration of dishcloth, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふきん
+
+TYPE: picture card
+WORD: スポンジ | スポンジ | suponji
+ENGLISH: sponge
+PICTURE: one clear illustration of sponge, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: スポンジ
+
+TYPE: picture card
+WORD: 洗剤 | せんざい | senzai
+ENGLISH: detergent
+PICTURE: one clear illustration of detergent, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんざい
+
+TYPE: picture card
+WORD: 石鹸 | せっけん | sekken
+ENGLISH: soap
+PICTURE: one clear illustration of soap, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せっけん
+
+TYPE: picture card
+WORD: 歯ブラシ | はブラシ | haburashi
+ENGLISH: toothbrush
+PICTURE: one clear illustration of toothbrush, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はブラシ
+
+TYPE: picture card
+WORD: 歯磨き粉 | はみがきこ | hamigakiko
+ENGLISH: toothpaste
+PICTURE: one clear illustration of toothpaste, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はみがきこ
+
+TYPE: picture card
+WORD: タオル | タオル | taoru
+ENGLISH: towel
+PICTURE: one clear illustration of towel, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: タオル
+
+TYPE: picture card
+WORD: バスタオル | バスタオル | basutaoru
+ENGLISH: bath towel
+PICTURE: one clear illustration of bath towel, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: バスタオル
+
+TYPE: picture card
+WORD: シャンプー | シャンプー | shanpū
+ENGLISH: shampoo
+PICTURE: one clear illustration of shampoo, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: shanpu, shanpuu
+
+TYPE: picture card
+WORD: ドライヤー | ドライヤー | doraiyā
+ENGLISH: hair dryer
+PICTURE: one clear illustration of hair dryer, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: doraiya, doraiyaa
+
+TYPE: picture card
+WORD: くし | くし | kushi
+ENGLISH: comb
+PICTURE: one clear illustration of comb, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くし
+
+TYPE: picture card
+WORD: ティッシュ | ティッシュ | tisshu
+ENGLISH: tissues
+PICTURE: one clear illustration of tissues, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ティッシュ
+
+TYPE: picture card
+WORD: ごみ箱 | ごみばこ | gomibako
+ENGLISH: trash can
+PICTURE: one clear illustration of trash can, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ごみばこ, ゴミ箱, ゴミばこ
+
+TYPE: picture card
+WORD: ほうき | ほうき | hōki
+ENGLISH: broom
+PICTURE: one clear illustration of broom, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: hoki, houki
+
+TYPE: picture card
+WORD: ちりとり | ちりとり | chiritori
+ENGLISH: dustpan
+PICTURE: one clear illustration of dustpan, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ちりとり
+
+TYPE: picture card
+WORD: バケツ | バケツ | baketsu
+ENGLISH: bucket
+PICTURE: one clear illustration of bucket, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: バケツ
+
+TYPE: picture card
+WORD: ハンガー | ハンガー | hangā
+ENGLISH: hanger
+PICTURE: one clear illustration of hanger, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: hanga, hangaa
+
+TYPE: picture card
+WORD: 洗濯ばさみ | せんたくばさみ | sentakubasami
+ENGLISH: clothespin
+PICTURE: one clear illustration of clothespin, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんたくばさみ
+
+TYPE: picture card
+WORD: アイロン | アイロン | airon
+ENGLISH: iron
+PICTURE: one clear illustration of iron, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: アイロン
+
+TYPE: picture card
+WORD: 扇風機 | せんぷうき | senpūki
+ENGLISH: fan
+PICTURE: one clear illustration of fan, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんぷうき, senpuki, senpuuki
+
+TYPE: picture card
+WORD: エアコン | エアコン | eakon
+ENGLISH: air conditioner
+PICTURE: one clear illustration of air conditioner, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: エアコン
+
+TYPE: picture card
+WORD: リモコン | リモコン | rimokon
+ENGLISH: remote control
+PICTURE: one clear illustration of remote control, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: リモコン
+
+TYPE: picture card
+WORD: テレビ | テレビ | terebi
+ENGLISH: television
+PICTURE: one clear illustration of television, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: テレビ
+
+TYPE: picture card
+WORD: ラジオ | ラジオ | rajio
+ENGLISH: radio
+PICTURE: one clear illustration of radio, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ラジオ
+
+TYPE: picture card
+WORD: スマホ | スマホ | sumaho
+ENGLISH: smartphone
+PICTURE: one clear illustration of smartphone, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: スマートフォン, sumātofon, suma-tofon
+
+TYPE: picture card
+WORD: 充電器 | じゅうでんき | jūdenki
+ENGLISH: charger
+PICTURE: one clear illustration of charger, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じゅうでんき, judenki, juudenki
+
+TYPE: picture card
+WORD: 電池 | でんち | denchi
+ENGLISH: battery
+PICTURE: one clear illustration of battery, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: でんち
+
+TYPE: picture card
+WORD: 懐中電灯 | かいちゅうでんとう | kaichūdentō
+ENGLISH: flashlight
+PICTURE: one clear illustration of flashlight, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かいちゅうでんとう, kaichudento, kaichuudentou
+
+TYPE: picture card
+WORD: コンセント | コンセント | konsento
+ENGLISH: power outlet
+PICTURE: one clear illustration of power outlet, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: コンセント
+
+TYPE: picture card
+WORD: 延長コード | えんちょうコード | enchōkōdo
+ENGLISH: extension cord
+PICTURE: one clear illustration of extension cord, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えんちょうコード, enchokodo, enchoukoudo
+
+TYPE: picture card
+WORD: 服 | ふく | fuku
+ENGLISH: clothes
+PICTURE: one clear illustration of clothes, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふく
+
+TYPE: picture card
+WORD: シャツ | シャツ | shatsu
+ENGLISH: shirt
+PICTURE: one clear illustration of shirt, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: シャツ
+
+TYPE: picture card
+WORD: Ｔシャツ | ティーシャツ | tīshatsu
+ENGLISH: T-shirt
+PICTURE: one clear illustration of T-shirt, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ティーシャツ, tishatsu, tiishatsu, Tシャツ, t shirt
+
+TYPE: picture card
+WORD: ブラウス | ブラウス | burausu
+ENGLISH: blouse
+PICTURE: one clear illustration of blouse, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ブラウス
+
+TYPE: picture card
+WORD: セーター | セーター | sētā
+ENGLISH: sweater
+PICTURE: one clear illustration of sweater, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: seta, seetaa
+
+TYPE: picture card
+WORD: パーカー | パーカー | pākā
+ENGLISH: hoodie
+PICTURE: one clear illustration of hoodie, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: paka, paakaa
+
+TYPE: picture card
+WORD: コート | コート | kōto
+ENGLISH: coat
+PICTURE: one clear illustration of coat, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: koto, kouto
+
+TYPE: picture card
+WORD: ジャケット | ジャケット | jaketto
+ENGLISH: jacket
+PICTURE: one clear illustration of jacket, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ジャケット
+
+TYPE: picture card
+WORD: スカート | スカート | sukāto
+ENGLISH: skirt
+PICTURE: one clear illustration of skirt, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: sukato, sukaato
+
+TYPE: picture card
+WORD: ズボン | ズボン | zubon
+ENGLISH: trousers
+PICTURE: one clear illustration of trousers, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ズボン
+
+TYPE: picture card
+WORD: ジーンズ | ジーンズ | jīnzu
+ENGLISH: jeans
+PICTURE: one clear illustration of jeans, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: jinzu, jiinzu
+
+TYPE: picture card
+WORD: ワンピース | ワンピース | wanpīsu
+ENGLISH: dress
+PICTURE: one clear illustration of dress, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: wanpisu, wanpiisu
+
+TYPE: picture card
+WORD: スーツ | スーツ | sūtsu
+ENGLISH: suit
+PICTURE: one clear illustration of suit, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: sutsu, suutsu
+
+TYPE: picture card
+WORD: ネクタイ | ネクタイ | nekutai
+ENGLISH: tie
+PICTURE: one clear illustration of tie, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ネクタイ
+
+TYPE: picture card
+WORD: 靴 | くつ | kutsu
+ENGLISH: shoes
+PICTURE: one clear illustration of shoes, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くつ
+
+TYPE: picture card
+WORD: 靴下 | くつした | kutsushita
+ENGLISH: socks
+PICTURE: one clear illustration of socks, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くつした
+
+TYPE: picture card
+WORD: スニーカー | スニーカー | sunīkā
+ENGLISH: sneakers
+PICTURE: one clear illustration of sneakers, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: sunika, suniikaa
+
+TYPE: picture card
+WORD: サンダル | サンダル | sandaru
+ENGLISH: sandals
+PICTURE: one clear illustration of sandals, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: サンダル
+
+TYPE: picture card
+WORD: 長靴 | ながぐつ | nagagutsu
+ENGLISH: rain boots
+PICTURE: one clear illustration of rain boots, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ながぐつ
+
+TYPE: picture card
+WORD: 帽子 | ぼうし | bōshi
+ENGLISH: hat
+PICTURE: one clear illustration of hat, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぼうし, boshi, boushi
+
+TYPE: picture card
+WORD: 手袋 | てぶくろ | tebukuro
+ENGLISH: gloves
+PICTURE: one clear illustration of gloves, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: てぶくろ
+
+TYPE: picture card
+WORD: マフラー | マフラー | mafurā
+ENGLISH: scarf
+PICTURE: one clear illustration of scarf, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: mafura, mafuraa
+
+TYPE: picture card
+WORD: ベルト | ベルト | beruto
+ENGLISH: belt
+PICTURE: one clear illustration of belt, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ベルト
+
+TYPE: picture card
+WORD: 眼鏡 | めがね | megane
+ENGLISH: glasses
+PICTURE: one clear illustration of glasses, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: めがね, メガネ
+
+TYPE: picture card
+WORD: サングラス | サングラス | sangurasu
+ENGLISH: sunglasses
+PICTURE: one clear illustration of sunglasses, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: サングラス
+
+TYPE: picture card
+WORD: 指輪 | ゆびわ | yubiwa
+ENGLISH: ring
+PICTURE: one clear illustration of ring, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ゆびわ
+
+TYPE: picture card
+WORD: ピアス | ピアス | piasu
+ENGLISH: earrings
+PICTURE: one clear illustration of earrings, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ピアス
+
+TYPE: picture card
+WORD: ネックレス | ネックレス | nekkuresu
+ENGLISH: necklace
+PICTURE: one clear illustration of necklace, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ネックレス
+
+TYPE: picture card
+WORD: 腕時計 | うでどけい | udedokei
+ENGLISH: wristwatch
+PICTURE: one clear illustration of wristwatch, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うでどけい
+
+TYPE: picture card
+WORD: 着物 | きもの | kimono
+ENGLISH: kimono
+PICTURE: one clear illustration of kimono, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きもの
+
+TYPE: picture card
+WORD: 浴衣 | ゆかた | yukata
+ENGLISH: yukata
+PICTURE: one clear illustration of yukata, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ゆかた
+
+TYPE: picture card
+WORD: 下駄 | げた | geta
+ENGLISH: geta
+PICTURE: one clear illustration of geta, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: げた
+
+TYPE: picture card
+WORD: 足袋 | たび | tabi
+ENGLISH: tabi socks
+PICTURE: one clear illustration of tabi socks, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たび
+
+TYPE: picture card
+WORD: 雨具 | あまぐ | amagu
+ENGLISH: rain gear
+PICTURE: one clear illustration of rain gear, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: あまぐ
+
+TYPE: picture card
+WORD: エプロン | エプロン | epuron
+ENGLISH: apron
+PICTURE: one clear illustration of apron, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: エプロン
+
+TYPE: picture card
+WORD: パジャマ | パジャマ | pajama
+ENGLISH: pajamas
+PICTURE: one clear illustration of pajamas, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: パジャマ
+
+TYPE: picture card
+WORD: マスク | マスク | masuku
+ENGLISH: face mask
+PICTURE: one clear illustration of face mask, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: マスク
+
+TYPE: picture card
+WORD: ハンカチ | ハンカチ | hankachi
+ENGLISH: handkerchief
+PICTURE: one clear illustration of handkerchief, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ハンカチ
+
+TYPE: picture card
+WORD: バッグ | バッグ | baggu
+ENGLISH: handbag
+PICTURE: one clear illustration of handbag, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: バッグ
+
+TYPE: picture card
+WORD: 化粧品 | けしょうひん | keshōhin
+ENGLISH: cosmetics
+PICTURE: one clear illustration of cosmetics, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: けしょうひん, keshohin, keshouhin
+
+TYPE: picture card
+WORD: 口紅 | くちべに | kuchibeni
+ENGLISH: lipstick
+PICTURE: one clear illustration of lipstick, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くちべに
+
+TYPE: picture card
+WORD: 日焼け止め | ひやけどめ | hiyakedome
+ENGLISH: sunscreen
+PICTURE: one clear illustration of sunscreen, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ひやけどめ
+
+TYPE: picture card
+WORD: 犬 | いぬ | inu
+ENGLISH: dog
+PICTURE: one clear illustration of dog, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いぬ, イヌ
+
+TYPE: picture card
+WORD: 猫 | ねこ | neko
+ENGLISH: cat
+PICTURE: one clear illustration of cat, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ねこ, ネコ
+
+TYPE: picture card
+WORD: うさぎ | うさぎ | usagi
+ENGLISH: rabbit
+PICTURE: one clear illustration of rabbit, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うさぎ
+
+TYPE: picture card
+WORD: 鳥 | とり | tori
+ENGLISH: bird
+PICTURE: one clear illustration of bird, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: とり
+
+TYPE: picture card
+WORD: すずめ | すずめ | suzume
+ENGLISH: sparrow
+PICTURE: one clear illustration of sparrow, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: すずめ
+
+TYPE: picture card
+WORD: からす | からす | karasu
+ENGLISH: crow
+PICTURE: one clear illustration of crow, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: からす
+
+TYPE: picture card
+WORD: 鳩 | はと | hato
+ENGLISH: pigeon
+PICTURE: one clear illustration of pigeon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はと
+
+TYPE: picture card
+WORD: 鶴 | つる | tsuru
+ENGLISH: crane
+PICTURE: one clear illustration of crane, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: つる
+
+TYPE: picture card
+WORD: 白鳥 | はくちょう | hakuchō
+ENGLISH: swan
+PICTURE: one clear illustration of swan, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はくちょう, hakucho, hakuchou
+
+TYPE: picture card
+WORD: ふくろう | ふくろう | fukurō
+ENGLISH: owl
+PICTURE: one clear illustration of owl, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: fukuro, fukurou
+
+TYPE: picture card
+WORD: ペンギン | ペンギン | pengin
+ENGLISH: penguin
+PICTURE: one clear illustration of penguin, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ペンギン
+
+TYPE: picture card
+WORD: 馬 | うま | uma
+ENGLISH: horse
+PICTURE: one clear illustration of horse, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うま
+
+TYPE: picture card
+WORD: 牛 | うし | ushi
+ENGLISH: cow
+PICTURE: one clear illustration of cow, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うし
+
+TYPE: picture card
+WORD: 豚 | ぶた | buta
+ENGLISH: pig
+PICTURE: one clear illustration of pig, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぶた
+
+TYPE: picture card
+WORD: 羊 | ひつじ | hitsuji
+ENGLISH: sheep
+PICTURE: one clear illustration of sheep, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ひつじ
+
+TYPE: picture card
+WORD: 山羊 | やぎ | yagi
+ENGLISH: goat
+PICTURE: one clear illustration of goat, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: やぎ
+
+TYPE: picture card
+WORD: 鹿 | しか | shika
+ENGLISH: deer
+PICTURE: one clear illustration of deer, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しか
+
+TYPE: picture card
+WORD: 猿 | さる | saru
+ENGLISH: monkey
+PICTURE: one clear illustration of monkey, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さる
+
+TYPE: picture card
+WORD: 熊 | くま | kuma
+ENGLISH: bear
+PICTURE: one clear illustration of bear, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くま
+
+TYPE: picture card
+WORD: 狐 | きつね | kitsune
+ENGLISH: fox
+PICTURE: one clear illustration of fox, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きつね
+
+TYPE: picture card
+WORD: 狸 | たぬき | tanuki
+ENGLISH: raccoon dog
+PICTURE: one clear illustration of raccoon dog, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たぬき
+
+TYPE: picture card
+WORD: 虎 | とら | tora
+ENGLISH: tiger
+PICTURE: one clear illustration of tiger, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: とら
+
+TYPE: picture card
+WORD: ライオン | ライオン | raion
+ENGLISH: lion
+PICTURE: one clear illustration of lion, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ライオン
+
+TYPE: picture card
+WORD: 象 | ぞう | zō
+ENGLISH: elephant
+PICTURE: one clear illustration of elephant, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぞう, zo, zou
+
+TYPE: picture card
+WORD: きりん | きりん | kirin
+ENGLISH: giraffe
+PICTURE: one clear illustration of giraffe, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きりん
+
+TYPE: picture card
+WORD: パンダ | パンダ | panda
+ENGLISH: panda
+PICTURE: one clear illustration of panda, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: パンダ
+
+TYPE: picture card
+WORD: コアラ | コアラ | koara
+ENGLISH: koala
+PICTURE: one clear illustration of koala, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: コアラ
+
+TYPE: picture card
+WORD: カンガルー | カンガルー | kangarū
+ENGLISH: kangaroo
+PICTURE: one clear illustration of kangaroo, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: kangaru, kangaruu
+
+TYPE: picture card
+WORD: ねずみ | ねずみ | nezumi
+ENGLISH: mouse
+PICTURE: one clear illustration of mouse, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ねずみ
+
+TYPE: picture card
+WORD: りす | りす | risu
+ENGLISH: squirrel
+PICTURE: one clear illustration of squirrel, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: りす
+
+TYPE: picture card
+WORD: ハムスター | ハムスター | hamusutā
+ENGLISH: hamster
+PICTURE: one clear illustration of hamster, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: hamusuta, hamusutaa
+
+TYPE: picture card
+WORD: ハリネズミ | ハリネズミ | harinezumi
+ENGLISH: hedgehog
+PICTURE: one clear illustration of hedgehog, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ハリネズミ
+
+TYPE: picture card
+WORD: 亀 | かめ | kame
+ENGLISH: turtle
+PICTURE: one clear illustration of turtle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かめ
+
+TYPE: picture card
+WORD: 蛙 | かえる | kaeru
+ENGLISH: frog
+PICTURE: one clear illustration of frog, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かえる
+
+TYPE: picture card
+WORD: 蛇 | へび | hebi
+ENGLISH: snake
+PICTURE: one clear illustration of snake, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: へび
+
+TYPE: picture card
+WORD: とかげ | とかげ | tokage
+ENGLISH: lizard
+PICTURE: one clear illustration of lizard, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: とかげ
+
+TYPE: picture card
+WORD: 魚 | さかな | sakana
+ENGLISH: fish
+PICTURE: one clear illustration of fish, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さかな
+
+TYPE: picture card
+WORD: 金魚 | きんぎょ | kingyo
+ENGLISH: goldfish
+PICTURE: one clear illustration of goldfish, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きんぎょ
+
+TYPE: picture card
+WORD: 鯉 | こい | koi
+ENGLISH: carp
+PICTURE: one clear illustration of carp, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こい
+
+TYPE: picture card
+WORD: 鯨 | くじら | kujira
+ENGLISH: whale
+PICTURE: one clear illustration of whale, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くじら
+
+TYPE: picture card
+WORD: イルカ | イルカ | iruka
+ENGLISH: dolphin
+PICTURE: one clear illustration of dolphin, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: イルカ
+
+TYPE: picture card
+WORD: 鮫 | さめ | same
+ENGLISH: shark
+PICTURE: one clear illustration of shark, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さめ
+
+TYPE: picture card
+WORD: くらげ | くらげ | kurage
+ENGLISH: jellyfish
+PICTURE: one clear illustration of jellyfish, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くらげ
+
+TYPE: picture card
+WORD: 蟹 | かに | kani
+ENGLISH: crab
+PICTURE: one clear illustration of crab, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かに
+
+TYPE: picture card
+WORD: 貝 | かい | kai
+ENGLISH: shellfish
+PICTURE: one clear illustration of shellfish, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かい
+
+TYPE: picture card
+WORD: ヒトデ | ヒトデ | hitode
+ENGLISH: starfish
+PICTURE: one clear illustration of starfish, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ヒトデ
+
+TYPE: picture card
+WORD: 蝶 | ちょう | chō
+ENGLISH: butterfly
+PICTURE: one clear illustration of butterfly, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ちょう, cho, chou
+
+TYPE: picture card
+WORD: 蜂 | はち | hachi
+ENGLISH: bee
+PICTURE: one clear illustration of bee, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はち
+
+TYPE: picture card
+WORD: 蟻 | あり | ari
+ENGLISH: ant
+PICTURE: one clear illustration of ant, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: あり
+
+TYPE: picture card
+WORD: 蚊 | か | ka
+ENGLISH: mosquito
+PICTURE: one clear illustration of mosquito, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: か
+
+TYPE: picture card
+WORD: 蝉 | せみ | semi
+ENGLISH: cicada
+PICTURE: one clear illustration of cicada, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せみ
+
+TYPE: picture card
+WORD: とんぼ | とんぼ | tonbo
+ENGLISH: dragonfly
+PICTURE: one clear illustration of dragonfly, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: とんぼ
+
+TYPE: picture card
+WORD: てんとう虫 | てんとうむし | tentōmushi
+ENGLISH: ladybug
+PICTURE: one clear illustration of ladybug, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: てんとうむし, tentomushi, tentoumushi
+
+TYPE: picture card
+WORD: 蜘蛛 | くも | kumo
+ENGLISH: spider
+PICTURE: one clear illustration of spider, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くも
+
+TYPE: picture card
+WORD: かたつむり | かたつむり | katatsumuri
+ENGLISH: snail
+PICTURE: one clear illustration of snail, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かたつむり
+
+TYPE: picture card
+WORD: 桜 | さくら | sakura
+ENGLISH: cherry blossom
+PICTURE: one clear illustration of cherry blossom, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: さくら
+
+TYPE: picture card
+WORD: 梅 | うめ | ume
+ENGLISH: plum blossom
+PICTURE: one clear illustration of plum blossom, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うめ
+
+TYPE: picture card
+WORD: 椿 | つばき | tsubaki
+ENGLISH: camellia
+PICTURE: one clear illustration of camellia, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: つばき
+
+TYPE: picture card
+WORD: 菊 | きく | kiku
+ENGLISH: chrysanthemum
+PICTURE: one clear illustration of chrysanthemum, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きく
+
+TYPE: picture card
+WORD: 紫陽花 | あじさい | ajisai
+ENGLISH: hydrangea
+PICTURE: one clear illustration of hydrangea, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: あじさい
+
+TYPE: picture card
+WORD: ひまわり | ひまわり | himawari
+ENGLISH: sunflower
+PICTURE: one clear illustration of sunflower, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ひまわり
+
+TYPE: picture card
+WORD: チューリップ | チューリップ | chūrippu
+ENGLISH: tulip
+PICTURE: one clear illustration of tulip, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: churippu, chuurippu
+
+TYPE: picture card
+WORD: 薔薇 | ばら | bara
+ENGLISH: rose
+PICTURE: one clear illustration of rose, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ばら
+
+TYPE: picture card
+WORD: たんぽぽ | たんぽぽ | tanpopo
+ENGLISH: dandelion
+PICTURE: one clear illustration of dandelion, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たんぽぽ
+
+TYPE: picture card
+WORD: 竹 | たけ | take
+ENGLISH: bamboo
+PICTURE: one clear illustration of bamboo, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たけ
+
+TYPE: picture card
+WORD: 松 | まつ | matsu
+ENGLISH: pine tree
+PICTURE: one clear illustration of pine tree, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: まつ
+
+TYPE: picture card
+WORD: もみじ | もみじ | momiji
+ENGLISH: maple leaf
+PICTURE: one clear illustration of maple leaf, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: もみじ
+
+TYPE: picture card
+WORD: 木 | き | ki
+ENGLISH: tree
+PICTURE: one clear illustration of tree, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: き
+
+TYPE: picture card
+WORD: 葉 | は | ha
+ENGLISH: leaf
+PICTURE: one clear illustration of leaf, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: は
+
+TYPE: picture card
+WORD: 枝 | えだ | eda
+ENGLISH: branch
+PICTURE: one clear illustration of branch, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えだ
+
+TYPE: picture card
+WORD: 花 | はな | hana
+ENGLISH: flower
+PICTURE: one clear illustration of flower, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はな
+
+TYPE: picture card
+WORD: 草 | くさ | kusa
+ENGLISH: grass
+PICTURE: one clear illustration of grass, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くさ
+
+TYPE: picture card
+WORD: 種 | たね | tane
+ENGLISH: seed
+PICTURE: one clear illustration of seed, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たね
+
+TYPE: picture card
+WORD: 石 | いし | ishi
+ENGLISH: stone
+PICTURE: one clear illustration of stone, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いし
+
+TYPE: picture card
+WORD: 砂 | すな | suna
+ENGLISH: sand
+PICTURE: one clear illustration of sand, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: すな
+
+TYPE: picture card
+WORD: 山 | やま | yama
+ENGLISH: mountain
+PICTURE: one clear illustration of mountain, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: やま
+
+TYPE: picture card
+WORD: 川 | かわ | kawa
+ENGLISH: river
+PICTURE: one clear illustration of river, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かわ
+
+TYPE: picture card
+WORD: 海 | うみ | umi
+ENGLISH: sea
+PICTURE: one clear illustration of sea, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うみ
+
+TYPE: picture card
+WORD: 湖 | みずうみ | mizūmi
+ENGLISH: lake
+PICTURE: one clear illustration of lake, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: みずうみ, mizumi, mizuumi
+
+TYPE: picture card
+WORD: 池 | いけ | ike
+ENGLISH: pond
+PICTURE: one clear illustration of pond, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: いけ
+
+TYPE: picture card
+WORD: 滝 | たき | taki
+ENGLISH: waterfall
+PICTURE: one clear illustration of waterfall, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たき
+
+TYPE: picture card
+WORD: 島 | しま | shima
+ENGLISH: island
+PICTURE: one clear illustration of island, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しま
+
+TYPE: picture card
+WORD: 森 | もり | mori
+ENGLISH: forest
+PICTURE: one clear illustration of forest, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: もり
+
+TYPE: picture card
+WORD: 空 | そら | sora
+ENGLISH: sky
+PICTURE: one clear illustration of sky, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: そら
+
+TYPE: picture card
+WORD: 雲 | くも | kumo
+ENGLISH: cloud
+PICTURE: one fluffy cloud in a blue sky; no rain
+ALSO ACCEPT: くも
+
+TYPE: picture card
+WORD: 雨 | あめ | ame
+ENGLISH: rain
+PICTURE: falling raindrops against a plain gray sky; no snow
+ALSO ACCEPT: あめ
+
+TYPE: picture card
+WORD: 雪 | ゆき | yuki
+ENGLISH: snow
+PICTURE: white snowflakes falling; no rain
+ALSO ACCEPT: ゆき
+
+TYPE: picture card
+WORD: 氷 | こおり | kōri
+ENGLISH: ice
+PICTURE: one clear illustration of ice, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こおり, kori, kouri
+
+TYPE: picture card
+WORD: 虹 | にじ | niji
+ENGLISH: rainbow
+PICTURE: one clear illustration of rainbow, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: にじ
+
+TYPE: picture card
+WORD: 雷 | かみなり | kaminari
+ENGLISH: lightning
+PICTURE: one clear illustration of lightning, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かみなり
+
+TYPE: picture card
+WORD: 霧 | きり | kiri
+ENGLISH: fog
+PICTURE: a pale bank of mist; no clouds overhead
+ALSO ACCEPT: きり
+
+TYPE: picture card
+WORD: 月 | つき | tsuki
+ENGLISH: moon
+PICTURE: a full moon against a plain dark sky; no stars
+ALSO ACCEPT: つき, お月さま, おつきさま, otsukisama
+
+TYPE: picture card
+WORD: 太陽 | たいよう | taiyō
+ENGLISH: sun
+PICTURE: a bright sun against a pale sky; no moon
+ALSO ACCEPT: たいよう, taiyo, taiyou
+
+TYPE: picture card
+WORD: 星 | ほし | hoshi
+ENGLISH: star
+PICTURE: one clear illustration of star, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ほし
+
+TYPE: picture card
+WORD: 夕日 | ゆうひ | yūhi
+ENGLISH: setting sun
+PICTURE: one clear illustration of setting sun, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ゆうひ, yuhi, yuuhi
+
+TYPE: picture card
+WORD: 波 | なみ | nami
+ENGLISH: wave
+PICTURE: one clear illustration of wave, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: なみ
+
+TYPE: picture card
+WORD: 火 | ひ | hi
+ENGLISH: fire
+PICTURE: one clear illustration of fire, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ひ
+
+TYPE: picture card
+WORD: 本 | ほん | hon
+ENGLISH: book
+PICTURE: one clear illustration of book, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ほん
+
+TYPE: picture card
+WORD: 漫画 | まんが | manga
+ENGLISH: manga
+PICTURE: one clear illustration of manga, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: まんが
+
+TYPE: picture card
+WORD: 雑誌 | ざっし | zasshi
+ENGLISH: magazine
+PICTURE: one clear illustration of magazine, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ざっし
+
+TYPE: picture card
+WORD: 新聞 | しんぶん | shinbun
+ENGLISH: newspaper
+PICTURE: one clear illustration of newspaper, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しんぶん
+
+TYPE: picture card
+WORD: 辞書 | じしょ | jisho
+ENGLISH: dictionary
+PICTURE: one clear illustration of dictionary, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じしょ
+
+TYPE: picture card
+WORD: 教科書 | きょうかしょ | kyōkasho
+ENGLISH: textbook
+PICTURE: one clear illustration of textbook, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: きょうかしょ, kyokasho, kyoukasho
+
+TYPE: picture card
+WORD: ノート | ノート | nōto
+ENGLISH: notebook
+PICTURE: one clear illustration of notebook, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: noto, nouto
+
+TYPE: picture card
+WORD: 鉛筆 | えんぴつ | enpitsu
+ENGLISH: pencil
+PICTURE: one clear illustration of pencil, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えんぴつ
+
+TYPE: picture card
+WORD: ペン | ペン | pen
+ENGLISH: pen
+PICTURE: one clear illustration of pen, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ペン
+
+TYPE: picture card
+WORD: 消しゴム | けしゴム | keshigomu
+ENGLISH: eraser
+PICTURE: one clear illustration of eraser, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: けしゴム
+
+TYPE: picture card
+WORD: 定規 | じょうぎ | jōgi
+ENGLISH: ruler
+PICTURE: one clear illustration of ruler, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: じょうぎ, jogi, jougi
+
+TYPE: picture card
+WORD: はさみ | はさみ | hasami
+ENGLISH: scissors
+PICTURE: one clear illustration of scissors, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はさみ
+
+TYPE: picture card
+WORD: のり | のり | nori
+ENGLISH: glue
+PICTURE: a glue stick with its cap beside it; no seaweed
+ALSO ACCEPT: のり
+
+TYPE: picture card
+WORD: 紙 | かみ | kami
+ENGLISH: paper
+PICTURE: one clear illustration of paper, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かみ
+
+TYPE: picture card
+WORD: 折り紙 | おりがみ | origami
+ENGLISH: origami paper
+PICTURE: one clear illustration of origami paper, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おりがみ
+
+TYPE: picture card
+WORD: 画用紙 | がようし | gayōshi
+ENGLISH: drawing paper
+PICTURE: one clear illustration of drawing paper, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: がようし, gayoshi, gayoushi
+
+TYPE: picture card
+WORD: 筆 | ふで | fude
+ENGLISH: brush
+PICTURE: one clear illustration of brush, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふで
+
+TYPE: picture card
+WORD: 絵の具 | えのぐ | enogu
+ENGLISH: paint
+PICTURE: one clear illustration of paint, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えのぐ
+
+TYPE: picture card
+WORD: クレヨン | クレヨン | kureyon
+ENGLISH: crayons
+PICTURE: one clear illustration of crayons, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: クレヨン
+
+TYPE: picture card
+WORD: 筆箱 | ふでばこ | fudebako
+ENGLISH: pencil case
+PICTURE: one clear illustration of pencil case, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふでばこ
+
+TYPE: picture card
+WORD: クリップ | クリップ | kurippu
+ENGLISH: paper clip
+PICTURE: one clear illustration of paper clip, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: クリップ
+
+TYPE: picture card
+WORD: ホチキス | ホチキス | hochikisu
+ENGLISH: stapler
+PICTURE: one clear illustration of stapler, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ホチキス
+
+TYPE: picture card
+WORD: テープ | テープ | tēpu
+ENGLISH: tape
+PICTURE: one clear illustration of tape, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: tepu, teepu
+
+TYPE: picture card
+WORD: ファイル | ファイル | fairu
+ENGLISH: folder
+PICTURE: one clear illustration of folder, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ファイル
+
+TYPE: picture card
+WORD: カレンダー | カレンダー | karendā
+ENGLISH: calendar
+PICTURE: one clear illustration of calendar, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: karenda, karendaa
+
+TYPE: picture card
+WORD: 手帳 | てちょう | techō
+ENGLISH: planner
+PICTURE: one clear illustration of planner, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: てちょう, techo, techou
+
+TYPE: picture card
+WORD: 黒板 | こくばん | kokuban
+ENGLISH: blackboard
+PICTURE: one clear illustration of blackboard, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こくばん
+
+TYPE: picture card
+WORD: チョーク | チョーク | chōku
+ENGLISH: chalk
+PICTURE: one clear illustration of chalk, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: choku, chouku
+
+TYPE: picture card
+WORD: 電卓 | でんたく | dentaku
+ENGLISH: calculator
+PICTURE: one clear illustration of calculator, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: でんたく
+
+TYPE: picture card
+WORD: パソコン | パソコン | pasokon
+ENGLISH: computer
+PICTURE: one clear illustration of computer, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: パソコン
+
+TYPE: picture card
+WORD: キーボード | キーボード | kībōdo
+ENGLISH: keyboard
+PICTURE: one clear illustration of keyboard, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: kibodo, kiiboudo
+
+TYPE: picture card
+WORD: マウス | マウス | mausu
+ENGLISH: computer mouse
+PICTURE: one clear illustration of computer mouse, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: マウス
+
+TYPE: picture card
+WORD: プリンター | プリンター | purintā
+ENGLISH: printer
+PICTURE: one clear illustration of printer, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: purinta, purintaa
+
+TYPE: picture card
+WORD: カメラ | カメラ | kamera
+ENGLISH: camera
+PICTURE: one clear illustration of camera, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: カメラ
+
+TYPE: picture card
+WORD: 写真 | しゃしん | shashin
+ENGLISH: photograph
+PICTURE: one clear illustration of photograph, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: しゃしん
+
+TYPE: picture card
+WORD: イヤホン | イヤホン | iyahon
+ENGLISH: earphones
+PICTURE: one clear illustration of earphones, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: イヤホン
+
+TYPE: picture card
+WORD: ヘッドホン | ヘッドホン | heddohon
+ENGLISH: headphones
+PICTURE: one clear illustration of headphones, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ヘッドホン
+
+TYPE: picture card
+WORD: マイク | マイク | maiku
+ENGLISH: microphone
+PICTURE: one clear illustration of microphone, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: マイク
+
+TYPE: picture card
+WORD: スピーカー | スピーカー | supīkā
+ENGLISH: speaker
+PICTURE: one clear illustration of speaker, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: supika, supiikaa
+
+TYPE: picture card
+WORD: 楽譜 | がくふ | gakufu
+ENGLISH: sheet music
+PICTURE: one clear illustration of sheet music, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: がくふ
+
+TYPE: picture card
+WORD: ピアノ | ピアノ | piano
+ENGLISH: piano
+PICTURE: one clear illustration of piano, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ピアノ
+
+TYPE: picture card
+WORD: ギター | ギター | gitā
+ENGLISH: guitar
+PICTURE: one clear illustration of guitar, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: gita, gitaa
+
+TYPE: picture card
+WORD: バイオリン | バイオリン | baiorin
+ENGLISH: violin
+PICTURE: one clear illustration of violin, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: バイオリン
+
+TYPE: picture card
+WORD: 太鼓 | たいこ | taiko
+ENGLISH: drum
+PICTURE: one clear illustration of drum, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たいこ
+
+TYPE: picture card
+WORD: 笛 | ふえ | fue
+ENGLISH: flute
+PICTURE: one clear illustration of flute, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふえ
+
+TYPE: picture card
+WORD: ボール | ボール | bōru
+ENGLISH: ball
+PICTURE: one clear illustration of ball, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: boru, bouru
+
+TYPE: picture card
+WORD: ラケット | ラケット | raketto
+ENGLISH: racket
+PICTURE: one clear illustration of racket, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ラケット
+
+TYPE: picture card
+WORD: バット | バット | batto
+ENGLISH: baseball bat
+PICTURE: one clear illustration of baseball bat, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: バット
+
+TYPE: picture card
+WORD: グローブ | グローブ | gurōbu
+ENGLISH: baseball glove
+PICTURE: one clear illustration of baseball glove, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: gurobu, guroubu
+
+TYPE: picture card
+WORD: スキー板 | スキーいた | sukīita
+ENGLISH: skis
+PICTURE: one clear illustration of skis, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: スキーいた, sukiita, sukiiita
+
+TYPE: picture card
+WORD: そり | そり | sori
+ENGLISH: sled
+PICTURE: one clear illustration of sled, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: そり
+
+TYPE: picture card
+WORD: 縄跳び | なわとび | nawatobi
+ENGLISH: jump rope
+PICTURE: one clear illustration of jump rope, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: なわとび
+
+TYPE: picture card
+WORD: 人形 | にんぎょう | ningyō
+ENGLISH: doll
+PICTURE: one clear illustration of doll, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: にんぎょう, ningyo, ningyou
+
+TYPE: picture card
+WORD: ぬいぐるみ | ぬいぐるみ | nuigurumi
+ENGLISH: stuffed toy
+PICTURE: one clear illustration of stuffed toy, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぬいぐるみ
+
+TYPE: picture card
+WORD: 積み木 | つみき | tsumiki
+ENGLISH: building blocks
+PICTURE: one clear illustration of building blocks, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: つみき
+
+TYPE: picture card
+WORD: けん玉 | けんだま | kendama
+ENGLISH: kendama
+PICTURE: one clear illustration of kendama, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: けんだま
+
+TYPE: picture card
+WORD: こま | こま | koma
+ENGLISH: spinning top
+PICTURE: one clear illustration of spinning top, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こま
+
+TYPE: picture card
+WORD: 凧 | たこ | tako
+ENGLISH: kite
+PICTURE: one clear illustration of kite, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たこ
+
+TYPE: picture card
+WORD: 風船 | ふうせん | fūsen
+ENGLISH: balloon
+PICTURE: one clear illustration of balloon, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふうせん, fusen, fuusen
+
+TYPE: picture card
+WORD: 花火 | はなび | hanabi
+ENGLISH: fireworks
+PICTURE: one clear illustration of fireworks, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: はなび
+
+TYPE: picture card
+WORD: 提灯 | ちょうちん | chōchin
+ENGLISH: paper lantern
+PICTURE: one clear illustration of paper lantern, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ちょうちん, chochin, chouchin
+
+TYPE: picture card
+WORD: 扇子 | せんす | sensu
+ENGLISH: folding fan
+PICTURE: one clear illustration of folding fan, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: せんす
+
+TYPE: picture card
+WORD: うちわ | うちわ | uchiwa
+ENGLISH: hand fan
+PICTURE: one clear illustration of hand fan, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うちわ
+
+TYPE: picture card
+WORD: 風鈴 | ふうりん | fūrin
+ENGLISH: wind chime
+PICTURE: one clear illustration of wind chime, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ふうりん, furin, fuurin
+
+TYPE: picture card
+WORD: 招き猫 | まねきねこ | manekineko
+ENGLISH: beckoning cat
+PICTURE: a ceramic cat figurine with raised paw; no live cat
+ALSO ACCEPT: まねきねこ
+
+TYPE: picture card
+WORD: だるま | だるま | daruma
+ENGLISH: daruma
+PICTURE: one clear illustration of daruma, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だるま
+
+TYPE: picture card
+WORD: お守り | おまもり | omamori
+ENGLISH: amulet
+PICTURE: a small embroidered Japanese cloth charm; no fortune paper
+ALSO ACCEPT: おまもり
+
+TYPE: picture card
+WORD: 絵馬 | えま | ema
+ENGLISH: prayer plaque
+PICTURE: one clear illustration of prayer plaque, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: えま
+
+TYPE: picture card
+WORD: 鳥居 | とりい | torii
+ENGLISH: torii gate
+PICTURE: one clear illustration of torii gate, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: とりい
+
+TYPE: picture card
+WORD: おみくじ | おみくじ | omikuji
+ENGLISH: fortune slip
+PICTURE: a narrow printed fortune slip; no cloth charm
+ALSO ACCEPT: おみくじ
+
+TYPE: picture card
+WORD: こけし | こけし | kokeshi
+ENGLISH: kokeshi doll
+PICTURE: one clear illustration of kokeshi doll, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: こけし
+
+TYPE: picture card
+WORD: のれん | のれん | noren
+ENGLISH: shop curtain
+PICTURE: one clear illustration of shop curtain, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: のれん
+
+TYPE: picture card
+WORD: 暖炉 | だんろ | danro
+ENGLISH: fireplace
+PICTURE: one clear illustration of fireplace, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だんろ
+
+TYPE: picture card
+WORD: ろうそく | ろうそく | rōsoku
+ENGLISH: candle
+PICTURE: one clear illustration of candle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: rosoku, rousoku
+
+TYPE: picture card
+WORD: 花瓶 | かびん | kabin
+ENGLISH: vase
+PICTURE: one clear illustration of vase, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かびん
+
+TYPE: picture card
+WORD: 植木鉢 | うえきばち | uekibachi
+ENGLISH: flowerpot
+PICTURE: one clear illustration of flowerpot, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: うえきばち
+
+TYPE: picture card
+WORD: じょうろ | じょうろ | jōro
+ENGLISH: watering can
+PICTURE: one clear illustration of watering can, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: joro, jouro
+
+TYPE: picture card
+WORD: 双眼鏡 | そうがんきょう | sōgankyō
+ENGLISH: binoculars
+PICTURE: one clear illustration of binoculars, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: そうがんきょう, sogankyo, sougankyou
+
+TYPE: picture card
+WORD: 望遠鏡 | ぼうえんきょう | bōenkyō
+ENGLISH: telescope
+PICTURE: one clear illustration of telescope, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ぼうえんきょう, boenkyo, bouenkyou
+
+TYPE: picture card
+WORD: 顕微鏡 | けんびきょう | kenbikyō
+ENGLISH: microscope
+PICTURE: one clear illustration of microscope, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: けんびきょう, kenbikyo, kenbikyou
+
+TYPE: picture card
+WORD: 体温計 | たいおんけい | taionkei
+ENGLISH: thermometer
+PICTURE: one clear illustration of thermometer, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たいおんけい
+
+TYPE: picture card
+WORD: 絆創膏 | ばんそうこう | bansōkō
+ENGLISH: adhesive bandage
+PICTURE: one clear illustration of adhesive bandage, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ばんそうこう, bansoko, bansoukou
+
+TYPE: picture card
+WORD: 薬 | くすり | kusuri
+ENGLISH: medicine
+PICTURE: one clear illustration of medicine, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くすり
+
+TYPE: picture card
+WORD: 注射器 | ちゅうしゃき | chūshaki
+ENGLISH: syringe
+PICTURE: one clear illustration of syringe, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ちゅうしゃき, chushaki, chuushaki
+
+TYPE: picture card
+WORD: 車椅子 | くるまいす | kurumaisu
+ENGLISH: wheelchair
+PICTURE: one clear illustration of wheelchair, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: くるまいす
+
+TYPE: picture card
+WORD: 杖 | つえ | tsue
+ENGLISH: walking stick
+PICTURE: one clear illustration of walking stick, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: つえ
+
+TYPE: picture card
+WORD: 体重計 | たいじゅうけい | taijūkei
+ENGLISH: bathroom scale
+PICTURE: one clear illustration of bathroom scale, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: たいじゅうけい, taijukei, taijuukei
+
+TYPE: picture card
+WORD: メニュー | メニュー | menyū
+ENGLISH: menu
+PICTURE: one clear illustration of menu, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: menyu, menyuu
+
+TYPE: picture card
+WORD: おしぼり | おしぼり | oshibori
+ENGLISH: hand towel
+PICTURE: one clear illustration of hand towel, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: おしぼり
+
+TYPE: picture card
+WORD: ストロー | ストロー | sutorō
+ENGLISH: straw
+PICTURE: one clear illustration of straw, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: sutoro, sutorou
+
+TYPE: picture card
+WORD: トレー | トレー | torē
+ENGLISH: tray
+PICTURE: one clear illustration of tray, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: tore, toree
+
+TYPE: picture card
+WORD: つまようじ | つまようじ | tsumayōji
+ENGLISH: toothpick
+PICTURE: one clear illustration of toothpick, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: tsumayoji, tsumayouji
+
+TYPE: picture card
+WORD: 缶 | かん | kan
+ENGLISH: can
+PICTURE: one clear illustration of can, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かん
+
+TYPE: picture card
+WORD: 瓶 | びん | bin
+ENGLISH: bottle
+PICTURE: one clear illustration of bottle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: びん
+
+TYPE: picture card
+WORD: ペットボトル | ペットボトル | pettobotoru
+ENGLISH: plastic bottle
+PICTURE: one clear illustration of plastic bottle, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: ペットボトル
+
+TYPE: picture card
+WORD: 紙袋 | かみぶくろ | kamibukuro
+ENGLISH: paper bag
+PICTURE: one clear illustration of paper bag, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: かみぶくろ
+
+TYPE: picture card
+WORD: 段ボール | だんボール | danbōru
+ENGLISH: cardboard box
+PICTURE: one clear illustration of cardboard box, centered on a plain background; leave out unrelated objects and labels
+ALSO ACCEPT: だんボール, danboru, danbouru

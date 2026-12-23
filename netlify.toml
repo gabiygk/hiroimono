@@ -1,0 +1,8 @@
+# hiroimono is plain files, so there is nothing to build: publish the prototype folder, plus one small function.
+[build]
+  publish = "prototype"
+  command = ""
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
